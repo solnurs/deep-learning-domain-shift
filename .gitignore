@@ -1,0 +1,14 @@
+# Private originals and downloaded training data (never commit)
+*.heic
+*.HEIC
+data/raw/
+
+# Checkpoints written during training (primary weights are copied to weights/)
+experiments/runs/**/*.pt
+experiments/runs/**/*.pth
+
+# Caches and OS files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
