@@ -1,0 +1,1531 @@
+{
+  "mode": "validation_dry_run",
+  "status": "PASS",
+  "protocol_id": "final_experiment_freeze_v1.0_2026-12-21",
+  "seed_policy_status": "proposed_awaiting_user_approval",
+  "dataset": {
+    "mode": "validation_dry_run",
+    "dataset_root": "data",
+    "manifest_path": "data/manifests/val.csv",
+    "image_id_column": "candidate_id",
+    "path_column": "view_path",
+    "phone_test_accessed": false
+  },
+  "manifest_info": {
+    "mode": "validation_dry_run",
+    "manifest_path": "data/manifests/val.csv",
+    "manifest_sha256": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+    "n_rows": 229,
+    "verified_file_hashes": 0
+  },
+  "frozen_artifact_verification": {
+    "all_passed": true,
+    "n_checked": 18,
+    "n_mismatches": 0
+  },
+  "models": {
+    "scratchcnn_seed0": {
+      "run_id": "scratchcnn_seed0",
+      "model_id": "scratchcnn",
+      "seed": 0,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed0/best_model.pt",
+      "checkpoint_sha256": "9e57d91bb1ae8e2378ab5dda056d1b5a44bb7a113bdb5c762160f5e6f615437b",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.6729226280003385,
+      "threshold_tau": 0.33247424103387635,
+      "secondary_temperature_scaled_tau": 0.422075882467843,
+      "inference_seconds": 6.960542834014632,
+      "prediction_validation": {
+        "n_rows": 229,
+        "probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 183
+      }
+    },
+    "scratchcnn_seed1": {
+      "run_id": "scratchcnn_seed1",
+      "model_id": "scratchcnn",
+      "seed": 1,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed1/best_model.pt",
+      "checkpoint_sha256": "38acdb5476bbd072d11b617c7b67e484937d5d2c5099c7116c3cf4a25b9071a9",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.6700061488959363,
+      "threshold_tau": 0.33403430208152946,
+      "secondary_temperature_scaled_tau": 0.43455496190537535,
+      "inference_seconds": 6.782946249993984,
+      "prediction_validation": {
+        "n_rows": 229,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 183
+      }
+    },
+    "scratchcnn_seed2": {
+      "run_id": "scratchcnn_seed2",
+      "model_id": "scratchcnn",
+      "seed": 2,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed2/best_model.pt",
+      "checkpoint_sha256": "9eab11c22c34ac9d63c563180eb10568cb6f5713928b23d1aa514afb86be3f48",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.7137512088061223,
+      "threshold_tau": 0.33515607535522657,
+      "secondary_temperature_scaled_tau": 0.41155765477538553,
+      "inference_seconds": 6.741090249968693,
+      "prediction_validation": {
+        "n_rows": 229,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 183
+      }
+    },
+    "resnet18_seed0": {
+      "run_id": "resnet18_seed0",
+      "model_id": "resnet18",
+      "seed": 0,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed0/best_model.pt",
+      "checkpoint_sha256": "bcee607893aa925dfa4efcba1e416368dd54d2b0ee936a7d582e3a907263a4d5",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 5,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.653270272849104,
+      "threshold_tau": 0.8319458538875524,
+      "secondary_temperature_scaled_tau": 0.9518602113427826,
+      "inference_seconds": 8.152663250046317,
+      "prediction_validation": {
+        "n_rows": 229,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 183
+      }
+    },
+    "resnet18_seed1": {
+      "run_id": "resnet18_seed1",
+      "model_id": "resnet18",
+      "seed": 1,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed1/best_model.pt",
+      "checkpoint_sha256": "3cf4974a6878b594b54565e07fa068d2ada0bf5b184edb5c7a16cbf676c1f480",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 4,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.6032595109445771,
+      "threshold_tau": 0.7820319920512446,
+      "secondary_temperature_scaled_tau": 0.9407524516811585,
+      "inference_seconds": 8.162276541988831,
+      "prediction_validation": {
+        "n_rows": 229,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 183
+      }
+    },
+    "resnet18_seed2": {
+      "run_id": "resnet18_seed2",
+      "model_id": "resnet18",
+      "seed": 2,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed2/best_model.pt",
+      "checkpoint_sha256": "589722f376a263d6908e868f88647a0f05d7c09f240d6ff73a92f3c2f2f8a623",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 4,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.738270073748601,
+      "threshold_tau": 0.8193350491570327,
+      "secondary_temperature_scaled_tau": 0.9189140814516373,
+      "inference_seconds": 8.201783291995525,
+      "prediction_validation": {
+        "n_rows": 229,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 183
+      }
+    }
+  },
+  "verification": {
+    "scratchcnn_seed0": {
+      "run_id": "scratchcnn_seed0",
+      "status": "PASS",
+      "n_checks": 33,
+      "n_failed": 0,
+      "observed_max_abs_logit_diff": 3.833184814894253e-06,
+      "observed_max_abs_prob_diff": 6.94518505706121e-07,
+      "observed_max_abs_confidence_diff": 6.08131894508368e-07,
+      "observed_max_abs_metric_diff": 4.005342879587204e-08,
+      "tolerances": {
+        "logit": 0.001,
+        "prob": 0.001,
+        "metric": 0.0001
+      },
+      "checks": [
+        {
+          "name": "row count = 229",
+          "passed": true,
+          "detail": "pipeline=229, frozen=229"
+        },
+        {
+          "name": "image order matches frozen val_predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "true labels match frozen",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "predicted labels identical to frozen (exact)",
+          "passed": true,
+          "detail": "differences=0"
+        },
+        {
+          "name": "logits max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=3.833e-06"
+        },
+        {
+          "name": "probabilities max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=6.945e-07"
+        },
+        {
+          "name": "confidence max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=6.081e-07"
+        },
+        {
+          "name": "checkpoint epoch matches frozen predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "metric accuracy_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.637554585, frozen=0.637554585, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric macro_f1_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.633821465, frozen=0.633821465, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=1.110046445, frozen=1.110046414, |diff|=3.077e-08"
+        },
+        {
+          "name": "metric nll_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=1.044085539, frozen=1.044085579, |diff|=4.005e-08"
+        },
+        {
+          "name": "metric ece15_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.148267538, frozen=0.148267499, |diff|=3.833e-08"
+        },
+        {
+          "name": "metric ece15_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.039189840, frozen=0.039189830, |diff|=9.683e-09"
+        },
+        {
+          "name": "metric brier_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.515559882, frozen=0.515559875, |diff|=6.417e-09"
+        },
+        {
+          "name": "metric brier_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.481501635, frozen=0.481501643, |diff|=8.177e-09"
+        },
+        {
+          "name": "metric accuracy_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.637554585, frozen=0.637554585, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric macro_f1_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.633821465, frozen=0.633821465, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric accuracy matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=7.808e-10"
+        },
+        {
+          "name": "metric macro_f1 matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=3.077e-08"
+        },
+        {
+          "name": "selective confidence_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=5.551e-17"
+        },
+        {
+          "name": "selective n_accepted matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_ties_at_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective actual_coverage matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_risk matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_gain matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=3.469e-17"
+        },
+        {
+          "name": "selective selective_macro_f1 matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective full_coverage_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective aurc_prereg matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=2.776e-17"
+        },
+        {
+          "name": "selective aurc_tie_aware_step matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=2.776e-17"
+        },
+        {
+          "name": "temperature invariant: accuracy/Macro-F1 change exactly 0",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    "scratchcnn_seed1": {
+      "run_id": "scratchcnn_seed1",
+      "status": "PASS",
+      "n_checks": 33,
+      "n_failed": 0,
+      "observed_max_abs_logit_diff": 3.3100158689514103e-06,
+      "observed_max_abs_prob_diff": 7.490985172164955e-07,
+      "observed_max_abs_confidence_diff": 7.490985172164955e-07,
+      "observed_max_abs_metric_diff": 5.499663324748383e-08,
+      "tolerances": {
+        "logit": 0.001,
+        "prob": 0.001,
+        "metric": 0.0001
+      },
+      "checks": [
+        {
+          "name": "row count = 229",
+          "passed": true,
+          "detail": "pipeline=229, frozen=229"
+        },
+        {
+          "name": "image order matches frozen val_predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "true labels match frozen",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "predicted labels identical to frozen (exact)",
+          "passed": true,
+          "detail": "differences=0"
+        },
+        {
+          "name": "logits max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=3.310e-06"
+        },
+        {
+          "name": "probabilities max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=7.491e-07"
+        },
+        {
+          "name": "confidence max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=7.491e-07"
+        },
+        {
+          "name": "checkpoint epoch matches frozen predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "metric accuracy_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.611353712, frozen=0.611353712, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric macro_f1_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.600319298, frozen=0.600319298, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=1.160897925, frozen=1.160897870, |diff|=5.500e-08"
+        },
+        {
+          "name": "metric nll_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=1.094692002, frozen=1.094691982, |diff|=1.998e-08"
+        },
+        {
+          "name": "metric ece15_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.141048172, frozen=0.141048145, |diff|=2.699e-08"
+        },
+        {
+          "name": "metric ece15_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.062568003, frozen=0.062568000, |diff|=2.862e-09"
+        },
+        {
+          "name": "metric brier_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.539623670, frozen=0.539623645, |diff|=2.413e-08"
+        },
+        {
+          "name": "metric brier_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.505990095, frozen=0.505990080, |diff|=1.458e-08"
+        },
+        {
+          "name": "metric accuracy_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.611353712, frozen=0.611353712, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric macro_f1_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.600319298, frozen=0.600319298, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric accuracy matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.640e-08"
+        },
+        {
+          "name": "metric macro_f1 matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=5.500e-08"
+        },
+        {
+          "name": "selective confidence_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=5.551e-17"
+        },
+        {
+          "name": "selective n_accepted matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_ties_at_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective actual_coverage matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_risk matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=5.551e-17"
+        },
+        {
+          "name": "selective selective_gain matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=6.939e-17"
+        },
+        {
+          "name": "selective selective_macro_f1 matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective full_coverage_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective aurc_prereg matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective aurc_tie_aware_step matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=2.776e-17"
+        },
+        {
+          "name": "temperature invariant: accuracy/Macro-F1 change exactly 0",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    "scratchcnn_seed2": {
+      "run_id": "scratchcnn_seed2",
+      "status": "PASS",
+      "n_checks": 33,
+      "n_failed": 0,
+      "observed_max_abs_logit_diff": 3.857678223084804e-06,
+      "observed_max_abs_prob_diff": 5.543298322585599e-07,
+      "observed_max_abs_confidence_diff": 5.543298322585599e-07,
+      "observed_max_abs_metric_diff": 4.449403046002942e-08,
+      "tolerances": {
+        "logit": 0.001,
+        "prob": 0.001,
+        "metric": 0.0001
+      },
+      "checks": [
+        {
+          "name": "row count = 229",
+          "passed": true,
+          "detail": "pipeline=229, frozen=229"
+        },
+        {
+          "name": "image order matches frozen val_predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "true labels match frozen",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "predicted labels identical to frozen (exact)",
+          "passed": true,
+          "detail": "differences=0"
+        },
+        {
+          "name": "logits max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=3.858e-06"
+        },
+        {
+          "name": "probabilities max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=5.543e-07"
+        },
+        {
+          "name": "confidence max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=5.543e-07"
+        },
+        {
+          "name": "checkpoint epoch matches frozen predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "metric accuracy_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.650655022, frozen=0.650655022, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric macro_f1_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.647295483, frozen=0.647295483, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=1.133641708, frozen=1.133641709, |diff|=1.631e-09"
+        },
+        {
+          "name": "metric nll_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=1.086965867, frozen=1.086965912, |diff|=4.449e-08"
+        },
+        {
+          "name": "metric ece15_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.161214849, frozen=0.161214827, |diff|=2.264e-08"
+        },
+        {
+          "name": "metric ece15_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.076916393, frozen=0.076916379, |diff|=1.401e-08"
+        },
+        {
+          "name": "metric brier_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.530559050, frozen=0.530559060, |diff|=1.038e-08"
+        },
+        {
+          "name": "metric brier_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.501987063, frozen=0.501987087, |diff|=2.417e-08"
+        },
+        {
+          "name": "metric accuracy_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.650655022, frozen=0.650655022, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric macro_f1_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.647295483, frozen=0.647295483, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric accuracy matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=9.370e-09"
+        },
+        {
+          "name": "metric macro_f1 matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.631e-09"
+        },
+        {
+          "name": "selective confidence_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=5.551e-17"
+        },
+        {
+          "name": "selective n_accepted matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_ties_at_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective actual_coverage matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_risk matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_gain matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=6.939e-18"
+        },
+        {
+          "name": "selective selective_macro_f1 matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective full_coverage_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective aurc_prereg matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=2.776e-17"
+        },
+        {
+          "name": "selective aurc_tie_aware_step matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "temperature invariant: accuracy/Macro-F1 change exactly 0",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    "resnet18_seed0": {
+      "run_id": "resnet18_seed0",
+      "status": "PASS",
+      "n_checks": 33,
+      "n_failed": 0,
+      "observed_max_abs_logit_diff": 1.8439819335469565e-05,
+      "observed_max_abs_prob_diff": 4.225677456504151e-06,
+      "observed_max_abs_confidence_diff": 4.225677456504151e-06,
+      "observed_max_abs_metric_diff": 7.953950434402834e-08,
+      "tolerances": {
+        "logit": 0.001,
+        "prob": 0.001,
+        "metric": 0.0001
+      },
+      "checks": [
+        {
+          "name": "row count = 229",
+          "passed": true,
+          "detail": "pipeline=229, frozen=229"
+        },
+        {
+          "name": "image order matches frozen val_predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "true labels match frozen",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "predicted labels identical to frozen (exact)",
+          "passed": true,
+          "detail": "differences=0"
+        },
+        {
+          "name": "logits max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=1.844e-05"
+        },
+        {
+          "name": "probabilities max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=4.226e-06"
+        },
+        {
+          "name": "confidence max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=4.226e-06"
+        },
+        {
+          "name": "checkpoint epoch matches frozen predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "metric accuracy_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.943231441, frozen=0.943231441, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric macro_f1_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.944242856, frozen=0.944242856, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric nll_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.205859139, frozen=0.205859123, |diff|=1.649e-08"
+        },
+        {
+          "name": "metric nll_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.174194877, frozen=0.174194798, |diff|=7.954e-08"
+        },
+        {
+          "name": "metric ece15_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.053092537, frozen=0.053092554, |diff|=1.624e-08"
+        },
+        {
+          "name": "metric ece15_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.041168400, frozen=0.041168366, |diff|=3.322e-08"
+        },
+        {
+          "name": "metric brier_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.095640844, frozen=0.095640856, |diff|=1.207e-08"
+        },
+        {
+          "name": "metric brier_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.088620854, frozen=0.088620843, |diff|=1.101e-08"
+        },
+        {
+          "name": "metric accuracy_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.943231441, frozen=0.943231441, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric macro_f1_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.944242856, frozen=0.944242856, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric accuracy matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=2.238e-08"
+        },
+        {
+          "name": "metric macro_f1 matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.649e-08"
+        },
+        {
+          "name": "selective confidence_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_accepted matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_ties_at_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective actual_coverage matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.110e-16"
+        },
+        {
+          "name": "selective selective_risk matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=9.194e-17"
+        },
+        {
+          "name": "selective selective_gain matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=9.714e-17"
+        },
+        {
+          "name": "selective selective_macro_f1 matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.110e-16"
+        },
+        {
+          "name": "selective full_coverage_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.110e-16"
+        },
+        {
+          "name": "selective aurc_prereg matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=7.980e-17"
+        },
+        {
+          "name": "selective aurc_tie_aware_step matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=8.066e-17"
+        },
+        {
+          "name": "temperature invariant: accuracy/Macro-F1 change exactly 0",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    "resnet18_seed1": {
+      "run_id": "resnet18_seed1",
+      "status": "PASS",
+      "n_checks": 33,
+      "n_failed": 0,
+      "observed_max_abs_logit_diff": 1.8124633789362576e-05,
+      "observed_max_abs_prob_diff": 2.1223958155958123e-06,
+      "observed_max_abs_confidence_diff": 2.1223958155958123e-06,
+      "observed_max_abs_metric_diff": 4.859558065672953e-08,
+      "tolerances": {
+        "logit": 0.001,
+        "prob": 0.001,
+        "metric": 0.0001
+      },
+      "checks": [
+        {
+          "name": "row count = 229",
+          "passed": true,
+          "detail": "pipeline=229, frozen=229"
+        },
+        {
+          "name": "image order matches frozen val_predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "true labels match frozen",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "predicted labels identical to frozen (exact)",
+          "passed": true,
+          "detail": "differences=0"
+        },
+        {
+          "name": "logits max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=1.812e-05"
+        },
+        {
+          "name": "probabilities max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=2.122e-06"
+        },
+        {
+          "name": "confidence max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=2.122e-06"
+        },
+        {
+          "name": "checkpoint epoch matches frozen predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "metric accuracy_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.938864629, frozen=0.938864629, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric macro_f1_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.942193841, frozen=0.942193841, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.205921165, frozen=0.205921137, |diff|=2.798e-08"
+        },
+        {
+          "name": "metric nll_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.165624306, frozen=0.165624302, |diff|=3.435e-09"
+        },
+        {
+          "name": "metric ece15_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.061601882, frozen=0.061601834, |diff|=4.761e-08"
+        },
+        {
+          "name": "metric ece15_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.040250041, frozen=0.040250089, |diff|=4.860e-08"
+        },
+        {
+          "name": "metric brier_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.094651358, frozen=0.094651334, |diff|=2.434e-08"
+        },
+        {
+          "name": "metric brier_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.090063456, frozen=0.090063484, |diff|=2.832e-08"
+        },
+        {
+          "name": "metric accuracy_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.938864629, frozen=0.938864629, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric macro_f1_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.942193841, frozen=0.942193841, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric accuracy matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.952e-08"
+        },
+        {
+          "name": "metric macro_f1 matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=2.798e-08"
+        },
+        {
+          "name": "selective confidence_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_accepted matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_ties_at_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective actual_coverage matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_risk matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_gain matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=3.469e-17"
+        },
+        {
+          "name": "selective selective_macro_f1 matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective full_coverage_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.110e-16"
+        },
+        {
+          "name": "selective aurc_prereg matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=3.296e-17"
+        },
+        {
+          "name": "selective aurc_tie_aware_step matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=3.469e-17"
+        },
+        {
+          "name": "temperature invariant: accuracy/Macro-F1 change exactly 0",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    "resnet18_seed2": {
+      "run_id": "resnet18_seed2",
+      "status": "PASS",
+      "n_checks": 33,
+      "n_failed": 0,
+      "observed_max_abs_logit_diff": 2.0490411376528073e-05,
+      "observed_max_abs_prob_diff": 3.3678071729159598e-06,
+      "observed_max_abs_confidence_diff": 3.0432889255305184e-06,
+      "observed_max_abs_metric_diff": 1.9791718952610893e-07,
+      "tolerances": {
+        "logit": 0.001,
+        "prob": 0.001,
+        "metric": 0.0001
+      },
+      "checks": [
+        {
+          "name": "row count = 229",
+          "passed": true,
+          "detail": "pipeline=229, frozen=229"
+        },
+        {
+          "name": "image order matches frozen val_predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "true labels match frozen",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "predicted labels identical to frozen (exact)",
+          "passed": true,
+          "detail": "differences=0"
+        },
+        {
+          "name": "logits max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=2.049e-05"
+        },
+        {
+          "name": "probabilities max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=3.368e-06"
+        },
+        {
+          "name": "confidence max |diff| <= 0.001",
+          "passed": true,
+          "detail": "max|diff|=3.043e-06"
+        },
+        {
+          "name": "checkpoint epoch matches frozen predictions",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "metric accuracy_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.938864629, frozen=0.938864629, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric macro_f1_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.939190318, frozen=0.939190318, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.217897786, frozen=0.217897970, |diff|=1.839e-07"
+        },
+        {
+          "name": "metric nll_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.197834439, frozen=0.197834637, |diff|=1.979e-07"
+        },
+        {
+          "name": "metric ece15_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.057603099, frozen=0.057603144, |diff|=4.524e-08"
+        },
+        {
+          "name": "metric ece15_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.023067609, frozen=0.023067624, |diff|=1.463e-08"
+        },
+        {
+          "name": "metric brier_before matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.098383870, frozen=0.098383941, |diff|=7.114e-08"
+        },
+        {
+          "name": "metric brier_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.094129822, frozen=0.094129897, |diff|=7.501e-08"
+        },
+        {
+          "name": "metric accuracy_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.938864629, frozen=0.938864629, |diff|=1.110e-16"
+        },
+        {
+          "name": "metric macro_f1_after matches frozen calibration_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "pipeline=0.939190318, frozen=0.939190318, |diff|=0.000e+00"
+        },
+        {
+          "name": "metric accuracy matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.952e-08"
+        },
+        {
+          "name": "metric macro_f1 matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "metric nll matches run_status.json (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.839e-07"
+        },
+        {
+          "name": "selective confidence_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_accepted matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective n_ties_at_threshold matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective actual_coverage matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective selective_risk matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=3.816e-17"
+        },
+        {
+          "name": "selective selective_gain matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=9.714e-17"
+        },
+        {
+          "name": "selective selective_macro_f1 matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=0.000e+00"
+        },
+        {
+          "name": "selective full_coverage_accuracy matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=1.110e-16"
+        },
+        {
+          "name": "selective aurc_prereg matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=9.021e-17"
+        },
+        {
+          "name": "selective aurc_tie_aware_step matches frozen selective_metrics.csv (<= 0.0001)",
+          "passed": true,
+          "detail": "|diff|=9.021e-17"
+        },
+        {
+          "name": "temperature invariant: accuracy/Macro-F1 change exactly 0",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    }
+  },
+  "clip_reference": {
+    "status": "PASS",
+    "experiment": "E2",
+    "scope": "exploratory; outside H1\u2013H4; validated on frozen web-validation artifacts only (no CLIP inference)",
+    "n_checks": 27,
+    "n_failed": 0,
+    "checks": [
+      {
+        "name": "CLIP val_predictions.csv frozen SHA-256",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP model identifier",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP resolved revision",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP weight SHA-256",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP weight size",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP frozen prompts list",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP prompt-list SHA-256",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor do_resize",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor size",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor resample",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor do_center_crop",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor crop_size",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor do_rescale",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor do_convert_rgb",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor rescale_factor",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor image_mean",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP processor image_std",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP tokenizer max length",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP raw logit scale",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP predictions rows = 229",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP logits = similarity * exp(logit_scale)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP y_pred = argmax(similarity)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "CLIP metrics.json accuracy matches recomputation",
+        "passed": true,
+        "detail": "0.947598253275"
+      },
+      {
+        "name": "CLIP metrics.json macro_precision matches recomputation",
+        "passed": true,
+        "detail": "0.947183500720"
+      },
+      {
+        "name": "CLIP metrics.json macro_recall matches recomputation",
+        "passed": true,
+        "detail": "0.946505540999"
+      },
+      {
+        "name": "CLIP metrics.json macro_f1 matches recomputation",
+        "passed": true,
+        "detail": "0.945563140333"
+      },
+      {
+        "name": "CLIP metrics.json nll matches recomputation",
+        "passed": true,
+        "detail": "0.203895198850"
+      }
+    ],
+    "recomputed_metrics": {
+      "accuracy": 0.9475982532751092,
+      "macro_precision": 0.9471835007203999,
+      "macro_recall": 0.946505540998962,
+      "macro_f1": 0.9455631403326585,
+      "nll": 0.2038951988496086
+    }
+  },
+  "bootstrap_smoke": {
+    "status": "PASS",
+    "n_checks": 16,
+    "n_failed": 0,
+    "checks": [
+      {
+        "name": "fast macro-F1 matches sklearn macro-F1",
+        "passed": true,
+        "detail": "fast=0.984990619137, sklearn=0.984990619137"
+      },
+      {
+        "name": "H1 synthetic: domain drop point = 1.0",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H1 synthetic: CI = [1.0, 1.0]",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H1 synthetic: classification supported",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H1 synthetic: overall fully supported",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H2 synthetic: seed-averaged delta = 1.0",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H2 synthetic: CI = [1.0, 1.0]",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H2 synthetic: classification supported",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H2 synthetic: deterministic (repeat identical)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H3b synthetic: NLL delta 0, no detectable change",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H3b synthetic: accuracy unchanged by construction",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H4 synthetic: full acceptance -> delta_SA = 0 for every model",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H4 synthetic: coverage = 1.0",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H4 synthetic: inconclusive (CI includes 0)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "H4 synthetic: observed coverage 0 -> degenerate / not estimable",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "cluster bootstrap: 5 clusters x 4 photos, whole clusters resampled",
+        "passed": true,
+        "detail": ""
+      }
+    ]
+  },
+  "outputs": {
+    "predictions_dir": "results/dry_run_validation/predictions",
+    "results_dir": "results/dry_run_validation",
+    "prediction_files": [
+      "scratchcnn_seed0.csv",
+      "scratchcnn_seed1.csv",
+      "scratchcnn_seed2.csv",
+      "resnet18_seed0.csv",
+      "resnet18_seed1.csv",
+      "resnet18_seed2.csv"
+    ]
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-20T21:08:47.388982+00:00",
+    "python": "3.12.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "torch": "2.14.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "pillow": "13.0.0",
+    "device": "cpu",
+    "batch_size": 32,
+    "protocol_id": "final_experiment_freeze_v1.0_2026-12-21",
+    "seed_policy_status": "proposed_awaiting_user_approval"
+  },
+  "note": "Validation-only dry-run. No phone-test image was opened, decoded, hashed or evaluated."
+}
