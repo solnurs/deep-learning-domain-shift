@@ -1,0 +1,176 @@
+{
+ "screened_thumbnails_by_class": {
+  "apple": 157,
+  "banana": 172,
+  "bell_pepper": 217,
+  "carrot": 162,
+  "cucumber": 380,
+  "lemon": 300,
+  "onion": 200,
+  "orange": 315,
+  "potato": 252,
+  "tomato": 157
+ },
+ "accepted_by_class": {
+  "apple": 116,
+  "banana": 106,
+  "bell_pepper": 91,
+  "carrot": 93,
+  "cucumber": 127,
+  "lemon": 75,
+  "onion": 101,
+  "orange": 100,
+  "potato": 97,
+  "tomato": 105
+ },
+ "accepted_by_class_source": {
+  "apple": {
+   "openimages": 116
+  },
+  "banana": {
+   "openimages": 106
+  },
+  "bell_pepper": {
+   "openimages": 45,
+   "wikimedia_commons": 46
+  },
+  "carrot": {
+   "openimages": 93
+  },
+  "cucumber": {
+   "openimages": 33,
+   "wikimedia_commons": 94
+  },
+  "lemon": {
+   "wikimedia_commons": 75
+  },
+  "onion": {
+   "wikimedia_commons": 101
+  },
+  "orange": {
+   "openimages": 100
+  },
+  "potato": {
+   "openimages": 19,
+   "wikimedia_commons": 78
+  },
+  "tomato": {
+   "openimages": 105
+  }
+ },
+ "rejection_reasons": {
+  "TITLE_CONFLICT": 50,
+  "ART": 104,
+  "PROC": 409,
+  "LOWQ": 48,
+  "PERSON": 74,
+  "WRONG": 88,
+  "MULTI": 155,
+  "OTHER": 205,
+  "PLANT": 168
+ },
+ "rejection_reasons_by_class": {
+  "apple": {
+   "TITLE_CONFLICT": 7,
+   "OTHER": 4,
+   "LOWQ": 11,
+   "PROC": 14,
+   "ART": 4,
+   "PERSON": 1
+  },
+  "banana": {
+   "TITLE_CONFLICT": 11,
+   "ART": 16,
+   "PERSON": 10,
+   "PLANT": 8,
+   "PROC": 14,
+   "OTHER": 1,
+   "MULTI": 5,
+   "LOWQ": 1
+  },
+  "bell_pepper": {
+   "TITLE_CONFLICT": 7,
+   "PROC": 23,
+   "MULTI": 33,
+   "LOWQ": 1,
+   "PLANT": 24,
+   "WRONG": 23,
+   "PERSON": 6,
+   "OTHER": 6,
+   "ART": 3
+  },
+  "carrot": {
+   "PERSON": 1,
+   "PROC": 57,
+   "LOWQ": 2,
+   "PLANT": 4,
+   "OTHER": 2,
+   "WRONG": 2,
+   "MULTI": 1
+  },
+  "cucumber": {
+   "TITLE_CONFLICT": 4,
+   "PROC": 69,
+   "PERSON": 19,
+   "OTHER": 21,
+   "PLANT": 62,
+   "ART": 11,
+   "MULTI": 56,
+   "WRONG": 11
+  },
+  "lemon": {
+   "OTHER": 107,
+   "ART": 16,
+   "PROC": 28,
+   "MULTI": 9,
+   "PERSON": 14,
+   "PLANT": 37,
+   "WRONG": 13,
+   "TITLE_CONFLICT": 1
+  },
+  "onion": {
+   "PROC": 23,
+   "PERSON": 9,
+   "MULTI": 28,
+   "WRONG": 12,
+   "PLANT": 14,
+   "OTHER": 6,
+   "ART": 5,
+   "LOWQ": 1,
+   "TITLE_CONFLICT": 1
+  },
+  "orange": {
+   "TITLE_CONFLICT": 15,
+   "ART": 13,
+   "PROC": 96,
+   "LOWQ": 29,
+   "PERSON": 2,
+   "WRONG": 23,
+   "MULTI": 4,
+   "OTHER": 26,
+   "PLANT": 7
+  },
+  "potato": {
+   "TITLE_CONFLICT": 2,
+   "PROC": 53,
+   "OTHER": 28,
+   "WRONG": 2,
+   "PLANT": 5,
+   "ART": 36,
+   "MULTI": 17,
+   "PERSON": 12
+  },
+  "tomato": {
+   "TITLE_CONFLICT": 2,
+   "MULTI": 2,
+   "PROC": 32,
+   "OTHER": 4,
+   "PLANT": 7,
+   "WRONG": 2,
+   "LOWQ": 3
+  }
+ },
+ "notes": "Screening incomplete for lemon (3 of 4 planned batches; target 150) and no onion batches beyond 2 (102 accepted of 150 target); onion 102 accepted from 200 screened; other classes screened on Open Images strict pool and supplemented with Commons where needed.",
+ "estimated_original_download_gb": 2.43,
+ "shortlist_rows": 1011
+}
