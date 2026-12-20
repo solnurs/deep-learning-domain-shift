@@ -2,53 +2,55 @@
  "total_shortlisted": 1111,
  "download_ok": 1108,
  "download_failed": 3,
- "final_accepted": 958,
- "total_rejected": 153,
+ "final_accepted": 1146,
+ "total_rejected": 182,
  "accepted_by_class": {
   "apple": 102,
-  "banana": 85,
-  "bell_pepper": 97,
-  "carrot": 84,
+  "banana": 102,
+  "bell_pepper": 106,
+  "carrot": 152,
   "cucumber": 112,
-  "lemon": 96,
-  "onion": 95,
-  "orange": 69,
+  "lemon": 100,
+  "onion": 135,
+  "orange": 109,
   "potato": 121,
-  "tomato": 97
+  "tomato": 107
  },
  "accepted_by_class_source": {
   "apple": {
    "openimages": 102
   },
   "banana": {
-   "openimages": 85
+   "openimages": 102
   },
   "bell_pepper": {
    "openimages": 56,
-   "wikimedia_commons": 41
+   "wikimedia_commons": 50
   },
   "carrot": {
-   "openimages": 84
+   "openimages": 95,
+   "wikimedia_commons": 57
   },
   "cucumber": {
    "openimages": 25,
    "wikimedia_commons": 87
   },
   "lemon": {
-   "wikimedia_commons": 96
+   "wikimedia_commons": 100
   },
   "onion": {
-   "wikimedia_commons": 95
+   "wikimedia_commons": 135
   },
   "orange": {
-   "openimages": 69
+   "openimages": 84,
+   "wikimedia_commons": 25
   },
   "potato": {
    "openimages": 14,
    "wikimedia_commons": 107
   },
   "tomato": {
-   "openimages": 97
+   "openimages": 107
   }
  },
  "rejected_by_reason": {
@@ -200,5 +202,94 @@
    "original_via_thumb_php": 449,
    "cached": 5
   }
- }
+ },
+ "stage": "Step 1c/2b top-up completed",
+ "below_100_classes": [],
+ "step1c_summary": {
+  "screened_new_candidates": 217,
+  "downloaded_ok": 217,
+  "newly_accepted": 188,
+  "newly_rejected": 29,
+  "newly_accepted_by_class": {
+   "banana": 17,
+   "bell_pepper": 9,
+   "carrot": 68,
+   "lemon": 4,
+   "onion": 40,
+   "orange": 40,
+   "tomato": 10
+  },
+  "newly_rejected_by_reason": {
+   "CROP_TOO_SMALL": 7,
+   "TITLE_CONFLICT": 6,
+   "VISUAL2_MULTI": 5,
+   "VISUAL2_OTHER": 5,
+   "VISUAL2_PERSON": 2,
+   "VISUAL2_PROC": 2,
+   "EXACT_DUPLICATE": 1,
+   "VISUAL2_PLANT": 1
+  },
+  "rejected_by_class": {
+   "banana": {
+    "CROP_TOO_SMALL": 3
+   },
+   "carrot": {
+    "CROP_TOO_SMALL": 4,
+    "VISUAL2_MULTI": 3,
+    "VISUAL2_PROC": 2
+   },
+   "onion": {
+    "TITLE_CONFLICT": 6,
+    "EXACT_DUPLICATE": 1,
+    "VISUAL2_PLANT": 1
+   },
+   "orange": {
+    "VISUAL2_OTHER": 5,
+    "VISUAL2_MULTI": 1
+   },
+   "tomato": {
+    "VISUAL2_PERSON": 2,
+    "VISUAL2_MULTI": 1
+   }
+  }
+ },
+ "near_dup_all_groups": {
+  "G001": [
+   "commons_2ebaf58b8a26",
+   "commons_f8d3bd01504d"
+  ],
+  "G002": [
+   "commons_f14682fc2582"
+  ],
+  "G003": [
+   "commons_d15c800f9d23",
+   "commons_fbe0a7964e36"
+  ],
+  "G004": [
+   "oi_10c2f1a1112c2b73",
+   "oi_464e313fda54745b"
+  ],
+  "G005": [
+   "oi_231212f50571bce2",
+   "oi_c6f88c9e3afc46c5"
+  ],
+  "G006": [
+   "oi_6df95fd977ae5381",
+   "oi_2df265ce586727d4"
+  ],
+  "G007": [
+   "commons_3a8280429bf6",
+   "commons_563d3db03fa2"
+  ],
+  "G008": [
+   "commons_cbc46c0ca5b8",
+   "commons_8605cf9e26f5"
+  ],
+  "G009": [
+   "commons_831f80dd09fb",
+   "commons_c0f41a2d074d"
+  ]
+ },
+ "pairs_9_14_note": "All 60 pHash 9-14 pairs reviewed: first 36 visually; remaining 24 visually reviewed (sheet review_pairs_9_14_rest). Only explicit same-title series pairs G006 (\u00c4pple #1/#2) and G007 (Zitronen1/2) grouped; no other related pairs confirmed.",
+ "leakage_step1c_note": "New 203 pending candidates checked: 0 exact, 0 pHash<=8; min distance 13 (commons_43504e75b5f9 onion view vs test cucumber_s4_flash)."
 }

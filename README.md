@@ -6,7 +6,7 @@ DSSC5113 Final Project — Option A (individual work).
 
 **Scope (final):** two models — **E0 Scratch CNN** and **E1 Fine-tuned ResNet-18** — each trained with random seeds 0, 1, 2. Primary metric: macro-F1. CLIP zero-shot is not part of this project.
 
-**Status:** phone test set validated, frozen and pushed to the public GitHub repository (commit `8a4e26329ac746583fa85641ecec1643b6148b10`, tag `test-set-lock`; see [Test-set lock](#test-set-lock)). Training data: Step 2 download and full-resolution QC complete — **958 clean images accepted**; 7 classes are still below 100 after full QC. Train/validation splitting and model training have not started.
+**Status:** phone test set validated, frozen and pushed to the public GitHub repository (commit `8a4e26329ac746583fa85641ecec1643b6148b10`, tag `test-set-lock`; see [Test-set lock](#test-set-lock)). Training data: Step 2 + limited Step 1c/2b top-up download and full-resolution QC complete — **1,146 clean images accepted**; all 10 classes have at least 100 images. Train/validation splitting and model training have not started.
 
 ---
 
@@ -121,16 +121,16 @@ The same 10 class definitions and class IDs apply to all training images. In add
 
 ---
 
-## Training data — Step 2 status (download + full-resolution QC)
+## Training data — final status (Step 2 + Step 1c/2b top-up)
 
-- **Source manifests:** `data/manifests/step1_candidate_shortlist.csv` (1,111 screened candidates) → `data/manifests/step2_final_manifest.csv` (958 final accepted images with attribution, crop coordinates, hashes and group IDs) and `data/manifests/step2_rejected_audit.csv` (153 rejection records).
-- **Downloads:** 1,108 of 1,111 originals obtained (654/657 Open Images; 454/454 Commons); 3 Open Images candidates failed all size variants and were not replaced. Open Images originals were fetched at the best available Flickr size (`k` 2048 preferentially; logged per image). Commons originals were obtained at original width via `commons.wikimedia.org/w/thumb.php` after the upload host returned HTTP 429; every download is logged in `step2_download_log_*.csv`.
-- **Full-resolution QC:** 78 Open Images crops rejected for being <224×224 (no upscaling), 3 download failures, and 72 candidates rejected at the second visual QC (processed/multi-class/person/plant/wrong/art/low quality); 153 total rejections.
-- **Final accepted counts:** apple 102, banana 85, bell_pepper 97, carrot 84, cucumber 112, lemon 96, onion 95, orange 69, potato 121, tomato 97 — **total 958**.
-- **Below 100 after Step 2:** banana (85), bell_pepper (97), carrot (84), lemon (96), onion (95), orange (69), tomato (97). A further targeted top-up is required before splitting if the ≥100 target is to be met; no standards were lowered.
-- **Duplicates / groups:** 0 exact SHA-256 duplicates; 5 near-duplicate pairs at pHash ≤8 (clusters G001–G005) plus 2 manually confirmed series pairs at distance 9–14 (G006, G007) share group IDs; all other images keep singleton group IDs. 9–14-bit pairs were reviewed manually; unrelated pairs were kept ungrouped.
-- **Leakage:** 0 exact hash matches and 0 pHash matches ≤8 against the frozen test set (minimum distance 11; 16 candidate–test comparisons at 9–14 bits, 2 same-class comparisons visually inspected and clearly different). No test file was modified.
-- **Raw data:** originals and OI crops are stored in `data/raw/` (gitignored, 940 MB total: 271 MB Open Images, 574 MB Commons, 95 MB crops).
+- **Source manifests:** `data/manifests/step1_candidate_shortlist.csv` (1,111 screened candidates) + Step 1c/2b top-up (217 screened candidates) → `data/manifests/step2_final_manifest.csv` (**1,146 final accepted images** with attribution, crop coordinates, hashes and group IDs) and `data/manifests/step2_rejected_audit.csv` (**182 rejection records**).
+- **Downloads:** 1,325 of 1,328 candidate originals obtained (Step 2: 654/657 Open Images, 454/454 Commons; Step 1c: 68/68 Open Images, 149/149 Commons); 3 Open Images candidates failed all size variants and were not replaced. Open Images originals were fetched at the best available Flickr size (`k` 2048 preferentially; logged per image). Commons originals were obtained at original width via `commons.wikimedia.org/w/thumb.php` after the upload host returned HTTP 429; every download is logged in `step2_download_log_*.csv` and `step2b_download_log_*.csv`.
+- **Full-resolution QC:** Step 2: 78 Open Images crops rejected for being <224×224 (no upscaling), 3 download failures, and 72 candidates rejected at the second visual QC; Step 1c: 7 crops <224×224, 6 title-conflict shallots, 1 exact duplicate, and 15 second-QC rejections; 182 total rejections.
+- **Final accepted counts (after Step 1c/2b):** apple 102, banana 102, bell_pepper 106, carrot 152, cucumber 112, lemon 100, onion 135, orange 109, potato 121, tomato 107 — **total 1,146** (Open Images 585, Commons 561).
+- **Classes below 100:** none. The limited Step 1c/2b top-up added 188 accepted images (banana +17, bell_pepper +9, carrot +68, lemon +4, onion +40, orange +40, tomato +10) and rejected 29 (7 crop too small, 6 title-conflict shallots, 1 exact duplicate, 15 second-QC). No further expansion is planned.
+- **Duplicates / groups:** 1 exact SHA-256 duplicate removed (`commons_5f63c49d00fa` → canonical `commons_a18b1e03d6a0`); near-duplicate/series groups G001–G009 share group IDs (G002 is a singleton after its partner was rejected in second QC; G008/G009 are new carrot pairs from Step 1c). All 60 pHash 9–14 pairs were reviewed; besides G006/G007 no other related pairs were confirmed.
+- **Leakage:** 0 exact hash matches and 0 pHash matches ≤8 against the frozen test set (including the 203 new Step 1c candidates; minimum distance 11 for Step 2 and 13 for Step 1c; same-class 9–14-bit comparisons visually inspected and clearly different). No test file was modified.
+- **Raw data:** originals and OI crops are stored in `data/raw/` (gitignored, 1.1 GB total: 299 MB Open Images, 769 MB Commons, 104 MB crops).
 
 ---
 
