@@ -1,0 +1,189 @@
+{
+  "protocol_id": "clip_exploratory_protocol_v1.1_2026-12-21",
+  "protocol_document": "docs/clip_exploratory_protocol.md",
+  "amendment_id": "prereg_amendment_2026-12-21_clip_e2",
+  "amendment_document": "docs/preregistration_amendment_clip_2026-12-21.md",
+  "experiment": "E2",
+  "status": "exploratory",
+  "created_at_utc": "2026-12-20T19:44:30.476540+00:00",
+  "model": {
+    "identifier": "openai/clip-vit-base-patch32",
+    "architecture": "CLIP ViT-B/32",
+    "weights_source": "OpenAI CLIP ViT-B/32 pretrained weights via Hugging Face Hub openai/clip-vit-base-patch32",
+    "pretrained": true,
+    "fine_tuning": false,
+    "resolved_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "weight_files_sha256": {
+      "pytorch_model.bin": {
+        "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+        "size_bytes": 605247071
+      }
+    },
+    "auxiliary_file_sha256": {
+      "config.json": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "tokenizer_config.json": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+      "merges.txt": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+    }
+  },
+  "prompts": {
+    "count": 10,
+    "one_per_class": true,
+    "ensembling": false,
+    "tuning": false,
+    "prompts_in_class_id_order": [
+      "a photo of an apple",
+      "a photo of a banana",
+      "a photo of a bell pepper",
+      "a photo of a carrot",
+      "a photo of a cucumber",
+      "a photo of a lemon",
+      "a photo of an onion",
+      "a photo of an orange",
+      "a photo of a potato",
+      "a photo of a tomato"
+    ],
+    "prompt_list_sha256": "edff5ead5a1499f6d73e273ade5291e2419624cc073fa315a5133c98a89b7778",
+    "hash_specification": "SHA-256 over UTF-8 of the 10 prompt strings joined by '\\n' in class_id order 0..9 (no trailing newline)"
+  },
+  "class_mapping": [
+    {
+      "class_id": 0,
+      "class_name": "apple",
+      "prompt": "a photo of an apple"
+    },
+    {
+      "class_id": 1,
+      "class_name": "banana",
+      "prompt": "a photo of a banana"
+    },
+    {
+      "class_id": 2,
+      "class_name": "bell_pepper",
+      "prompt": "a photo of a bell pepper"
+    },
+    {
+      "class_id": 3,
+      "class_name": "carrot",
+      "prompt": "a photo of a carrot"
+    },
+    {
+      "class_id": 4,
+      "class_name": "cucumber",
+      "prompt": "a photo of a cucumber"
+    },
+    {
+      "class_id": 5,
+      "class_name": "lemon",
+      "prompt": "a photo of a lemon"
+    },
+    {
+      "class_id": 6,
+      "class_name": "onion",
+      "prompt": "a photo of an onion"
+    },
+    {
+      "class_id": 7,
+      "class_name": "orange",
+      "prompt": "a photo of an orange"
+    },
+    {
+      "class_id": 8,
+      "class_name": "potato",
+      "prompt": "a photo of a potato"
+    },
+    {
+      "class_id": 9,
+      "class_name": "tomato",
+      "prompt": "a photo of a tomato"
+    }
+  ],
+  "preprocessing": {
+    "framework": "Hugging Face transformers CLIPProcessor / CLIPImageProcessor official defaults",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 224
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "do_convert_rgb": true
+  },
+  "logit_scale": {
+    "source": "pretrained model.logit_scale",
+    "raw": 4.605170249938965,
+    "exp": 100.00000639508755,
+    "raw_finite": true,
+    "exp_finite": true,
+    "exp_positive": true
+  },
+  "logits_formula": "logits = cosine_similarity * exp(model.logit_scale)",
+  "nll_convention": {
+    "definition": "p = softmax(logits, axis=1); NLL = -mean(ln clip(p[y_true], 1e-300)); natural logarithm",
+    "logit_scale": "pretrained model.logit_scale (raw and exp values recorded); not tuned",
+    "logits_formula": "logits = cosine_similarity * exp(model.logit_scale)",
+    "exploratory": true,
+    "calibrated_probabilities": false,
+    "directly_comparable_to_E0_E1_NLL": false,
+    "calibration_or_temperature_tuning": false
+  },
+  "inference": {
+    "batch_size": 32,
+    "precision": "float32",
+    "amp": false,
+    "model_eval_mode": true,
+    "torch_no_grad": true,
+    "seed": 2026,
+    "device": "mps",
+    "two_identical_passes": true
+  },
+  "dataset": {
+    "split": "validation",
+    "manifest": "data/manifests/val.csv",
+    "manifest_sha256": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+    "n_images": 229,
+    "class_counts": {
+      "apple": 19,
+      "banana": 25,
+      "bell_pepper": 19,
+      "carrot": 27,
+      "cucumber": 20,
+      "lemon": 20,
+      "onion": 22,
+      "orange": 24,
+      "potato": 32,
+      "tomato": 21
+    }
+  },
+  "environment": {
+    "python": "3.12.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "torch": "2.14.0",
+    "torchvision": "0.29.0",
+    "transformers": "5.27.0",
+    "huggingface_hub": "2.6.0",
+    "safetensors": "0.8.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.7"
+  }
+}

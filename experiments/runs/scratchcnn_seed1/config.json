@@ -1,0 +1,52 @@
+{
+  "run_id": "scratchcnn_seed1",
+  "model": "scratchcnn",
+  "seed": 1,
+  "training": {
+    "model": "scratchcnn",
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "shuffle": true,
+    "drop_last": false,
+    "loss": "CrossEntropyLoss",
+    "epochs": 5,
+    "scheduler": "CosineAnnealingLR",
+    "t_max": 5,
+    "eta_min": 1e-06,
+    "precision": "fp32",
+    "amp": false,
+    "early_stopping": null,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+  "dataset_version": "train-693c32d1_val-4582ace7",
+  "git_commit": "03d217c49f54920b2a2bad7d009b1fc44fd1ec43",
+  "environment": {
+    "environment": "colab",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "cudnn_version": 92400,
+    "mps_available": false,
+    "gpu_count": 1,
+    "gpu_name": "Tesla T4",
+    "gpu_total_memory_gb": 15.64,
+    "nvidia_smi": "Sun Dec 20 12:34:04 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n| N/A   77C    P0             30W /   70W |    1893MiB /  15360MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            3884      C   /usr/bin/python3                       1890MiB |\n+-----------------------------------------------------------------------------------------+"
+  },
+  "created_at_utc": "2026-12-20T12:34:04.636387+00:00"
+}

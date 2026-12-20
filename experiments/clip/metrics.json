@@ -1,0 +1,250 @@
+{
+  "protocol_id": "clip_exploratory_protocol_v1.1_2026-12-21",
+  "experiment": "E2",
+  "split": "validation",
+  "n": 229,
+  "class_counts": {
+    "apple": 19,
+    "banana": 25,
+    "bell_pepper": 19,
+    "carrot": 27,
+    "cucumber": 20,
+    "lemon": 20,
+    "onion": 22,
+    "orange": 24,
+    "potato": 32,
+    "tomato": 21
+  },
+  "accuracy": 0.9475982532751092,
+  "macro_precision": 0.9471835007203999,
+  "macro_recall": 0.946505540998962,
+  "macro_f1": 0.9455631403326585,
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "apple",
+      "precision": 0.8260869565217391,
+      "recall": 1.0,
+      "f1": 0.9047619047619048,
+      "support": 19
+    },
+    {
+      "class_id": 1,
+      "class_name": "banana",
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1": 0.9795918367346939,
+      "support": 25
+    },
+    {
+      "class_id": 2,
+      "class_name": "bell_pepper",
+      "precision": 0.9,
+      "recall": 0.9473684210526315,
+      "f1": 0.9230769230769231,
+      "support": 19
+    },
+    {
+      "class_id": 3,
+      "class_name": "carrot",
+      "precision": 0.9629629629629629,
+      "recall": 0.9629629629629629,
+      "f1": 0.9629629629629629,
+      "support": 27
+    },
+    {
+      "class_id": 4,
+      "class_name": "cucumber",
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1": 0.95,
+      "support": 20
+    },
+    {
+      "class_id": 5,
+      "class_name": "lemon",
+      "precision": 0.9473684210526315,
+      "recall": 0.9,
+      "f1": 0.9230769230769231,
+      "support": 20
+    },
+    {
+      "class_id": 6,
+      "class_name": "onion",
+      "precision": 1.0,
+      "recall": 0.9545454545454546,
+      "f1": 0.9767441860465116,
+      "support": 22
+    },
+    {
+      "class_id": 7,
+      "class_name": "orange",
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1": 0.9166666666666666,
+      "support": 24
+    },
+    {
+      "class_id": 8,
+      "class_name": "potato",
+      "precision": 0.96875,
+      "recall": 0.96875,
+      "f1": 0.96875,
+      "support": 32
+    },
+    {
+      "class_id": 9,
+      "class_name": "tomato",
+      "precision": 1.0,
+      "recall": 0.9047619047619048,
+      "f1": 0.95,
+      "support": 21
+    }
+  ],
+  "confusion_matrix": [
+    [
+      19,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      18,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      26,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      19,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      21,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      22,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      19
+    ]
+  ],
+  "nll": 0.2038951988496086,
+  "nll_convention": {
+    "definition": "p = softmax(logits, axis=1); NLL = -mean(ln clip(p[y_true], 1e-300)); natural logarithm",
+    "logit_scale": "pretrained model.logit_scale (raw and exp values recorded); not tuned",
+    "logits_formula": "logits = cosine_similarity * exp(model.logit_scale)",
+    "exploratory": true,
+    "calibrated_probabilities": false,
+    "directly_comparable_to_E0_E1_NLL": false,
+    "calibration_or_temperature_tuning": false
+  },
+  "logit_scale": {
+    "source": "pretrained model.logit_scale",
+    "raw": 4.605170249938965,
+    "exp": 100.00000639508755,
+    "raw_finite": true,
+    "exp_finite": true,
+    "exp_positive": true
+  },
+  "model_loading_time_sec": 2.0750059580313973,
+  "inference_time_sec": 6.331640332995448,
+  "inference_ms_per_image": 27.64908442356091,
+  "inference_time_pass2_sec": 5.578928292030469,
+  "weights_source": "local_cache",
+  "caveats": "Cosine similarities are not calibrated probabilities; softmax(logits) are not calibrated probabilities; CLIP NLL is exploratory and not directly comparable to E0/E1 NLL."
+}

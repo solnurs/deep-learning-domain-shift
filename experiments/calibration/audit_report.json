@@ -1,0 +1,530 @@
+{
+  "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+  "timestamp_utc": "2026-12-20T17:29:41.547469+00:00",
+  "validation_manifest_sha256": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+  "phone_test_used": false,
+  "inputs": [
+    "experiments/runs/scratchcnn_seed0/val_predictions.csv",
+    "experiments/runs/scratchcnn_seed1/val_predictions.csv",
+    "experiments/runs/scratchcnn_seed2/val_predictions.csv",
+    "experiments/runs/resnet18_seed0/val_predictions.csv",
+    "experiments/runs/resnet18_seed1/val_predictions.csv",
+    "experiments/runs/resnet18_seed2/val_predictions.csv",
+    "experiments/runs/scratchcnn_seed0/config.json",
+    "experiments/runs/scratchcnn_seed1/config.json",
+    "experiments/runs/scratchcnn_seed2/config.json",
+    "experiments/runs/resnet18_seed0/config.json",
+    "experiments/runs/resnet18_seed1/config.json",
+    "experiments/runs/resnet18_seed2/config.json",
+    "experiments/runs/scratchcnn_seed0/run_status.json",
+    "experiments/runs/scratchcnn_seed1/run_status.json",
+    "experiments/runs/scratchcnn_seed2/run_status.json",
+    "experiments/runs/resnet18_seed0/run_status.json",
+    "experiments/runs/resnet18_seed1/run_status.json",
+    "experiments/runs/resnet18_seed2/run_status.json",
+    "data/manifests/val.csv"
+  ],
+  "files_sha256": {
+    "decisions": "4740916314dde02050cac5d36527325427e4f759c767e4fa71aacb7027a09b84",
+    "temperatures": "ac712ef7bd0e4c845598a84677106efcefc175757f568aba061a3ef9aa0e2e18",
+    "thresholds": "2a02f1bcea71dce2be77bcc921d5f36b4c1830059d290af3431d7d33197cb404",
+    "calibration_metrics": "da83ff11f5d1616f9ad40282960ba4429f5fe3cf381c443a5afa12e659000473",
+    "selective_metrics": "b4c70fd99c5e1813ab4c315da68cf14b79ce5d93eb7e438c1515258f39d87a90",
+    "reliability_data": "92d1d87e5b002397e2503f1bac8699e0b4b03f8df7e20eb84a158ccd2ed16bd6"
+  },
+  "groups": [
+    {
+      "group": "1_input_integrity",
+      "label": "Input integrity",
+      "n_checks": 2,
+      "n_passed": 2,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "2_run_completeness",
+      "label": "Run completeness",
+      "n_checks": 7,
+      "n_passed": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "3_prediction_consistency",
+      "label": "Probability and prediction consistency",
+      "n_checks": 6,
+      "n_passed": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "4_temperature_scaling",
+      "label": "Temperature scaling correctness",
+      "n_checks": 6,
+      "n_passed": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "5_calibration_metrics",
+      "label": "Calibration metrics consistency",
+      "n_checks": 7,
+      "n_passed": 7,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "6_threshold_correctness",
+      "label": "Threshold correctness",
+      "n_checks": 6,
+      "n_passed": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "7_selective_prediction",
+      "label": "Selective prediction consistency",
+      "n_checks": 6,
+      "n_passed": 6,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "8_frozen_decisions",
+      "label": "Frozen decisions integrity",
+      "n_checks": 13,
+      "n_passed": 13,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "9_output_files",
+      "label": "Output files integrity",
+      "n_checks": 1,
+      "n_passed": 1,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "group": "10_final_audit_integrity",
+      "label": "Final audit integrity",
+      "n_checks": 3,
+      "n_passed": 3,
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "checks": [
+    {
+      "group": "2_run_completeness",
+      "origin": "original_54",
+      "check": "all six runs processed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "5_calibration_metrics",
+      "origin": "original_54",
+      "check": "no NaN/Inf in calibration and selective metric files",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "1_input_integrity",
+      "origin": "original_54",
+      "check": "input paths do not reference phone test set",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "1_input_integrity",
+      "origin": "original_54",
+      "check": "protocol version and manifest hash recorded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "2_run_completeness",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: exactly 229 predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "4_temperature_scaling",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: temperature finite, positive and inside bounds",
+      "passed": true,
+      "detail": "T=0.672923"
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: saved temperature and threshold match frozen tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "3_prediction_consistency",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: temperature scaling does not change argmax/accuracy/Macro-F1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "6_threshold_correctness",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: threshold equals 20th-percentile rule (method=linear)",
+      "passed": true,
+      "detail": "stored=0.332474241034, recomputed=0.332474241034"
+    },
+    {
+      "group": "7_selective_prediction",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: coverage/selective metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "5_calibration_metrics",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: saved decision matches calibration and selective tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "scratchcnn_seed0: saved config hash matches run config",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "2_run_completeness",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: exactly 229 predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "4_temperature_scaling",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: temperature finite, positive and inside bounds",
+      "passed": true,
+      "detail": "T=0.670006"
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: saved temperature and threshold match frozen tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "3_prediction_consistency",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: temperature scaling does not change argmax/accuracy/Macro-F1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "6_threshold_correctness",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: threshold equals 20th-percentile rule (method=linear)",
+      "passed": true,
+      "detail": "stored=0.334034302082, recomputed=0.334034302082"
+    },
+    {
+      "group": "7_selective_prediction",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: coverage/selective metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "5_calibration_metrics",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: saved decision matches calibration and selective tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "scratchcnn_seed1: saved config hash matches run config",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "2_run_completeness",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: exactly 229 predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "4_temperature_scaling",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: temperature finite, positive and inside bounds",
+      "passed": true,
+      "detail": "T=0.713751"
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: saved temperature and threshold match frozen tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "3_prediction_consistency",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: temperature scaling does not change argmax/accuracy/Macro-F1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "6_threshold_correctness",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: threshold equals 20th-percentile rule (method=linear)",
+      "passed": true,
+      "detail": "stored=0.335156075355, recomputed=0.335156075355"
+    },
+    {
+      "group": "7_selective_prediction",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: coverage/selective metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "5_calibration_metrics",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: saved decision matches calibration and selective tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "scratchcnn_seed2: saved config hash matches run config",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "2_run_completeness",
+      "origin": "original_54",
+      "check": "resnet18_seed0: exactly 229 predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "4_temperature_scaling",
+      "origin": "original_54",
+      "check": "resnet18_seed0: temperature finite, positive and inside bounds",
+      "passed": true,
+      "detail": "T=0.653270"
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "resnet18_seed0: saved temperature and threshold match frozen tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "3_prediction_consistency",
+      "origin": "original_54",
+      "check": "resnet18_seed0: temperature scaling does not change argmax/accuracy/Macro-F1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "6_threshold_correctness",
+      "origin": "original_54",
+      "check": "resnet18_seed0: threshold equals 20th-percentile rule (method=linear)",
+      "passed": true,
+      "detail": "stored=0.831945853888, recomputed=0.831945853888"
+    },
+    {
+      "group": "7_selective_prediction",
+      "origin": "original_54",
+      "check": "resnet18_seed0: coverage/selective metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "5_calibration_metrics",
+      "origin": "original_54",
+      "check": "resnet18_seed0: saved decision matches calibration and selective tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "resnet18_seed0: saved config hash matches run config",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "2_run_completeness",
+      "origin": "original_54",
+      "check": "resnet18_seed1: exactly 229 predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "4_temperature_scaling",
+      "origin": "original_54",
+      "check": "resnet18_seed1: temperature finite, positive and inside bounds",
+      "passed": true,
+      "detail": "T=0.603260"
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "resnet18_seed1: saved temperature and threshold match frozen tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "3_prediction_consistency",
+      "origin": "original_54",
+      "check": "resnet18_seed1: temperature scaling does not change argmax/accuracy/Macro-F1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "6_threshold_correctness",
+      "origin": "original_54",
+      "check": "resnet18_seed1: threshold equals 20th-percentile rule (method=linear)",
+      "passed": true,
+      "detail": "stored=0.782031992051, recomputed=0.782031992051"
+    },
+    {
+      "group": "7_selective_prediction",
+      "origin": "original_54",
+      "check": "resnet18_seed1: coverage/selective metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "5_calibration_metrics",
+      "origin": "original_54",
+      "check": "resnet18_seed1: saved decision matches calibration and selective tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "resnet18_seed1: saved config hash matches run config",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "2_run_completeness",
+      "origin": "original_54",
+      "check": "resnet18_seed2: exactly 229 predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "4_temperature_scaling",
+      "origin": "original_54",
+      "check": "resnet18_seed2: temperature finite, positive and inside bounds",
+      "passed": true,
+      "detail": "T=0.738270"
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "resnet18_seed2: saved temperature and threshold match frozen tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "3_prediction_consistency",
+      "origin": "original_54",
+      "check": "resnet18_seed2: temperature scaling does not change argmax/accuracy/Macro-F1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "6_threshold_correctness",
+      "origin": "original_54",
+      "check": "resnet18_seed2: threshold equals 20th-percentile rule (method=linear)",
+      "passed": true,
+      "detail": "stored=0.819335049157, recomputed=0.819335049157"
+    },
+    {
+      "group": "7_selective_prediction",
+      "origin": "original_54",
+      "check": "resnet18_seed2: coverage/selective metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "5_calibration_metrics",
+      "origin": "original_54",
+      "check": "resnet18_seed2: saved decision matches calibration and selective tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "resnet18_seed2: saved config hash matches run config",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "9_output_files",
+      "origin": "original_54",
+      "check": "all six output files exist before audit report",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "group": "8_frozen_decisions",
+      "origin": "original_54",
+      "check": "frozen decisions did not exist before this run (not overwritten)",
+      "passed": true,
+      "detail": "checked in Section 1 and again in Section 8"
+    },
+    {
+      "group": "10_final_audit_integrity",
+      "origin": "final_audit_integrity",
+      "check": "all 54 original audit checks are present and uniquely identified",
+      "passed": true,
+      "detail": "n=54, unique=54"
+    },
+    {
+      "group": "10_final_audit_integrity",
+      "origin": "final_audit_integrity",
+      "check": "all six saved output files are hashed and match their SHA-256",
+      "passed": true,
+      "detail": "n_files=6"
+    },
+    {
+      "group": "10_final_audit_integrity",
+      "origin": "final_audit_integrity",
+      "check": "audit report declares phone_test_used=False and matching protocol version",
+      "passed": true,
+      "detail": "phone_test_used=False; protocol=hypothesis_preregistration_v1.1_2026-12-20"
+    }
+  ],
+  "n_checks": 57,
+  "n_original_checks": 54,
+  "n_passed": 57,
+  "all_passed": true,
+  "environment": {
+    "python": "3.12.9",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0",
+    "device": "mps"
+  }
+}

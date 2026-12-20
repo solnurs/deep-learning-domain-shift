@@ -1,0 +1,253 @@
+{
+  "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+  "timestamp_utc": "2026-12-20T17:29:41.519396+00:00",
+  "validation_manifest_sha256": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+  "runs": {
+    "scratchcnn_seed0": {
+      "model": "scratchcnn",
+      "seed": 0,
+      "temperature": 0.6729226280003385,
+      "log_temperature": -0.3961249217706489,
+      "optimizer_method": "L-BFGS-B on log(T), x0=log(1)=0, bounds=[log(0.05),log(50)], tol=1e-8, dense-grid verified",
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "optimizer_nit": 5,
+      "optimizer_nfev": 12,
+      "optimizer_log_temperature": -0.3961249217706489,
+      "optimizer_nll": 1.044085578933567,
+      "boundary_fallback_used": false,
+      "bounds": [
+        0.05,
+        50.0
+      ],
+      "bounds_log": [
+        -2.995732273553991,
+        3.912023005428146
+      ],
+      "tolerance": 1e-08,
+      "boundary_hit": false,
+      "grid_points": 10000,
+      "grid_range": [
+        0.01,
+        100.0
+      ],
+      "grid_best_temperature": 0.6726401367068846,
+      "grid_best_nll": 1.0440856604536353,
+      "grid_best_temperature_within_bounds": 0.6726401367068846,
+      "grid_best_nll_within_bounds": 1.0440856604536353,
+      "abs_log_t_minus_grid": 0.00041988572367451793,
+      "abs_log_t_minus_grid_within_bounds": 0.00041988572367451793,
+      "logprob_crosscheck_t": 0.6729226158440739,
+      "logprob_rel_diff": 1.8064877232141053e-08,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "validation_manifest_hash": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+      "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+      "timestamp_utc": "2026-12-20T17:29:41.519396+00:00"
+    },
+    "scratchcnn_seed1": {
+      "model": "scratchcnn",
+      "seed": 1,
+      "temperature": 0.6700061488959363,
+      "log_temperature": -0.4004683891826165,
+      "optimizer_method": "L-BFGS-B on log(T), x0=log(1)=0, bounds=[log(0.05),log(50)], tol=1e-8, dense-grid verified",
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "optimizer_nit": 6,
+      "optimizer_nfev": 18,
+      "optimizer_log_temperature": -0.4004683891826165,
+      "optimizer_nll": 1.0946919815821368,
+      "boundary_fallback_used": false,
+      "bounds": [
+        0.05,
+        50.0
+      ],
+      "bounds_log": [
+        -2.995732273553991,
+        3.912023005428146
+      ],
+      "tolerance": 1e-08,
+      "boundary_hit": false,
+      "grid_points": 10000,
+      "grid_range": [
+        0.01,
+        100.0
+      ],
+      "grid_best_temperature": 0.6701663511652383,
+      "grid_best_nll": 1.0946920078633935,
+      "grid_best_temperature_within_bounds": 0.6701663511652383,
+      "grid_best_nll_within_bounds": 1.0946920078633935,
+      "abs_log_t_minus_grid": 0.00023907708904291614,
+      "abs_log_t_minus_grid_within_bounds": 0.00023907708904291614,
+      "logprob_crosscheck_t": 0.6700061361619005,
+      "logprob_rel_diff": 1.9005849195241987e-08,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "validation_manifest_hash": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+      "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+      "timestamp_utc": "2026-12-20T17:29:41.519396+00:00"
+    },
+    "scratchcnn_seed2": {
+      "model": "scratchcnn",
+      "seed": 2,
+      "temperature": 0.7137512088061223,
+      "log_temperature": -0.33722082441458096,
+      "optimizer_method": "L-BFGS-B on log(T), x0=log(1)=0, bounds=[log(0.05),log(50)], tol=1e-8, dense-grid verified",
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "optimizer_nit": 5,
+      "optimizer_nfev": 12,
+      "optimizer_log_temperature": -0.33722082441458096,
+      "optimizer_nll": 1.086965911668385,
+      "boundary_fallback_used": false,
+      "bounds": [
+        0.05,
+        50.0
+      ],
+      "bounds_log": [
+        -2.995732273553991,
+        3.912023005428146
+      ],
+      "tolerance": 1e-08,
+      "boundary_hit": false,
+      "grid_points": 10000,
+      "grid_range": [
+        0.01,
+        100.0
+      ],
+      "grid_best_temperature": 0.7134858073125556,
+      "grid_best_nll": 1.0869659733295136,
+      "grid_best_temperature_within_bounds": 0.7134858073125556,
+      "grid_best_nll_within_bounds": 1.0869659733295136,
+      "abs_log_t_minus_grid": 0.00037190949173598886,
+      "abs_log_t_minus_grid_within_bounds": 0.00037190949173598886,
+      "logprob_crosscheck_t": 0.7137512149158736,
+      "logprob_rel_diff": 8.560057321225837e-09,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "validation_manifest_hash": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+      "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+      "timestamp_utc": "2026-12-20T17:29:41.519396+00:00"
+    },
+    "resnet18_seed0": {
+      "model": "resnet18",
+      "seed": 0,
+      "temperature": 0.653270272849104,
+      "log_temperature": -0.4257643412334803,
+      "optimizer_method": "L-BFGS-B on log(T), x0=log(1)=0, bounds=[log(0.05),log(50)], tol=1e-8, dense-grid verified",
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "optimizer_nit": 6,
+      "optimizer_nfev": 14,
+      "optimizer_log_temperature": -0.4257643412334803,
+      "optimizer_nll": 0.17419479774062654,
+      "boundary_fallback_used": false,
+      "bounds": [
+        0.05,
+        50.0
+      ],
+      "bounds_log": [
+        -2.995732273553991,
+        3.912023005428146
+      ],
+      "tolerance": 1e-08,
+      "boundary_hit": false,
+      "grid_points": 10000,
+      "grid_range": [
+        0.01,
+        100.0
+      ],
+      "grid_best_temperature": 0.653102728517213,
+      "grid_best_nll": 0.17419480698561055,
+      "grid_best_temperature_within_bounds": 0.653102728517213,
+      "grid_best_nll_within_bounds": 0.17419480698561055,
+      "abs_log_t_minus_grid": 0.0002565030548463687,
+      "abs_log_t_minus_grid_within_bounds": 0.0002565030548463687,
+      "logprob_crosscheck_t": 0.6532702572348112,
+      "logprob_rel_diff": 2.3901734697888593e-08,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "validation_manifest_hash": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+      "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+      "timestamp_utc": "2026-12-20T17:29:41.519396+00:00"
+    },
+    "resnet18_seed1": {
+      "model": "resnet18",
+      "seed": 1,
+      "temperature": 0.6032595109445771,
+      "log_temperature": -0.5054078084270958,
+      "optimizer_method": "L-BFGS-B on log(T), x0=log(1)=0, bounds=[log(0.05),log(50)], tol=1e-8, dense-grid verified",
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "optimizer_nit": 7,
+      "optimizer_nfev": 18,
+      "optimizer_log_temperature": -0.5054078084270958,
+      "optimizer_nll": 0.1656243023358484,
+      "boundary_fallback_used": false,
+      "bounds": [
+        0.05,
+        50.0
+      ],
+      "bounds_log": [
+        -2.995732273553991,
+        3.912023005428146
+      ],
+      "tolerance": 1e-08,
+      "boundary_hit": false,
+      "grid_points": 10000,
+      "grid_range": [
+        0.01,
+        100.0
+      ],
+      "grid_best_temperature": 0.6033621433194623,
+      "grid_best_nll": 0.1656243058745849,
+      "grid_best_temperature_within_bounds": 0.6033621433194623,
+      "grid_best_nll_within_bounds": 0.1656243058745849,
+      "abs_log_t_minus_grid": 0.00017011525488530577,
+      "abs_log_t_minus_grid_within_bounds": 0.00017011525488530577,
+      "logprob_crosscheck_t": 0.6032594863540697,
+      "logprob_rel_diff": 4.076273471362762e-08,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "validation_manifest_hash": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+      "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+      "timestamp_utc": "2026-12-20T17:29:41.519396+00:00"
+    },
+    "resnet18_seed2": {
+      "model": "resnet18",
+      "seed": 2,
+      "temperature": 0.738270073748601,
+      "log_temperature": -0.30344556773745696,
+      "optimizer_method": "L-BFGS-B on log(T), x0=log(1)=0, bounds=[log(0.05),log(50)], tol=1e-8, dense-grid verified",
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "optimizer_nit": 6,
+      "optimizer_nfev": 14,
+      "optimizer_log_temperature": -0.30344556773745696,
+      "optimizer_nll": 0.1978346366535448,
+      "boundary_fallback_used": false,
+      "bounds": [
+        0.05,
+        50.0
+      ],
+      "bounds_log": [
+        -2.995732273553991,
+        3.912023005428146
+      ],
+      "tolerance": 1e-08,
+      "boundary_hit": false,
+      "grid_points": 10000,
+      "grid_range": [
+        0.01,
+        100.0
+      ],
+      "grid_best_temperature": 0.738221719656886,
+      "grid_best_nll": 0.19783463746448507,
+      "grid_best_temperature_within_bounds": 0.738221719656886,
+      "grid_best_nll_within_bounds": 0.19783463746448507,
+      "abs_log_t_minus_grid": 6.549862579424692e-05,
+      "abs_log_t_minus_grid_within_bounds": 6.549862579424692e-05,
+      "logprob_crosscheck_t": 0.7382700851865912,
+      "logprob_rel_diff": 1.549296203156795e-08,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "validation_manifest_hash": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+      "protocol_version": "hypothesis_preregistration_v1.1_2026-12-20",
+      "timestamp_utc": "2026-12-20T17:29:41.519396+00:00"
+    }
+  }
+}

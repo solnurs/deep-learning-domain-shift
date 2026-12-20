@@ -7,6 +7,13 @@ data/raw/
 experiments/runs/**/*.pt
 experiments/runs/**/*.pth
 
+# Archived obsolete runs (never commit)
+experiments/runs_archive/
+
+# Weight files: published separately (e.g. GitHub Release + SHA-256), never committed
+weights/**/*.pt
+weights/**/*.pth
+
 # Caches and OS files
 .DS_Store
 .ipynb_checkpoints/
@@ -16,3 +23,6 @@ __pycache__/
 # Internal project documents
 docs/PROJECT_HANDOFF.md
 docs/stage6_validation_analysis.md
+
+# Internal Stage 8 audit reports (kept local)
+STAGE8_*.md
