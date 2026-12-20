@@ -1,0 +1,512 @@
+{
+  "stage": "Stage 3 - preprocessing and group-aware train/validation split",
+  "source_manifest": "data/manifests/step2_final_manifest.csv",
+  "source_manifest_sha256": "925a51646c2db184050cf08495029e43138098b0b780079aba55e14cb1c29c10",
+  "split_method": "sklearn.model_selection.StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42); one fold used as validation after inspecting all folds",
+  "target_column": "class_name",
+  "group_column": "group_id",
+  "random_seed": 42,
+  "n_splits": 5,
+  "selected_validation_fold": 0,
+  "eligible_folds_under_selection_rule": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "fold_selection_rule": "Eligible: all 10 classes in validation; |val_pct - 20| <= 2 percentage points; class-count chi-square p > 0.05; min class validation count >= 15. Select the eligible fold with the smallest max per-class source-share deviation (pp) vs the full pool over mixed-source classes; ties -> lowest fold index.",
+  "fold_diagnostics": [
+    {
+      "fold": 0,
+      "val_n": 229,
+      "val_pct": 19.98,
+      "classes_in_val": 10,
+      "min_class_val": 19,
+      "chi2_class": 5.67,
+      "p_class": 0.772581657,
+      "chi2_class_source": 7.81,
+      "max_source_share_dev_pp": 10.3
+    },
+    {
+      "fold": 1,
+      "val_n": 228,
+      "val_pct": 19.9,
+      "classes_in_val": 10,
+      "min_class_val": 19,
+      "chi2_class": 3.57,
+      "p_class": 0.9372204656,
+      "chi2_class_source": 7.8,
+      "max_source_share_dev_pp": 13.4
+    },
+    {
+      "fold": 2,
+      "val_n": 228,
+      "val_pct": 19.9,
+      "classes_in_val": 10,
+      "min_class_val": 11,
+      "chi2_class": 12.55,
+      "p_class": 0.1840467896,
+      "chi2_class_source": 14.74,
+      "max_source_share_dev_pp": 10.7
+    },
+    {
+      "fold": 3,
+      "val_n": 230,
+      "val_pct": 20.07,
+      "classes_in_val": 10,
+      "min_class_val": 16,
+      "chi2_class": 4.47,
+      "p_class": 0.8779101644,
+      "chi2_class_source": 8.86,
+      "max_source_share_dev_pp": 14.6
+    },
+    {
+      "fold": 4,
+      "val_n": 231,
+      "val_pct": 20.16,
+      "classes_in_val": 10,
+      "min_class_val": 20,
+      "chi2_class": 0.65,
+      "p_class": 0.9999078813,
+      "chi2_class_source": 7.99,
+      "max_source_share_dev_pp": 17.8
+    }
+  ],
+  "counts": {
+    "total": 1146,
+    "train": 917,
+    "validation": 229,
+    "train_fraction": 0.8002,
+    "validation_fraction": 0.1998
+  },
+  "class_distribution": {
+    "total": {
+      "apple": 102,
+      "banana": 102,
+      "bell_pepper": 106,
+      "carrot": 152,
+      "cucumber": 112,
+      "lemon": 100,
+      "onion": 135,
+      "orange": 109,
+      "potato": 121,
+      "tomato": 107
+    },
+    "train": {
+      "apple": 83,
+      "banana": 77,
+      "bell_pepper": 87,
+      "carrot": 125,
+      "cucumber": 92,
+      "lemon": 80,
+      "onion": 113,
+      "orange": 85,
+      "potato": 89,
+      "tomato": 86
+    },
+    "validation": {
+      "apple": 19,
+      "banana": 25,
+      "bell_pepper": 19,
+      "carrot": 27,
+      "cucumber": 20,
+      "lemon": 20,
+      "onion": 22,
+      "orange": 24,
+      "potato": 32,
+      "tomato": 21
+    }
+  },
+  "source_distribution": {
+    "total": {
+      "openimages": 585,
+      "wikimedia_commons": 561
+    },
+    "train": {
+      "openimages": 467,
+      "wikimedia_commons": 450
+    },
+    "validation": {
+      "openimages": 118,
+      "wikimedia_commons": 111
+    }
+  },
+  "class_source_distribution": {
+    "total": {
+      "apple": {
+        "openimages": 102,
+        "wikimedia_commons": 0
+      },
+      "banana": {
+        "openimages": 102,
+        "wikimedia_commons": 0
+      },
+      "bell_pepper": {
+        "openimages": 56,
+        "wikimedia_commons": 50
+      },
+      "carrot": {
+        "openimages": 95,
+        "wikimedia_commons": 57
+      },
+      "cucumber": {
+        "openimages": 25,
+        "wikimedia_commons": 87
+      },
+      "lemon": {
+        "openimages": 0,
+        "wikimedia_commons": 100
+      },
+      "onion": {
+        "openimages": 0,
+        "wikimedia_commons": 135
+      },
+      "orange": {
+        "openimages": 84,
+        "wikimedia_commons": 25
+      },
+      "potato": {
+        "openimages": 14,
+        "wikimedia_commons": 107
+      },
+      "tomato": {
+        "openimages": 107,
+        "wikimedia_commons": 0
+      }
+    },
+    "train": {
+      "apple": {
+        "openimages": 83,
+        "wikimedia_commons": 0
+      },
+      "banana": {
+        "openimages": 77,
+        "wikimedia_commons": 0
+      },
+      "bell_pepper": {
+        "openimages": 44,
+        "wikimedia_commons": 43
+      },
+      "carrot": {
+        "openimages": 79,
+        "wikimedia_commons": 46
+      },
+      "cucumber": {
+        "openimages": 20,
+        "wikimedia_commons": 72
+      },
+      "lemon": {
+        "openimages": 0,
+        "wikimedia_commons": 80
+      },
+      "onion": {
+        "openimages": 0,
+        "wikimedia_commons": 113
+      },
+      "orange": {
+        "openimages": 66,
+        "wikimedia_commons": 19
+      },
+      "potato": {
+        "openimages": 12,
+        "wikimedia_commons": 77
+      },
+      "tomato": {
+        "openimages": 86,
+        "wikimedia_commons": 0
+      }
+    },
+    "validation": {
+      "apple": {
+        "openimages": 19,
+        "wikimedia_commons": 0
+      },
+      "banana": {
+        "openimages": 25,
+        "wikimedia_commons": 0
+      },
+      "bell_pepper": {
+        "openimages": 12,
+        "wikimedia_commons": 7
+      },
+      "carrot": {
+        "openimages": 16,
+        "wikimedia_commons": 11
+      },
+      "cucumber": {
+        "openimages": 5,
+        "wikimedia_commons": 15
+      },
+      "lemon": {
+        "openimages": 0,
+        "wikimedia_commons": 20
+      },
+      "onion": {
+        "openimages": 0,
+        "wikimedia_commons": 22
+      },
+      "orange": {
+        "openimages": 18,
+        "wikimedia_commons": 6
+      },
+      "potato": {
+        "openimages": 2,
+        "wikimedia_commons": 30
+      },
+      "tomato": {
+        "openimages": 21,
+        "wikimedia_commons": 0
+      }
+    }
+  },
+  "group_counts": {
+    "unique_groups_total": 1138,
+    "unique_groups_train": 910,
+    "unique_groups_validation": 228,
+    "multi_image_groups_total": 8,
+    "multi_image_groups_in_train": [
+      "G001",
+      "G003",
+      "G004",
+      "G006",
+      "G007",
+      "G008",
+      "G009"
+    ],
+    "multi_image_groups_in_validation": [
+      "G005"
+    ],
+    "group_overlap": 0
+  },
+  "integrity_checks": {
+    "all_passed": true,
+    "n_checks": 29,
+    "checks": [
+      {
+        "section": "Manifest inspection",
+        "check": "row count == 1146",
+        "result": "PASS",
+        "detail": "rows=1146"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "candidate_id unique",
+        "result": "PASS",
+        "detail": "unique=1146"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "all final_status ACCEPTED",
+        "result": "PASS",
+        "detail": "{'ACCEPTED': 1146}"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "class set matches config.py",
+        "result": "PASS",
+        "detail": "['apple', 'banana', 'bell_pepper', 'carrot', 'cucumber', 'lemon', 'onion', 'orange', 'potato', 'tomato']"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "source values",
+        "result": "PASS",
+        "detail": "['openimages', 'wikimedia_commons']"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "critical columns present",
+        "result": "PASS",
+        "detail": "all present"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "critical columns complete",
+        "result": "PASS",
+        "detail": "no missing values"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "group_id non-empty",
+        "result": "PASS",
+        "detail": "unique groups=1138"
+      },
+      {
+        "section": "Manifest inspection",
+        "check": "all view_path files exist",
+        "result": "PASS",
+        "detail": "missing=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "no duplicate candidate_id in train",
+        "result": "PASS",
+        "detail": "n=917, unique=917"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "no duplicate candidate_id in validation",
+        "result": "PASS",
+        "detail": "n=229, unique=229"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "zero candidate_id overlap between splits",
+        "result": "PASS",
+        "detail": "overlap=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "train + validation == full manifest",
+        "result": "PASS",
+        "detail": "917 + 229 = 1146 (manifest 1146)"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "train + validation cover manifest exactly (no missing/extra)",
+        "result": "PASS",
+        "detail": "missing=0, extra=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "zero group_id overlap between splits",
+        "result": "PASS",
+        "detail": "overlap=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "all multi-image groups kept in a single split",
+        "result": "PASS",
+        "detail": "multi-image groups=8"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "all image paths exist",
+        "result": "PASS",
+        "detail": "missing=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "no image path in both splits",
+        "result": "PASS",
+        "detail": "overlap=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "SHA-256 and pHash computed for every image",
+        "result": "PASS",
+        "detail": "hashed=1146"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "no duplicate SHA-256 inside train",
+        "result": "PASS",
+        "detail": "duplicate rows=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "no duplicate SHA-256 inside validation",
+        "result": "PASS",
+        "detail": "duplicate rows=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "no exact SHA-256 duplicate across splits",
+        "result": "PASS",
+        "detail": "matches=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "no exact SHA-256 duplicate in full training pool",
+        "result": "PASS",
+        "detail": "duplicate rows=0"
+      },
+      {
+        "section": "Split integrity (A-D)",
+        "check": "zero cross-split pHash pairs <= 8",
+        "result": "PASS",
+        "detail": "pairs<= 8: 0; min distance=10; pairs at 9-14 (manually reviewed in dataset audit)=27"
+      },
+      {
+        "section": "Test-set separation (E)",
+        "check": "no test image_id in train/validation",
+        "result": "PASS",
+        "detail": "overlap=0"
+      },
+      {
+        "section": "Test-set separation (E)",
+        "check": "no train/validation path inside data/test_phone",
+        "result": "PASS",
+        "detail": "paths=0"
+      },
+      {
+        "section": "Test-set separation (E)",
+        "check": "no exact SHA-256 match with test images",
+        "result": "PASS",
+        "detail": "matches=0"
+      },
+      {
+        "section": "Test-set separation (E)",
+        "check": "zero pHash pairs <= 8 with test set",
+        "result": "PASS",
+        "detail": "pairs<= 8: 0; min distance=11"
+      },
+      {
+        "section": "Test-set integrity",
+        "check": "SHA256SUMS 201/201 (200 images + manifest)",
+        "result": "PASS",
+        "detail": "ok=201, bad=0"
+      }
+    ]
+  },
+  "test_set_verification": {
+    "sha256sums_ok": 201,
+    "sha256sums_bad": 0,
+    "test_images": 200
+  },
+  "preprocessing": {
+    "image_size": 224,
+    "resize": "aspect-preserving letterbox: longer side resized to 224 px (LANCZOS), then center-padded to 224x224 with fill 0; no cropping, no distortion",
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "applies_to": "both E0 Scratch CNN and E1 fine-tuned ResNet-18"
+    },
+    "eval_transform": [
+      "LetterboxResize(224)",
+      "ToTensor()",
+      "Normalize(mean, std)"
+    ],
+    "train_augmentation": {
+      "RandomHorizontalFlip": {
+        "p": 0.5
+      },
+      "RandomRotation": {
+        "degrees": 15,
+        "interpolation": "bilinear",
+        "fill": 0
+      },
+      "ColorJitter": {
+        "brightness": 0.2,
+        "contrast": 0.2,
+        "saturation": 0.2,
+        "hue": 0.02
+      }
+    }
+  },
+  "known_limitations": [
+    "Source-class confounding remains: apple, banana and tomato come only from Open Images; lemon and onion only from Wikimedia Commons; bell_pepper, carrot, cucumber, orange and potato mix both sources.",
+    "Per-class validation counts range from 19 to 32 (expected 20), so per-class validation metrics rest on 19-32 images.",
+    "Groups cover pHash <= 8 near-duplicates plus manually confirmed series pairs; same physical specimen photographed in unrelated web images cannot be detected. All pHash 9-14 pairs were reviewed in the dataset audit; one same-session orange pair at d=11 is visibly different fruit and stays ungrouped.",
+    "phash_view in step2_final_manifest.csv is missing for 188 images (Step 1c additions) and differs by 1-2 bits for 24 stored values; integrity checks use pHash recomputed from the current view_path files (phash_recomputed).",
+    "Open Images view images are bounding-box crops with 4% margin; Wikimedia Commons views are full originals. The sources differ in framing beyond web-vs-phone domain shift.",
+    "No model training, calibration, threshold selection or test-set evaluation was performed in this stage."
+  ]
+}

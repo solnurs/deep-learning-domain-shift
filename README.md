@@ -6,7 +6,7 @@ DSSC5113 Final Project — Option A (individual work).
 
 **Scope (final):** two models — **E0 Scratch CNN** and **E1 Fine-tuned ResNet-18** — each trained with random seeds 0, 1, 2. Primary metric: macro-F1. CLIP zero-shot is not part of this project.
 
-**Status:** phone test set validated, frozen and pushed to the public GitHub repository (commit `8a4e26329ac746583fa85641ecec1643b6148b10`, tag `test-set-lock`; see [Test-set lock](#test-set-lock)). Training data: Step 2 + limited Step 1c/2b top-up download and full-resolution QC complete — **1,146 clean images accepted**; all 10 classes have at least 100 images. Train/validation splitting and model training have not started.
+**Status:** phone test set validated, frozen and pushed to the public GitHub repository (commit `8a4e26329ac746583fa85641ecec1643b6148b10`, tag `test-set-lock`; see [Test-set lock](#test-set-lock)). Training data: **1,146 clean images accepted** (all 10 classes ≥ 100). **Stage 3 complete:** group-aware train/validation split (917 train / 229 validation, seed 42, all integrity checks pass) and preprocessing/augmentation defined — see [Train/validation split and preprocessing](#trainvalidation-split-and-preprocessing-stage-3). Model training has not started.
 
 ---
 
@@ -17,12 +17,14 @@ deep-learning-domain-shift/
 ├── README.md
 ├── requirements.txt
 ├── src/config.py                 # environment detection, paths, class mapping, seeds, device selection
+├── src/data.py                   # manifest checks, group-aware split, integrity checks, transforms
 ├── notebooks/
-│   ├── 01_Data_Collection_and_EDA.ipynb   # Part A: phone test set validation (Part B added later)
-│   └── ... (00, 02–08 added as the workflow reaches each stage)
+│   ├── 01_Data_Collection_and_EDA.ipynb      # Part A: phone test set validation
+│   ├── 02_Preprocessing_and_Splitting.ipynb  # group-aware train/val split + preprocessing
+│   └── ... (00, 03–08 added as the workflow reaches each stage)
 ├── data/
 │   ├── test_phone/               # frozen test set: sanitized JPEGs + manifest.csv + SHA256SUMS
-│   ├── manifests/                # train/val/source manifests (added later)
+│   ├── manifests/                # source audits, final manifest, train.csv, val.csv, split_info.json
 │   └── raw/                      # training images, gitignored
 ├── experiments/                  # experiment_log.csv, run configs/histories (added later)
 ├── predictions/                  # saved validation/test predictions (added later)
@@ -134,6 +136,22 @@ The same 10 class definitions and class IDs apply to all training images. In add
 
 ---
 
+## Train/validation split and preprocessing (Stage 3)
+
+Notebook: `notebooks/02_Preprocessing_and_Splitting.ipynb`; helpers: `src/data.py`; outputs: `data/manifests/train.csv` (917 rows), `data/manifests/val.csv` (229 rows), `data/manifests/split_info.json`.
+
+- **Method:** `StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)` on the 1,146-image training pool, classification target `class_name`, groups `group_id` (near-duplicate/series groups stay in one split). One fold was chosen as validation by a pre-declared rule: eligible folds must contain all 10 classes, be within ±2 pp of 20%, pass a class-count chi-square check (α = 0.05) and have ≥15 validation images per class; among eligible folds the one with the smallest maximum per-class source-share deviation (pp) from the full pool is selected. **Fold 0 selected:** 917 train / 229 validation (80.02% / 19.98%).
+- **Class distribution (train / validation):** apple 83/19, banana 77/25, bell_pepper 87/19, carrot 125/27, cucumber 92/20, lemon 80/20, onion 113/22, orange 85/24, potato 89/32, tomato 86/21.
+- **Source distribution (Open Images / Wikimedia Commons):** train 467/450, validation 118/111. Per-class source mix: bell_pepper 63.2% vs 52.8% Open Images (validation vs full pool, +10.3 pp), carrot 59.3% vs 62.5%, cucumber 25.0% vs 22.3%, orange 75.0% vs 77.1%, potato 6.2% vs 11.6%; apple, banana and tomato are Open Images only; lemon and onion are Commons only (documented source–class confounding).
+- **Integrity (all PASS, 29 checks):** 1,146 unique candidate IDs, zero train/validation overlap, zero `group_id` overlap and every multi-image group kept in one split; all view paths exist and decode; zero exact SHA-256 duplicates across splits; **zero cross-split pHash pairs ≤8** (closest cross-split pair at distance 10; 6 pairs at 10–12 re-inspected visually — cross-class collisions or clearly different photos); no test `image_id`, path, SHA-256 or pHash ≤8 overlap with the frozen phone test set (minimum pHash distance 11); `data/test_phone/SHA256SUMS` verifies 201/201 and the test set is unchanged.
+- **pHash note:** integrity checks use pHash recomputed from the current view files (`phash_recomputed` in `train.csv` / `val.csv`); `phash_view` in `step2_final_manifest.csv` is missing for 188 Step 1c images and differs by 1–2 bits for 24 stored values (same images). The source manifest is unchanged.
+- **Deterministic preprocessing (both models):** aspect-preserving **letterbox** — resize longer side to 224 px (LANCZOS), centre-pad to 224×224 with 0 (no crop, no distortion) → `ToTensor()` → ImageNet normalisation, mean `[0.485, 0.456, 0.406]`, std `[0.229, 0.224, 0.225]`. Validation/test transform has no randomness.
+- **Training augmentation (train only, conservative, not tuned):** `RandomHorizontalFlip(p=0.5)`, `RandomRotation(±15°, bilinear, fill 0)`, `ColorJitter(brightness=0.2, contrast=0.2, saturation=0.2, hue=0.02)`.
+- **Reproduce:** from the repository root run `python3 -m nbconvert --to notebook --execute --inplace notebooks/02_Preprocessing_and_Splitting.ipynb`; a clean-kernel run regenerates identical `train.csv`, `val.csv` and `split_info.json` (execution takes about one minute because all 1,146 view images are hashed).
+- **Limitations:** per-class validation counts 19–32; source–class confounding persists; grouping covers pHash ≤8 near-duplicates and manually confirmed series only; Open Images views are bbox crops while Commons views are full originals.
+
+---
+
 ## Notebooks and environments
 
 The same canonical notebook files are used locally and on Google Colab (and Kaggle as backup); there are no environment-specific copies.
@@ -142,18 +160,18 @@ The same canonical notebook files are used locally and on Google Colab (and Kagg
 - Local Jupyter (Apple M4, 16 GB RAM, MPS; no CUDA) is used for development, data inspection, EDA, preprocessing and evaluation.
 - Google Colab GPU is used for model training; Kaggle GPU is the backup. The training notebooks print the actual GPU model/memory and library versions at the start of every session and write them to the experiment log.
 - On Colab, the repository is cloned/pulled into `/content/deep-learning-domain-shift`; raw training data may live on Drive or `/content/data`, while the test set always comes from the repository. Notebook 00 will contain the environment/Colab bootstrap cell.
-- Notebook 01 (Part A) validates the frozen phone test set. Training data source audit, cleaning, grouping/splitting and EDA will be added in the next stages.
+- Notebook 01 (Part A) validates the frozen phone test set. Notebook 02 creates the group-aware train/validation split, runs the integrity checks and defines preprocessing/augmentation (`src/data.py`).
 
 **Planned notebook order:** `00_Project_Setup` → `01_Data_Collection_and_EDA` → `02_Preprocessing_and_Splitting` → `03_Scratch_CNN` → `04_ResNet18_FineTuning` → `05_Statistical_Evaluation` (contains the single guarded FINAL TEST EVALUATION cell) → `06_Calibration_and_Selective_Prediction` → `07_Error_Analysis` → `08_Final_Results` (includes the one-cell inference demo).
 
 ---
 
-## Environment used for this test-set build
+## Environment used for data preparation and Stage 3
 
 - macOS 26.6.2, Apple M4, 16 GB RAM, MPS available, CUDA unavailable.
-- Python 3.12.9, torch 2.14.0, torchvision 0.29.0, pillow 13.0.0, pillow-heif 1.9.0, numpy 2.2.6, pandas 2.3.3.
+- Python 3.12.9, torch 2.14.0, torchvision 0.29.0, pillow 13.0.0, pillow-heif 1.9.0, numpy 2.2.6, pandas 2.3.3, scipy 1.16.3, scikit-learn 1.7.2.
 - Pinned requirements: see `requirements.txt`.
 
 ## Data sources and licenses
 
-Training data has not been downloaded yet. The approved strategy is Wikimedia Commons (primary, all 10 classes) + Open Images V7 (additional, 8 boxable classes), with Fruits-360 only as a documented fallback. Every training image's source, author, license and URL will be recorded in `data/manifests/sources.csv` before training.
+Training data (1,146 images) comes from **Open Images V7** (585 images, 8 boxable classes, all CC BY 2.0, cropped from the original images) and **Wikimedia Commons** (561 images, all 10 classes: CC BY-SA 361, CC BY 101, CC0 66, public domain 33); no Fruits-360 or other sources were used. Per-image source, author, licence, licence URL, attribution string, source page URL and original URL are recorded in `data/manifests/step2_final_manifest.csv` and preserved in `train.csv` / `val.csv`; raw training images are not redistributed in the repository (`data/raw/` is gitignored). Attribution strings must be preserved when results are reported; Open Images crops (CC BY 2.0) indicate modification, and Commons CC BY-SA images are only resized on the fly for model input.
