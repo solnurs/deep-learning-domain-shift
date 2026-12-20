@@ -1,27 +1,28 @@
 {
+ "stage": "Step 1 + Step 1b (targeted top-up)",
  "screened_thumbnails_by_class": {
   "apple": 157,
   "banana": 172,
-  "bell_pepper": 217,
-  "carrot": 162,
+  "bell_pepper": 270,
+  "carrot": 197,
   "cucumber": 380,
-  "lemon": 300,
+  "lemon": 508,
   "onion": 200,
   "orange": 315,
-  "potato": 252,
+  "potato": 352,
   "tomato": 157
  },
  "accepted_by_class": {
   "apple": 116,
   "banana": 106,
-  "bell_pepper": 91,
-  "carrot": 93,
+  "bell_pepper": 116,
+  "carrot": 109,
   "cucumber": 127,
-  "lemon": 75,
+  "lemon": 100,
   "onion": 101,
   "orange": 100,
-  "potato": 97,
-  "tomato": 105
+  "potato": 132,
+  "tomato": 104
  },
  "accepted_by_class_source": {
   "apple": {
@@ -31,18 +32,18 @@
    "openimages": 106
   },
   "bell_pepper": {
-   "openimages": 45,
+   "openimages": 70,
    "wikimedia_commons": 46
   },
   "carrot": {
-   "openimages": 93
+   "openimages": 109
   },
   "cucumber": {
    "openimages": 33,
    "wikimedia_commons": 94
   },
   "lemon": {
-   "wikimedia_commons": 75
+   "wikimedia_commons": 100
   },
   "onion": {
    "wikimedia_commons": 101
@@ -52,22 +53,34 @@
   },
   "potato": {
    "openimages": 19,
-   "wikimedia_commons": 78
+   "wikimedia_commons": 113
   },
   "tomato": {
-   "openimages": 105
+   "openimages": 104
   }
  },
+ "rejected_records_by_class": {
+  "apple": 41,
+  "banana": 66,
+  "bell_pepper": 154,
+  "carrot": 88,
+  "cucumber": 253,
+  "lemon": 408,
+  "onion": 99,
+  "orange": 215,
+  "potato": 220,
+  "tomato": 53
+ },
  "rejection_reasons": {
-  "TITLE_CONFLICT": 50,
-  "ART": 104,
-  "PROC": 409,
-  "LOWQ": 48,
-  "PERSON": 74,
-  "WRONG": 88,
-  "MULTI": 155,
-  "OTHER": 205,
-  "PLANT": 168
+  "TITLE_CONFLICT": 55,
+  "ART": 111,
+  "PROC": 431,
+  "LOWQ": 49,
+  "PERSON": 76,
+  "WRONG": 89,
+  "MULTI": 162,
+  "OTHER": 451,
+  "PLANT": 173
  },
  "rejection_reasons_by_class": {
   "apple": {
@@ -89,24 +102,25 @@
    "LOWQ": 1
   },
   "bell_pepper": {
-   "TITLE_CONFLICT": 7,
-   "PROC": 23,
-   "MULTI": 33,
+   "TITLE_CONFLICT": 10,
+   "PROC": 36,
+   "MULTI": 36,
    "LOWQ": 1,
-   "PLANT": 24,
-   "WRONG": 23,
+   "PLANT": 29,
+   "WRONG": 24,
    "PERSON": 6,
    "OTHER": 6,
-   "ART": 3
+   "ART": 7
   },
   "carrot": {
-   "PERSON": 1,
-   "PROC": 57,
-   "LOWQ": 2,
+   "PERSON": 3,
+   "PROC": 66,
+   "LOWQ": 3,
    "PLANT": 4,
    "OTHER": 2,
    "WRONG": 2,
-   "MULTI": 1
+   "MULTI": 5,
+   "ART": 3
   },
   "cucumber": {
    "TITLE_CONFLICT": 4,
@@ -119,14 +133,14 @@
    "WRONG": 11
   },
   "lemon": {
-   "OTHER": 107,
+   "OTHER": 289,
    "ART": 16,
    "PROC": 28,
    "MULTI": 9,
    "PERSON": 14,
    "PLANT": 37,
    "WRONG": 13,
-   "TITLE_CONFLICT": 1
+   "TITLE_CONFLICT": 2
   },
   "onion": {
    "PROC": 23,
@@ -151,9 +165,9 @@
    "PLANT": 7
   },
   "potato": {
-   "TITLE_CONFLICT": 2,
+   "TITLE_CONFLICT": 3,
    "PROC": 53,
-   "OTHER": 28,
+   "OTHER": 92,
    "WRONG": 2,
    "PLANT": 5,
    "ART": 36,
@@ -162,7 +176,7 @@
   },
   "tomato": {
    "TITLE_CONFLICT": 2,
-   "MULTI": 2,
+   "MULTI": 4,
    "PROC": 32,
    "OTHER": 4,
    "PLANT": 7,
@@ -170,7 +184,7 @@
    "LOWQ": 3
   }
  },
- "notes": "Screening incomplete for lemon (3 of 4 planned batches; target 150) and no onion batches beyond 2 (102 accepted of 150 target); onion 102 accepted from 200 screened; other classes screened on Open Images strict pool and supplemented with Commons where needed.",
- "estimated_original_download_gb": 2.43,
- "shortlist_rows": 1011
+ "estimated_original_download_gb": 2.7,
+ "classes_below_100": [],
+ "notes": "Step 1b added OI loose-only bell_pepper, remaining OI carrot batch, remaining lemon Commons batches + supplemental keyword-excluded lemon pool, and Commons potato batch 200-299. 358 OI thumbnail URLs failed (logged, not replaced). One OI image boxed as both bell_pepper and tomato (Ratatouille ingredients) was removed from both classes as multi-class."
 }
