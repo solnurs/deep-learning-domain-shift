@@ -1,0 +1,37 @@
+# Google Colab training environment (Environment D) — historical record of the
+# observed supplemental (non-PyTorch) package versions.
+#
+# Observed Colab runtime during Stage 4B training (recorded in experiments/runs/*/
+# config.json and experiments/experiment_log.csv; supplemental versions from the
+# notebook 03 output):
+#   Python 3.13.18
+#   torch 2.14.1+cu130        (preinstalled by Colab; CUDA 13.0; Tesla T4)
+#   torchvision 0.29.1+cu130  (preinstalled by Colab)
+#   CUDA 13.0
+#   numpy 2.4.6, pandas 2.2.3, pillow 13.0.0, scipy 1.16.3,
+#   scikit-learn 1.6.1, matplotlib 3.10.0
+#
+# CRITICAL:
+# - torch and torchvision are deliberately NOT listed here: Colab provides its own
+#   preinstalled CUDA-enabled PyTorch stack. Installing local macOS/MPS pins (or the
+#   local requirements.txt, which pins torch==2.14.0 / torchvision==0.29.0) into an
+#   existing Colab runtime would attempt to replace that CUDA stack.
+# - This file documents the observed supplemental package versions. Installing it
+#   does not recreate a clean Colab environment on its own and may alter other
+#   preinstalled dependencies.
+# - Before training, verify the runtime, for example:
+#     python --version
+#     python -c "import torch, torchvision; print(torch.__version__, torchvision.__version__, torch.cuda.is_available(), torch.version.cuda)"
+#   Expected: Python 3.13.18; torch 2.14.1+cu130; torchvision 0.29.1+cu130;
+#   CUDA available True; CUDA 13.0.
+# - Safe guidance: install only a supplemental package that is actually missing, at
+#   its observed version, never torch/torchvision from local pins; re-check the
+#   runtime versions above afterwards.
+# - Notebook 03 also uses google.colab (Colab-provided; not a pip package; not listed).
+
+numpy==2.4.6
+pandas==2.2.3
+pillow==13.0.0
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0

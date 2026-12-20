@@ -1,0 +1,31 @@
+# Local E2 CLIP environment (Environment B) — Python 3.12.9, macOS / Apple Silicon.
+# Install: python3 -m pip install -r requirements-clip.txt
+# (includes the local base environment via -r requirements.txt).
+#
+# Direct E2 dependencies: transformers, huggingface_hub, safetensors.
+# Critical transitive pins below come from the verified E2 environment recorded in
+# experiments/clip/config.json and run_metadata.json; each is supported by package
+# metadata for transformers==5.27.0:
+#   tokenizers         (transformers: >=0.23.1,<0.24.0)
+#   regex              (transformers: >=2025.10.22)
+#   PyYAML             (transformers / huggingface_hub: >=5.1)
+#   tqdm               (transformers: >=4.60; huggingface_hub: >=4.42.1)
+#   packaging          (transformers: >=20.0; huggingface_hub: >=20.9)
+#   typing-extensions  (torch: >=4.10.0; huggingface_hub: >=4.1.0)
+#   kernels            (transformers: >=0.19.1,<0.20)
+# Unbounded transitive dependencies (e.g. typer, click, filelock, fsspec, hf-xet,
+# httpx2, requests) are resolved by pip according to package metadata.
+# The CLIP model identifier, resolved revision and weight SHA-256 are recorded in
+# experiments/clip/config.json and run_metadata.json.
+
+-r requirements.txt
+transformers==5.27.0
+huggingface_hub==2.6.0
+safetensors==0.8.0
+tokenizers==0.23.3
+regex==2026.9.10
+PyYAML==6.0.3
+tqdm==4.67.3
+packaging==25.0
+typing-extensions==4.15.0
+kernels==0.19.1

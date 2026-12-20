@@ -25,7 +25,10 @@ DSSC5113 Final Project — Option A (individual work).
 ```text
 deep-learning-domain-shift/
 ├── README.md
-├── requirements.txt                 # pins for the local development environment
+├── requirements.txt                 # local base environment pins (macOS/MPS, Python 3.12.9)
+├── requirements-clip.txt            # local E2 CLIP add-on pins (-r requirements.txt)
+├── requirements-dev.txt             # local notebook tooling (-r requirements.txt)
+├── requirements-colab.txt           # observed Colab supplemental versions (no torch/torchvision)
 ├── .gitignore
 ├── docs/
 │   ├── hypothesis_preregistration.md              # v1.1: H1–H4, metrics, bootstrap, decision rules
@@ -385,13 +388,57 @@ python3 tests/test_calibration.py         # 318/318 checks
 
 ---
 
-## Environments
+## Environments and dependency files
 
-- **Local development / analysis (Stages 1–3, Stage 7):** macOS 26.6.2, Apple M4, 16 GB RAM, MPS available, CUDA unavailable; Python 3.12.9, torch 2.14.0, torchvision 0.29.0, pillow 13.0.0, pillow-heif 1.9.0, numpy 2.2.6, pandas 2.3.3, scipy 1.16.3, scikit-learn 1.7.2, matplotlib 3.10.7. `requirements.txt` pins these local versions.
-- **E2 CLIP (local, validation only):** same local Python 3.12.9 / torch 2.14.0 environment, device mps, float32; additionally uses `transformers==5.27.0`, `huggingface_hub==2.6.0`, `safetensors==0.8.0` (recorded in `experiments/clip/config.json` and `run_metadata.json`; these three packages are not currently pinned in `requirements.txt`). Pretrained CLIP weights are obtained from the Hugging Face Hub at the pinned revision and are not stored in the repository.
-- **Stage 7 analysis environment actually recorded in `audit_report.json`:** Python 3.12.9, numpy 2.4.2, pandas 3.0.1, scipy 1.17.1, scikit-learn 1.8.0, device mps (local packages were newer than the pinned file at run time; records in artifacts are authoritative).
-- **Google Colab training (Stage 4B):** Python 3.13.18, torch 2.14.1+cu130, torchvision 0.29.1+cu130, CUDA 13.0, Tesla T4 (15.64 GB), recorded in every run's `config.json` and in `experiments/experiment_log.csv`.
-- **Determinism:** seeds, configs, splits and bootstrap RNG are fixed; saved predictions and artifacts make Stages 6–7 exactly reproducible. GPU training on Colab is not bit-deterministic; exact reproduction of the reported numbers relies on saved checkpoints and `val_predictions.csv`.
+The project used several distinct computational environments. The repository's requirements files describe the **local** environments; the historical Colab training and Stage 7 calibration environments are recorded for provenance.
+
+| File | Purpose | Python | Install |
+|---|---|---|---|
+| `requirements.txt` | Local base environment (macOS / Apple Silicon, MPS): Stages 1–3, local evaluation helpers, base for E2 and dev files | 3.12.9 | `python3 -m pip install -r requirements.txt` |
+| `requirements-clip.txt` | Local E2 CLIP environment: includes `-r requirements.txt` plus the CLIP stack | 3.12.9 | `python3 -m pip install -r requirements-clip.txt` |
+| `requirements-dev.txt` | Local notebook development/execution tools: includes `-r requirements.txt` plus IPython/ipykernel/nbformat/nbconvert | 3.12.9 | `python3 -m pip install -r requirements-dev.txt` |
+| `requirements-colab.txt` | Observed supplemental package versions of the historical Google Colab training runtime (no `torch`/`torchvision` — those are Colab-provided) | 3.13.18 (observed) | Do **not** install local `requirements.txt` (or its torch pins) into Colab; see Environment D below |
+
+### Environment A — local base (`requirements.txt`)
+
+- macOS 26.6.2, Apple M4, 16 GB RAM, MPS available, CUDA unavailable; Python 3.12.9, torch 2.14.0, torchvision 0.29.0, pillow 13.0.0, pillow-heif 1.9.0, numpy 2.2.6, pandas 2.3.3, scipy 1.16.3, scikit-learn 1.7.2, matplotlib 3.10.7.
+- **Purpose:** local base environment for Stages 1–3, local evaluation utilities and as the base for the E2 CLIP and notebook-tooling files. **Install:** `python3 -m pip install -r requirements.txt`. **Expected hardware/backend:** Apple Silicon, MPS (no CUDA locally).
+- `pillow-heif==1.9.0` is retained as an optional/legacy dependency for historical HEIC data preparation; it is not imported by the current tracked source code, tests or notebooks.
+- **Not for Google Colab:** do not install this file into the preconfigured Colab CUDA runtime — it would attempt to install local `torch==2.14.0` / `torchvision==0.29.0` pins over Colab's CUDA build.
+
+### Environment B — local E2 CLIP (`requirements-clip.txt`)
+
+- Same local Python 3.12.9 / torch 2.14.0 environment, device mps, float32.
+- **Purpose:** dependencies for the E2 exploratory CLIP evaluation. **Install:** `python3 -m pip install -r requirements-clip.txt` (includes `-r requirements.txt`).
+- Pins: direct `transformers==5.27.0`, `huggingface_hub==2.6.0`, `safetensors==0.8.0`; critical constrained transitives `tokenizers==0.23.3`, `regex==2026.9.10`, `PyYAML==6.0.3`, `tqdm==4.67.3`, `packaging==25.0`, `typing-extensions==4.15.0`, `kernels==0.19.1`. Other unbounded transitives are resolved by pip according to package metadata.
+- **Used by:** `notebooks/05_CLIP_Zero_Shot_Exploratory.ipynb`. The exact recorded environment is in `experiments/clip/config.json` and `experiments/clip/run_metadata.json`. Pretrained CLIP weights are obtained from the Hugging Face Hub at the pinned revision and are not stored in the repository.
+
+### Environment C — historical Stage 7 calibration environment
+
+- The Stage 7 calibration artifacts in `experiments/calibration/` were generated in a **different local environment** (Jupyter kernel `jupyter-ds`): Python 3.12.9, numpy 2.4.2, pandas 3.0.1, scipy 1.17.1, scikit-learn 1.8.0, torch 2.11.0, torchvision 0.26.0, pillow 12.1.1, matplotlib 3.10.8, MPS available.
+- `experiments/calibration/audit_report.json` records the subset Python 3.12.9, numpy 2.4.2, pandas 3.0.1, scipy 1.17.1, scikit-learn 1.8.0, device mps.
+- This is a **historical experimental environment**; the calibration artifacts remain frozen, and the current requirements files do **not** claim to recreate that environment exactly. The existing saved artifacts are the authoritative record of the completed experiment (see [Reproducibility and data availability](#reproducibility-and-data-availability)).
+
+### Environment D — Google Colab training environment (`requirements-colab.txt`)
+
+- **Observed Colab runtime** (Stage 4B training; recorded in every run's `config.json` and `experiments/experiment_log.csv`, supplemental versions from notebook 03 output): Python 3.13.18, torch 2.14.1+cu130, torchvision 0.29.1+cu130, CUDA 13.0, Tesla T4 (15.64 GB), numpy 2.4.6, pandas 2.2.3, pillow 13.0.0, scipy 1.16.3, scikit-learn 1.6.1, matplotlib 3.10.0.
+- Colab provides its own **preinstalled CUDA-enabled PyTorch** (torch 2.14.1+cu130 / torchvision 0.29.1+cu130), which is why `requirements-colab.txt` deliberately contains **no** `torch`/`torchvision` pins and cannot replace the CUDA stack.
+- **Do not install the local `requirements.txt` into an existing Colab runtime:** it pins macOS/MPS-oriented torch 2.14.0 / torchvision 0.29.0 and would attempt to replace the preinstalled CUDA PyTorch; it may also downgrade/upgrade other preinstalled packages.
+- **Verify the installed CUDA/PyTorch versions before training**, for example:
+  ```bash
+  python --version
+  python -c "import torch, torchvision; print(torch.__version__, torchvision.__version__, torch.cuda.is_available(), torch.version.cuda)"
+  ```
+  Expected: Python 3.13.18; torch 2.14.1+cu130; torchvision 0.29.1+cu130; `cuda.is_available()` True; CUDA 13.0.
+- Installing supplemental Colab packages could alter preinstalled dependencies; install only a package that is actually missing, at its observed version, never torch/torchvision from local pins, and re-check the runtime versions afterwards. `requirements-colab.txt` does not reproduce a clean Colab environment solely by itself — the GPU stack is externally provided by Colab and may change.
+
+### Jupyter kernel selection
+
+- Notebooks `01`, `02`, `03` and `05` use the `python3` kernel (the active project Python environment; notebook 05 additionally checks exact environment versions and stops on mismatch).
+- Notebook `04` uses the `jupyter-ds` kernel (the historical Stage 7 analysis environment described above).
+- Using an incorrect kernel can result in missing packages or environment-version mismatches; select the kernel matching the environment section above. Kernel installation paths are machine-specific and are not prescribed here.
+
+**Determinism:** seeds, configs, splits and bootstrap RNG are fixed; saved predictions and artifacts make Stages 6–7 exactly reproducible. GPU training on Colab is not bit-deterministic; exact reproduction of the reported numbers relies on saved checkpoints and `val_predictions.csv`.
 
 ---
 
@@ -399,12 +446,12 @@ python3 tests/test_calibration.py         # 318/318 checks
 
 All commands below are run from the repository root unless stated otherwise. They are the verified entry points for the current repository structure.
 
-- **Tests (no raw data, no checkpoints):**
+- **Tests (no raw data, no checkpoints):** after installing the local base environment (`python3 -m pip install -r requirements.txt`):
   ```bash
   python3 tests/test_training_pipeline.py
   python3 tests/test_calibration.py
   ```
-- **Stage 7 calibration artifacts (from saved validation predictions; no checkpoints, no inference):** open `notebooks/04_Calibration_and_Selective_Prediction.ipynb` in local Jupyter/VS Code and run all cells, or (in a clean copy **without** `experiments/calibration/decisions.json`) run:
+- **Stage 7 calibration artifacts (from saved validation predictions; no checkpoints, no inference):** open `notebooks/04_Calibration_and_Selective_Prediction.ipynb` using the `jupyter-ds` kernel (historical Stage 7 analysis environment; see [Environments and dependency files](#environments-and-dependency-files)) and run all cells, or (in a clean copy **without** `experiments/calibration/decisions.json`) run the nbconvert command below with the local notebook tooling installed from `requirements-dev.txt`:
   ```bash
   python3 -m nbconvert --to notebook --execute --inplace notebooks/04_Calibration_and_Selective_Prediction.ipynb
   ```
@@ -415,7 +462,7 @@ All commands below are run from the repository root unless stated otherwise. The
   ```
   This regenerates `train.csv`, `val.csv` and `split_info.json` and runs the 29 integrity checks (about one minute; all 1,146 view images are hashed).
 - **Training (Stage 4B; requires raw data, GPU and Colab):** manual, in Google Colab with GPU runtime, following the instructions at the top of `notebooks/03_Training_Runs.ipynb`. Raw training images must exist at `data/raw/` inside the cloned repository or at `MyDrive/deep-learning-domain-shift/data/raw/`; completed runs are skipped and results are written under `MyDrive/deep-learning-domain-shift/experiments/`.
-- **E2 CLIP validation evaluation (exploratory; no E0/E1 checkpoints):** open `notebooks/05_CLIP_Zero_Shot_Exploratory.ipynb` in local Jupyter/VS Code with the E2 dependencies (torch, transformers 5.27.0, huggingface_hub, safetensors) and run all cells. It loads `openai/clip-vit-base-patch32` at the pinned revision (from local cache or the Hugging Face Hub), reads `data/manifests/val.csv` and the 229 validation images under `data/raw/`, verifies prompts/preprocessing/logit scale, and writes the five artifacts to `experiments/clip/`. It does not access the phone test set.
+- **E2 CLIP validation evaluation (exploratory; no E0/E1 checkpoints):** install the local E2 environment with `python3 -m pip install -r requirements-clip.txt`, then open `notebooks/05_CLIP_Zero_Shot_Exploratory.ipynb` using the `python3` kernel in local Jupyter/VS Code and run all cells. It loads `openai/clip-vit-base-patch32` at the pinned revision (from local cache or the Hugging Face Hub), reads `data/manifests/val.csv` and the 229 validation images under `data/raw/`, verifies prompts/preprocessing/logit scale, and writes the five artifacts to `experiments/clip/`. It does not access the phone test set.
 - **Phone test set validation (notebook 01):** read-only; reads `data/test_phone/` and `SHA256SUMS`, writes no files. **Phone-test evaluation is not available yet** — it will be a separate guarded notebook executed once after all decisions are frozen.
 
 ---

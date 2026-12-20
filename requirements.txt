@@ -1,3 +1,21 @@
+# Local base environment (Environment A) — macOS / Apple Silicon, MPS, Python 3.12.9.
+# Base scientific/PyTorch pins for local work (Stages 1–3, local E0/E1 evaluation
+# utilities) and the base for the E2 CLIP and notebook-tooling environments.
+# Install: python3 -m pip install -r requirements.txt
+#
+# E2 CLIP evaluation: install requirements-clip.txt (includes this file).
+# Local notebook tooling: install requirements-dev.txt (includes this file).
+#
+# DO NOT install this file into the preconfigured Google Colab CUDA runtime:
+# Colab provides its own CUDA-enabled PyTorch build (see requirements-colab.txt).
+#
+# Note: Stage 7 calibration artifacts were produced in a different historical local
+# environment (see README, "Environments and dependency files"); that environment is
+# not recreated by this file.
+# Note: pillow-heif is retained as an optional/legacy dependency for historical HEIC
+# data preparation; it is not imported by the current tracked source code, tests or
+# notebooks.
+
 numpy==2.2.6
 pandas==2.3.3
 pillow==13.0.0

@@ -1,0 +1,16 @@
+# Local notebook development / execution tools (extras for Environment A).
+# Install: python3 -m pip install -r requirements-dev.txt
+# (includes the local base environment via -r requirements.txt).
+# For running the E2 CLIP notebook, also install requirements-clip.txt.
+#
+# These are notebook/format/execution tools only; they are not runtime dependencies
+# of the frozen experiments. The `jupyter` meta-package (observed jupyter==1.1.1)
+# is intentionally omitted: it pulls the full Jupyter distribution (notebook,
+# jupyterlab, qtconsole, etc.), which is unnecessary for running the notebooks in
+# VS Code or executing them with nbconvert.
+
+-r requirements.txt
+ipython==9.6.0
+ipykernel==7.0.0
+nbformat==5.10.4
+nbconvert==7.16.6
