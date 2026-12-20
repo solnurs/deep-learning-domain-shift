@@ -6,7 +6,7 @@ DSSC5113 Final Project — Option A (individual work).
 
 **Scope (final):** two models — **E0 Scratch CNN** and **E1 Fine-tuned ResNet-18** — each trained with random seeds 0, 1, 2. Primary metric: macro-F1. CLIP zero-shot is not part of this project.
 
-**Status:** phone test set prepared and locally frozen (pending the dedicated public-GitHub commit). Training data acquisition, splitting and model training have not started.
+**Status:** phone test set validated, frozen and pushed to the public GitHub repository (commit `8a4e26329ac746583fa85641ecec1643b6148b10`, tag `test-set-lock`; see [Test-set lock](#test-set-lock)). Training data acquisition, splitting and model training have not started.
 
 ---
 
