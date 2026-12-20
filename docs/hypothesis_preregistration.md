@@ -1,9 +1,9 @@
 # Hypothesis Pre-registration
 
 **Project:** DSSC5113 Final Project — Option A: *Can You Trust Your Model Outside the Lab?*
-**Document version:** 1.0 (Stage 4A)
+**Document version:** 1.1 (Stage 4A; compute-budget amendment 2026-12-20)
 **Date:** 2026-12-20
-**Status:** Pre-registered **before any model training** and before any model metric was computed on the validation or phone test set.
+**Status:** Pre-registered **before any model training** and before any model metric was computed on the validation or phone test set; amended **before any model result was reported** (see Amendment log).
 
 **State of the project at pre-registration**
 
@@ -15,7 +15,11 @@
 
 **Purpose.** This document fixes, before training, the four hypotheses, their estimands, metrics, resampling procedures, decision rules and reporting policy. Pre-registration prevents hypotheses from being changed after seeing results (HARKing) and makes clear which analyses are confirmatory and which are descriptive.
 
-**Amendment policy.** Any change to this document after the timestamp above must be recorded in an amendment log with date, reason, the affected section, and whether test results had been seen. Analyses changed after test results are seen are reported as exploratory, not confirmatory. **Amendment log:** none (version 1.0).
+**Amendment policy.** Any change to this document after the timestamp above must be recorded in an amendment log with date, reason, the affected section, and whether test results had been seen. Analyses changed after test results are seen are reported as exploratory, not confirmatory. **Amendment log:** see below (version 1.1).
+
+**Amendment log**
+
+- **2026-12-20 — Training compute budget reduced (before any model result was reported).** Because of a hard remaining-time constraint (about 4 hours for six training runs in the Google Colab GPU environment), the fixed training epoch budget was reduced from 30 epochs (E0 ScratchCNN) / 12 epochs (E1 ResNet-18) to **5 epochs for both models**, and the `CosineAnnealingLR` horizon `T_max` was set to match the new budget (**5** for both models; scheduler type, `eta_min` and all other training parameters are unchanged: AdamW, learning rates 1e-3 / 1e-4, weight decay 1e-4, batch size 32, CrossEntropyLoss, seeds 0/1/2, no early stopping). Research question, hypotheses H1–H4, estimands, metrics, bootstrap plan, decision rules, model selection rule, data, split, preprocessing, architectures and the single final test evaluation are unchanged. At the time of this amendment, one epoch of a preliminary old-budget run (ScratchCNN seed 0) had completed; no validation or test metric was reported or used for any decision. Old-configuration run artifacts are archived (not mixed with new checkpoints), and all runs restart from epoch 1 under the amended configuration, which has a distinct configuration hash. The amended training configuration is recorded in `src/train.py` (`TRAINING_CONFIGS`).
 
 ---
 
@@ -405,4 +409,4 @@ Because the 200 phone photographs come from 50 physical specimens (5 per class �
 
 ---
 
-*End of pre-registration (version 1.0, 2026-12-20). Amendment log: none.*
+*End of pre-registration (version 1.1, 2026-12-20). Amendment log: see front matter.*

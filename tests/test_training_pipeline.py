@@ -117,10 +117,10 @@ def test_architectures() -> None:
 def test_config() -> None:
     print("\n== 2. Training configuration ==")
     expected = {
-        "scratchcnn": {"learning_rate": 1e-3, "weight_decay": 1e-4, "batch_size": 32, "epochs": 30,
-                       "t_max": 30, "eta_min": 1e-6, "betas": [0.9, 0.999], "eps": 1e-8},
-        "resnet18": {"learning_rate": 1e-4, "weight_decay": 1e-4, "batch_size": 32, "epochs": 12,
-                     "t_max": 12, "eta_min": 1e-6, "betas": [0.9, 0.999], "eps": 1e-8},
+        "scratchcnn": {"learning_rate": 1e-3, "weight_decay": 1e-4, "batch_size": 32, "epochs": 5,
+                       "t_max": 5, "eta_min": 1e-6, "betas": [0.9, 0.999], "eps": 1e-8},
+        "resnet18": {"learning_rate": 1e-4, "weight_decay": 1e-4, "batch_size": 32, "epochs": 5,
+                     "t_max": 5, "eta_min": 1e-6, "betas": [0.9, 0.999], "eps": 1e-8},
     }
     for model_name, values in expected.items():
         cfg = train.TRAINING_CONFIGS[model_name]
@@ -449,6 +449,110 @@ def test_epochs_since_best_nll_tie_regression() -> None:
             train.TRAINING_CONFIGS["scratchcnn"] = original_cfg
 
 
+def test_stale_old_config_migration() -> None:
+    """Old-config artifacts (partial or completed) are archived and never mixed or skipped."""
+    print("\n== 8. Old-config (stale) artifacts: archive + fresh 5-epoch restart ==")
+    original_cfg = copy.deepcopy(train.TRAINING_CONFIGS["scratchcnn"])
+    new_hash = train.compute_config_hash("scratchcnn")
+    check("approved scratchcnn epoch budget is 5 (t_max=5)",
+          original_cfg["epochs"] == 5 and original_cfg["t_max"] == 5)
+    with tempfile.TemporaryDirectory() as tmp_str:
+        tmp = make_tiny_project(Path(tmp_str))
+        try:
+            # (A) Partially completed OLD-config run: 30-epoch budget, stopped after epoch 1.
+            train.TRAINING_CONFIGS["scratchcnn"]["epochs"] = 30
+            train.TRAINING_CONFIGS["scratchcnn"]["t_max"] = 30
+            old_hash = train.compute_config_hash("scratchcnn")
+            exp = tmp / "exp_stale_partial"
+            train.run_training(
+                model_name="scratchcnn", seed=0, project_root=tmp, experiments_dir=exp,
+                data_root=tmp / "data", num_workers=0, device="cpu",
+                expected_train_rows=None, expected_val_rows=None, verbose=False,
+                _stop_after_epoch=1)
+            run_dir = exp / "runs" / "scratchcnn_seed0"
+            old_status = train.read_json(run_dir / "run_status.json")
+            check("setup: partial old-config run (epochs=30, 1 epoch completed, different hash)",
+                  old_status["total_epochs"] == 30 and old_status["completed_epochs"] == 1
+                  and old_hash != new_hash and (run_dir / "last_checkpoint.pt").exists())
+
+            train.TRAINING_CONFIGS["scratchcnn"] = copy.deepcopy(original_cfg)
+            check("partial old-config run is NOT considered completed under new config",
+                  not train.is_run_completed(run_dir))
+            prog = train.progress_table(exp)
+            check("progress_table marks partial old-config run as stale_old_config",
+                  prog.loc[prog["run_id"] == "scratchcnn_seed0", "status"].iloc[0] == "stale_old_config")
+            est = train.estimate_remaining_runtime(exp)
+            scratch_row = est["table"].loc[est["table"]["model"] == "scratchcnn"].iloc[0]
+            check("stale old history excluded from timing; remaining counted as 3 x 5 epochs",
+                  int(scratch_row["measured_epochs"]) == 0
+                  and int(scratch_row["remaining_epochs"]) == 15)
+
+            res = train.run_training(
+                model_name="scratchcnn", seed=0, project_root=tmp, experiments_dir=exp,
+                data_root=tmp / "data", num_workers=0, device="cpu",
+                expected_train_rows=None, expected_val_rows=None, verbose=False)
+            hist = pd.read_csv(run_dir / "history.csv")
+            cfg_new = train.read_json(run_dir / "config.json")
+            st_new = train.read_json(run_dir / "run_status.json")
+            archive_root = exp / "runs_archive"
+            archived = [p for p in archive_root.iterdir()
+                        if p.is_dir() and p.name.startswith("scratchcnn_seed0__oldcfg-")]
+            check("stale partial old run archived (not deleted) with old checkpoint/config",
+                  len(archived) == 1 and (archived[0] / "last_checkpoint.pt").exists()
+                  and (archived[0] / "config.json").exists()
+                  and train.read_json(archived[0] / "config.json")["config_hash"] == old_hash)
+            check("fresh run under 5-epoch config: history epochs [1..5], new hash, no resume of old checkpoint",
+                  res["status"] == "completed"
+                  and hist["epoch"].astype(int).tolist() == [1, 2, 3, 4, 5]
+                  and cfg_new["config_hash"] == new_hash
+                  and cfg_new["training"]["epochs"] == 5
+                  and cfg_new["training"]["t_max"] == 5
+                  and st_new["total_epochs"] == 5 and st_new["completed_epochs"] == 5
+                  and st_new["resume_count"] == 0)
+            log = pd.read_csv(exp / "experiment_log.csv", dtype=str).fillna("")
+            row = log[log["run_id"] == "scratchcnn_seed0"]
+            sup = pd.read_csv(archive_root / "experiment_log_superseded.csv", dtype=str).fillna("")
+            check("experiment_log reflects new 5-epoch config; old row preserved as superseded",
+                  len(row) == 1 and row["config_hash"].iloc[0] == new_hash
+                  and str(row["epochs"].iloc[0]) == "5" and row["status"].iloc[0] == "completed"
+                  and len(sup) >= 1 and sup["config_hash"].iloc[0] == old_hash)
+
+            # (B) Completed OLD-config run must not be skipped under the new config.
+            exp2 = tmp / "exp_stale_completed"
+            train.TRAINING_CONFIGS["scratchcnn"]["epochs"] = 1
+            train.TRAINING_CONFIGS["scratchcnn"]["t_max"] = 1
+            train.run_training(
+                model_name="scratchcnn", seed=0, project_root=tmp, experiments_dir=exp2,
+                data_root=tmp / "data", num_workers=0, device="cpu",
+                expected_train_rows=None, expected_val_rows=None, verbose=False)
+            run_dir2 = exp2 / "runs" / "scratchcnn_seed0"
+            old_completed = train.read_json(run_dir2 / "run_status.json")
+            train.TRAINING_CONFIGS["scratchcnn"] = copy.deepcopy(original_cfg)
+            check("completed old-config run is NOT considered completed under new config",
+                  old_completed["status"] == "completed" and not train.is_run_completed(run_dir2))
+            prog2 = train.progress_table(exp2)
+            check("progress_table marks completed old-config run as stale_old_config",
+                  prog2.loc[prog2["run_id"] == "scratchcnn_seed0", "status"].iloc[0] == "stale_old_config")
+            res2 = train.run_training(
+                model_name="scratchcnn", seed=0, project_root=tmp, experiments_dir=exp2,
+                data_root=tmp / "data", num_workers=0, device="cpu",
+                expected_train_rows=None, expected_val_rows=None, verbose=False)
+            hist2 = pd.read_csv(run_dir2 / "history.csv")
+            archived2 = [p for p in (exp2 / "runs_archive").iterdir()
+                         if p.is_dir() and p.name.startswith("scratchcnn_seed0__oldcfg-")]
+            check("completed old run archived; fresh 5-epoch run trained and completed (not skipped)",
+                  res2["status"] == "completed" and res2.get("skipped") is False
+                  and hist2["epoch"].astype(int).tolist() == [1, 2, 3, 4, 5]
+                  and len(archived2) == 1
+                  and train.read_json(archived2[0] / "run_status.json")["status"] == "completed"
+                  and train.read_json(archived2[0] / "run_status.json")["total_epochs"] == 1)
+            failed2 = [c for c in train.verify_run_outputs(exp2, project_root=tmp) if not c["passed"]]
+            check("verify_run_outputs passes on fresh 5-epoch run after archiving stale completed run",
+                  len(failed2) == 0, str(failed2[:2]))
+        finally:
+            train.TRAINING_CONFIGS["scratchcnn"] = original_cfg
+
+
 def main() -> int:
     t0 = time.time()
     test_architectures()
@@ -458,6 +562,7 @@ def main() -> int:
     test_reproducibility_and_output_check()
     test_resume_checkpointing_and_outputs()
     test_epochs_since_best_nll_tie_regression()
+    test_stale_old_config_migration()
     n_fail = sum(1 for _, ok, _ in RESULTS if not ok)
     print(f"\n{len(RESULTS) - n_fail}/{len(RESULTS)} checks passed in {time.time() - t0:.1f}s")
     if n_fail:

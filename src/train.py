@@ -37,7 +37,10 @@ from src.config import CLASSES, CLASS_NAMES, SEEDS
 from src.models import MODEL_NAMES, build_model, count_trainable_parameters
 
 # ---------------------------------------------------------------------------
-# Approved training configuration (Stage 4B Step 2) — do not change silently.
+# Approved training configuration (Stage 4B Step 2). Amended 2026-12-20:
+# epoch budget reduced to 5 epochs for both models (T_max=5) because of
+# compute/time constraints — see docs/hypothesis_preregistration.md Amendment log.
+# Do not change silently.
 # ---------------------------------------------------------------------------
 TRAINING_CONFIGS: dict[str, dict[str, Any]] = {
     "scratchcnn": {
@@ -51,9 +54,9 @@ TRAINING_CONFIGS: dict[str, dict[str, Any]] = {
         "shuffle": True,
         "drop_last": False,
         "loss": "CrossEntropyLoss",
-        "epochs": 30,
+        "epochs": 5,
         "scheduler": "CosineAnnealingLR",
-        "t_max": 30,
+        "t_max": 5,
         "eta_min": 1e-6,
         "precision": "fp32",
         "amp": False,
@@ -71,9 +74,9 @@ TRAINING_CONFIGS: dict[str, dict[str, Any]] = {
         "shuffle": True,
         "drop_last": False,
         "loss": "CrossEntropyLoss",
-        "epochs": 12,
+        "epochs": 5,
         "scheduler": "CosineAnnealingLR",
-        "t_max": 12,
+        "t_max": 5,
         "eta_min": 1e-6,
         "precision": "fp32",
         "amp": False,
@@ -640,10 +643,118 @@ def run_directory(experiments_dir: str | Path, model_name: str, seed: int) -> Pa
     return Path(experiments_dir) / "runs" / f"{model_name}_seed{int(seed)}"
 
 
-def is_run_completed(run_dir: str | Path) -> bool:
+def parse_run_id(run_id: str) -> tuple[str | None, int | None]:
+    """Parse 'scratchcnn_seed0' -> ('scratchcnn', 0); (None, None) if invalid."""
+    if "_seed" not in run_id:
+        return None, None
+    model_name, seed_str = run_id.rsplit("_seed", 1)
+    try:
+        seed = int(seed_str)
+    except ValueError:
+        return None, None
+    if model_name not in TRAINING_CONFIGS or seed not in SEEDS:
+        return None, None
+    return model_name, seed
+
+
+def existing_run_config_info(run_dir: str | Path) -> dict[str, Any]:
+    """Read identifying config info of an existing run dir without loading checkpoints."""
     run_dir = Path(run_dir)
+    info: dict[str, Any] = {"config_hash": None, "total_epochs": None,
+                            "seed": None, "model": None, "status": None}
+    cfg_record = read_json(run_dir / "config.json")
+    if isinstance(cfg_record, dict):
+        info["config_hash"] = cfg_record.get("config_hash")
+        info["seed"] = cfg_record.get("seed")
+        info["model"] = cfg_record.get("model")
+        training = cfg_record.get("training") or {}
+        if isinstance(training, dict) and training.get("epochs") is not None:
+            info["total_epochs"] = int(training["epochs"])
     status = read_json(run_dir / "run_status.json")
-    return bool(status and status.get("status") == "completed" and (run_dir / "best_model.pt").exists())
+    if isinstance(status, dict):
+        info["status"] = status.get("status")
+        if info["config_hash"] is None:
+            info["config_hash"] = status.get("config_hash")
+        if info["total_epochs"] is None and status.get("total_epochs") is not None:
+            info["total_epochs"] = int(status["total_epochs"])
+    return info
+
+
+def run_dir_is_current_config(run_dir: str | Path, model_name: str, seed: int) -> bool:
+    """True if an existing run directory belongs to the current approved config."""
+    info = existing_run_config_info(run_dir)
+    total = int(TRAINING_CONFIGS[model_name]["epochs"])
+    return bool(
+        info["config_hash"] == compute_config_hash(model_name)
+        and info["total_epochs"] == total
+        and info["model"] in (None, model_name)
+        and info["seed"] in (None, int(seed))
+    )
+
+
+def run_dir_is_stale(run_dir: str | Path) -> bool:
+    """True for a non-empty run directory created with a different (old) config."""
+    run_dir = Path(run_dir)
+    model_name, seed = parse_run_id(run_dir.name)
+    if model_name is None or not run_dir.exists() or not any(run_dir.iterdir()):
+        return False
+    return not run_dir_is_current_config(run_dir, model_name, seed)
+
+
+def archive_stale_run(experiments_dir: str | Path, run_dir: str | Path, run_id: str,
+                      old_config_hash: str | None = None) -> Path:
+    """Move old-configuration artifacts to experiments/runs_archive/ (never deletes them)."""
+    experiments_dir = Path(experiments_dir)
+    run_dir = Path(run_dir)
+    archive_root = experiments_dir / "runs_archive"
+    archive_root.mkdir(parents=True, exist_ok=True)
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    tag = (old_config_hash or "unknown")[:8]
+    dest = archive_root / f"{run_id}__oldcfg-{tag}__{stamp}"
+    suffix = 1
+    while dest.exists():
+        dest = archive_root / f"{run_id}__oldcfg-{tag}__{stamp}_{suffix}"
+        suffix += 1
+    # Preserve the old experiment_log row before the new run overwrites it.
+    log_path = experiments_dir / "experiment_log.csv"
+    if log_path.exists():
+        try:
+            log_df = pd.read_csv(log_path, dtype=str).fillna("")
+            old_rows = log_df[log_df["run_id"] == run_id].copy()
+            if len(old_rows):
+                old_rows["archived_at_utc"] = utc_now()
+                old_rows["archive_dir"] = f"runs_archive/{dest.name}"
+                superseded_path = archive_root / "experiment_log_superseded.csv"
+                if superseded_path.exists():
+                    previous = pd.read_csv(superseded_path, dtype=str).fillna("")
+                    old_rows = pd.concat([previous, old_rows], ignore_index=True)
+                atomic_write_dataframe(old_rows, superseded_path)
+        except Exception:
+            pass
+    shutil.move(str(run_dir), str(dest))
+    return dest
+
+
+def is_run_completed(run_dir: str | Path) -> bool:
+    """True only if the run completed under the CURRENT approved config for its run_id."""
+    run_dir = Path(run_dir)
+    model_name, seed = parse_run_id(run_dir.name)
+    if model_name is None:
+        return False
+    status = read_json(run_dir / "run_status.json")
+    if not (status and status.get("status") == "completed" and (run_dir / "best_model.pt").exists()):
+        return False
+    cfg_record = read_json(run_dir / "config.json") or {}
+    total = int(TRAINING_CONFIGS[model_name]["epochs"])
+    expected_hash = compute_config_hash(model_name)
+    return bool(
+        cfg_record.get("config_hash") == expected_hash
+        and cfg_record.get("model") == model_name
+        and int(cfg_record.get("seed", -1)) == int(seed)
+        and status.get("config_hash") == expected_hash
+        and int(status.get("total_epochs", -1)) == total
+        and int(status.get("completed_epochs", -1)) == total
+    )
 
 
 def update_experiment_log(experiments_dir: str | Path, run_id: str, updates: dict[str, Any]) -> None:
@@ -703,7 +814,6 @@ def run_training(model_name: str, seed: int, project_root: str | Path, experimen
     run_id = cfg["run_id"]
     total_epochs = int(cfg["epochs"])
     run_dir = run_directory(experiments_dir, model_name, seed)
-    run_dir.mkdir(parents=True, exist_ok=True)
     paths = {
         "config": run_dir / "config.json",
         "history": run_dir / "history.csv",
@@ -712,14 +822,25 @@ def run_training(model_name: str, seed: int, project_root: str | Path, experimen
         "val_predictions": run_dir / "val_predictions.csv",
         "status": run_dir / "run_status.json",
     }
+    archived_dir: Path | None = None
+    if run_dir.exists() and any(run_dir.iterdir()) and not run_dir_is_current_config(run_dir, model_name, seed):
+        old_info = existing_run_config_info(run_dir)
+        archived_dir = archive_stale_run(experiments_dir, run_dir, run_id, old_info.get("config_hash"))
+        if verbose:
+            print(f"[archive] {run_id}: existing artifacts belong to a different configuration "
+                  f"(config_hash={old_info.get('config_hash')}, epochs={old_info.get('total_epochs')}); "
+                  f"moved to {archived_dir.relative_to(experiments_dir)}. Starting fresh with epochs={total_epochs}.")
+    run_dir.mkdir(parents=True, exist_ok=True)
 
     status = read_json(paths["status"])
     if status is not None and status.get("status") == "completed":
         if not paths["best_model"].exists():
             raise RuntimeError(f"{run_id}: status is completed but best_model.pt is missing")
+        if not is_run_completed(run_dir):
+            raise RuntimeError(f"{run_id}: status is completed but the run does not match the current approved configuration")
         if verbose:
-            print(f"[skip] {run_id} is already completed (best epoch {status.get('best_epoch')}, "
-                  f"val macro-F1 {status.get('best_val_macro_f1')}); not overwriting.")
+            print(f"[skip] {run_id} is already completed under the current configuration "
+                  f"(best epoch {status.get('best_epoch')}, val macro-F1 {status.get('best_val_macro_f1')}); not overwriting.")
         return {
             "run_id": run_id, "model": model_name, "seed": int(seed), "status": "completed",
             "skipped": True, "best_epoch": status.get("best_epoch"),
@@ -807,7 +928,8 @@ def run_training(model_name: str, seed: int, project_root: str | Path, experimen
     if paths["last_checkpoint"].exists():
         ckpt = torch.load(paths["last_checkpoint"], map_location="cpu", weights_only=False)
         if (ckpt.get("config_hash") != cfg["config_hash"] or ckpt.get("model") != model_name
-                or int(ckpt.get("seed", -1)) != int(seed)):
+                or int(ckpt.get("seed", -1)) != int(seed)
+                or int(ckpt.get("total_epochs", -1)) != total_epochs):
             raise RuntimeError(f"{run_id}: last_checkpoint.pt does not match the approved configuration")
         model.load_state_dict(ckpt["model_state_dict"])
         optimizer.load_state_dict(ckpt["optimizer_state_dict"])
@@ -866,6 +988,11 @@ def run_training(model_name: str, seed: int, project_root: str | Path, experimen
         "batch_size": cfg["batch_size"], "epochs": total_epochs,
         "checkpoint_path": f"runs/{run_id}/best_model.pt",
         "environment": env_string, "hardware": hardware_string, "status": "running",
+        # Clear stale derived fields from any previous/old-config row until this run reports them.
+        "best_epoch": None, "validation_macro_f1": None, "validation_accuracy": None,
+        "training_time_sec": None,
+        "notes": (f"restarted after archiving old-config run to {archived_dir.relative_to(experiments_dir)}"
+                  if archived_dir is not None else ""),
     })
 
     if device.type == "cuda":
@@ -1088,33 +1215,53 @@ def run_training(model_name: str, seed: int, project_root: str | Path, experimen
 # Progress, timing estimate and verification helpers
 # ---------------------------------------------------------------------------
 def progress_table(experiments_dir: str | Path) -> pd.DataFrame:
-    """Status summary for the six expected runs (missing runs -> not_started)."""
+    """Status summary for the six expected runs.
+
+    A run directory created with an old configuration (different config hash or
+    epoch budget) is reported as 'stale_old_config' and is NOT counted as
+    completed; run_training archives it and starts fresh under the current config.
+    """
     experiments_dir = Path(experiments_dir)
     rows = []
     for model_name in MODEL_NAMES:
+        total_epochs = int(TRAINING_CONFIGS[model_name]["epochs"])
         for seed in SEEDS:
             run_id = f"{model_name}_seed{seed}"
             run_dir = experiments_dir / "runs" / run_id
+            base = {
+                "run_id": run_id, "model": model_name, "seed": seed,
+                "completed_epochs": 0, "total_epochs": total_epochs,
+                "best_epoch": None, "best_val_macro_f1": None, "best_val_nll": None,
+                "total_time_sec": None, "resume_count": 0, "note": "",
+            }
+            if run_dir_is_stale(run_dir):
+                info = existing_run_config_info(run_dir)
+                row = dict(base)
+                row.update({
+                    "status": "stale_old_config",
+                    "note": (f"old config_hash={str(info.get('config_hash'))[:8]}, "
+                             f"old epochs={info.get('total_epochs')}; will be archived and restarted"),
+                })
+                rows.append(row)
+                continue
             status = read_json(run_dir / "run_status.json")
             if status is None:
-                rows.append({
-                    "run_id": run_id, "model": model_name, "seed": seed, "status": "not_started",
-                    "completed_epochs": 0, "total_epochs": TRAINING_CONFIGS[model_name]["epochs"],
-                    "best_epoch": None, "best_val_macro_f1": None, "best_val_nll": None,
-                    "total_time_sec": None, "resume_count": 0,
-                })
+                row = dict(base)
+                row["status"] = "not_started"
+                rows.append(row)
             else:
-                rows.append({
-                    "run_id": run_id, "model": model_name, "seed": seed,
+                row = dict(base)
+                row.update({
                     "status": status.get("status"),
                     "completed_epochs": status.get("completed_epochs"),
-                    "total_epochs": status.get("total_epochs", TRAINING_CONFIGS[model_name]["epochs"]),
+                    "total_epochs": total_epochs,
                     "best_epoch": status.get("best_epoch"),
                     "best_val_macro_f1": status.get("best_val_macro_f1"),
                     "best_val_nll": status.get("best_val_nll"),
                     "total_time_sec": status.get("total_time_sec"),
                     "resume_count": status.get("resume_count", 0),
                 })
+                rows.append(row)
     return pd.DataFrame(rows)
 
 
@@ -1135,6 +1282,10 @@ def estimate_remaining_runtime(experiments_dir: str | Path) -> dict[str, Any]:
         remaining_epochs = 0
         for seed in SEEDS:
             run_dir = experiments_dir / "runs" / f"{model_name}_seed{seed}"
+            if run_dir_is_stale(run_dir):
+                # Old-config artifacts will be archived and restarted from epoch 1.
+                remaining_epochs += total_epochs
+                continue
             hist_path = run_dir / "history.csv"
             if hist_path.exists():
                 hist = pd.read_csv(hist_path)
@@ -1198,6 +1349,11 @@ def verify_run_outputs(experiments_dir: str | Path, project_root: str | Path | N
 
     for run_dir in sorted(p for p in runs_dir.iterdir() if p.is_dir()):
         run_id = run_dir.name
+        parsed_model, parsed_seed = parse_run_id(run_id)
+        if parsed_model is not None and run_dir_is_stale(run_dir):
+            add(run_id, "run uses current approved configuration", False,
+                "stale old-configuration artifacts; will be archived and restarted on next training run")
+            continue
         status = read_json(run_dir / "run_status.json")
         if not status or status.get("status") != "completed":
             add(run_id, "run completed", False, f"status={status.get('status') if status else 'missing'}")
