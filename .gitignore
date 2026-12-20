@@ -12,3 +12,7 @@ experiments/runs/**/*.pth
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+# Internal project documents
+docs/PROJECT_HANDOFF.md
+docs/stage6_validation_analysis.md
