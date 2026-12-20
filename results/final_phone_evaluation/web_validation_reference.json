@@ -1,0 +1,196 @@
+{
+  "split": "web_validation",
+  "n": 229,
+  "manifest": "data/manifests/val.csv",
+  "manifest_sha256": "4582ace7b742e1ca9993c2238e55a54b2332dea0bfb8dd3261329f35918a4a7f",
+  "note": "Derived from frozen Stage 10 validation predictions; E2 CLIP excluded (exploratory, outside H1-H4).",
+  "per_seed": [
+    {
+      "run_id": "scratchcnn_seed0",
+      "model": "scratchcnn",
+      "seed": 0,
+      "accuracy": 0.6375545851528385,
+      "macro_precision": 0.639266501294954,
+      "macro_recall": 0.641968041948305,
+      "macro_f1": 0.6338214646987759,
+      "nll": 1.1100464137474406,
+      "brier": 0.5155598750986958,
+      "ece15": 0.1482674992611895,
+      "source_file": "experiments/runs/scratchcnn_seed0/val_predictions.csv",
+      "source_sha256": "de57f4b13fc225622c0470f7c52cf7c4242340cffecf605f4025cd5944eef87e"
+    },
+    {
+      "run_id": "scratchcnn_seed1",
+      "model": "scratchcnn",
+      "seed": 1,
+      "accuracy": 0.611353711790393,
+      "macro_precision": 0.6316624551918669,
+      "macro_recall": 0.6282003746740588,
+      "macro_f1": 0.6003192979019755,
+      "nll": 1.160897870482601,
+      "brier": 0.5396236454872538,
+      "ece15": 0.14104814549696906,
+      "source_file": "experiments/runs/scratchcnn_seed1/val_predictions.csv",
+      "source_sha256": "d15904249a75aca38fd2e1347c9d7d988052a2d05abce8e05257d1a7d943cf9c"
+    },
+    {
+      "run_id": "scratchcnn_seed2",
+      "model": "scratchcnn",
+      "seed": 2,
+      "accuracy": 0.6506550218340611,
+      "macro_precision": 0.6627489177489179,
+      "macro_recall": 0.6463231310599732,
+      "macro_f1": 0.6472954834535923,
+      "nll": 1.1336417093975244,
+      "brier": 0.5305590601746603,
+      "ece15": 0.1612148265336896,
+      "source_file": "experiments/runs/scratchcnn_seed2/val_predictions.csv",
+      "source_sha256": "c30580a358d966c8c03f2b52e655246d7a881fe2c930ff7da3eb158cd462233a"
+    },
+    {
+      "run_id": "resnet18_seed0",
+      "model": "resnet18",
+      "seed": 0,
+      "accuracy": 0.9432314410480349,
+      "macro_precision": 0.9468003341687552,
+      "macro_recall": 0.943004828991671,
+      "macro_f1": 0.9442428559793301,
+      "nll": 0.2058591229434437,
+      "brier": 0.09564085569120355,
+      "ece15": 0.0530925536092703,
+      "source_file": "experiments/runs/resnet18_seed0/val_predictions.csv",
+      "source_sha256": "efc76c6d9497f54e8a359836bce051a55998113ad18f50a8e4f0c0eca5251aa9"
+    },
+    {
+      "run_id": "resnet18_seed1",
+      "model": "resnet18",
+      "seed": 1,
+      "accuracy": 0.9388646288209607,
+      "macro_precision": 0.9426125323951412,
+      "macro_recall": 0.9433087010455431,
+      "macro_f1": 0.9421938411210824,
+      "nll": 0.20592113697772765,
+      "brier": 0.09465133386406878,
+      "ece15": 0.06160183427006842,
+      "source_file": "experiments/runs/resnet18_seed1/val_predictions.csv",
+      "source_sha256": "1909d57e1791feb7222a6f4778173f7d3f1b70cdaf9422cc4ca1bdeda0e9dc58"
+    },
+    {
+      "run_id": "resnet18_seed2",
+      "model": "resnet18",
+      "seed": 2,
+      "accuracy": 0.9388646288209607,
+      "macro_precision": 0.9448253968253969,
+      "macro_recall": 0.9364121256423887,
+      "macro_f1": 0.9391903175656612,
+      "nll": 0.2178979697894561,
+      "brier": 0.0983839406879354,
+      "ece15": 0.05760314400086509,
+      "source_file": "experiments/runs/resnet18_seed2/val_predictions.csv",
+      "source_sha256": "1cb97d38605aa8550c09fdfdfa7f285664cbba3e2937cdef3e8e4f9c08c93d1b"
+    }
+  ],
+  "summary": {
+    "scratchcnn": {
+      "accuracy": {
+        "mean": 0.6331877729257642,
+        "sd": 0.020011247576226375,
+        "min": 0.611353711790393,
+        "max": 0.6506550218340611
+      },
+      "macro_precision": {
+        "mean": 0.6445592914119129,
+        "sd": 0.01620500721981839,
+        "min": 0.6316624551918669,
+        "max": 0.6627489177489179
+      },
+      "macro_recall": {
+        "mean": 0.6388305158941123,
+        "sd": 0.009460001430304019,
+        "min": 0.6282003746740588,
+        "max": 0.6463231310599732
+      },
+      "macro_f1": {
+        "mean": 0.627145415351448,
+        "sd": 0.024189206857831307,
+        "min": 0.6003192979019755,
+        "max": 0.6472954834535923
+      },
+      "nll": {
+        "mean": 1.1348619978758554,
+        "sd": 0.02544768144644481,
+        "min": 1.1100464137474406,
+        "max": 1.160897870482601
+      },
+      "brier": {
+        "mean": 0.5285808602535367,
+        "sd": 0.01215323897256449,
+        "min": 0.5155598750986958,
+        "max": 0.5396236454872538
+      },
+      "ece15": {
+        "mean": 0.1501768237639494,
+        "sd": 0.01021801820569113,
+        "min": 0.14104814549696906,
+        "max": 0.1612148265336896
+      }
+    },
+    "resnet18": {
+      "accuracy": {
+        "mean": 0.9403202328966521,
+        "sd": 0.002521180214801865,
+        "min": 0.9388646288209607,
+        "max": 0.9432314410480349
+      },
+      "macro_precision": {
+        "mean": 0.944746087796431,
+        "sd": 0.002095027055989435,
+        "min": 0.9426125323951412,
+        "max": 0.9468003341687552
+      },
+      "macro_recall": {
+        "mean": 0.9409085518932009,
+        "sd": 0.0038969823361193257,
+        "min": 0.9364121256423887,
+        "max": 0.9433087010455431
+      },
+      "macro_f1": {
+        "mean": 0.9418756715553579,
+        "sd": 0.0025412516620388114,
+        "min": 0.9391903175656612,
+        "max": 0.9442428559793301
+      },
+      "nll": {
+        "mean": 0.20989274323687582,
+        "sd": 0.006932798897538746,
+        "min": 0.2058591229434437,
+        "max": 0.2178979697894561
+      },
+      "brier": {
+        "mean": 0.0962253767477359,
+        "sd": 0.001933736557688562,
+        "min": 0.09465133386406878,
+        "max": 0.0983839406879354
+      },
+      "ece15": {
+        "mean": 0.0574325106267346,
+        "sd": 0.004257205791635352,
+        "min": 0.0530925536092703,
+        "max": 0.06160183427006842
+      }
+    }
+  },
+  "class_counts": {
+    "apple": 19,
+    "banana": 25,
+    "bell_pepper": 19,
+    "carrot": 27,
+    "cucumber": 20,
+    "lemon": 20,
+    "onion": 22,
+    "orange": 24,
+    "potato": 32,
+    "tomato": 21
+  },
+  "n_train": 917
+}

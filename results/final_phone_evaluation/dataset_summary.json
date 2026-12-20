@@ -1,0 +1,115 @@
+{
+  "source_manifest": "data/test_phone/manifest.csv",
+  "manifest_sha256": "3d2f842739f8618985dbc18958fb94cbf703aae20655eb1b10b65ab7a1ab6712",
+  "n_images": 200,
+  "n_classes": 10,
+  "class_counts": {
+    "apple": 20,
+    "banana": 20,
+    "bell_pepper": 20,
+    "carrot": 20,
+    "cucumber": 20,
+    "lemon": 20,
+    "onion": 20,
+    "orange": 20,
+    "potato": 20,
+    "tomato": 20
+  },
+  "n_specimens": 50,
+  "specimens_per_class": {
+    "apple": 5,
+    "banana": 5,
+    "bell_pepper": 5,
+    "carrot": 5,
+    "cucumber": 5,
+    "lemon": 5,
+    "onion": 5,
+    "orange": 5,
+    "potato": 5,
+    "tomato": 5
+  },
+  "photos_per_specimen": {
+    "4": 50
+  },
+  "lighting_counts": {
+    "daylight": 50,
+    "dim": 50,
+    "flash": 50,
+    "lamp": 50
+  },
+  "background_counts": {
+    "white": 50,
+    "tabletop": 50,
+    "black": 50,
+    "wood": 50
+  },
+  "camera_angle_counts": {
+    "close": 50,
+    "top": 50,
+    "45deg": 50,
+    "side": 50
+  },
+  "class_x_lighting_counts": {
+    "apple": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "banana": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "bell_pepper": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "carrot": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "cucumber": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "lemon": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "onion": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "orange": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "potato": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    },
+    "tomato": {
+      "daylight": 5,
+      "dim": 5,
+      "flash": 5,
+      "lamp": 5
+    }
+  },
+  "note": "Metadata only, derived from the frozen phone manifest. No image content or image paths are included."
+}

@@ -1,0 +1,3776 @@
+{
+  "scratchcnn_seed0": {
+    "n": 200,
+    "temperature": 0.6729226280003385,
+    "threshold_tau": 0.33247424103387635,
+    "baseline": {
+      "accuracy": 0.12,
+      "macro_precision": 0.07387537000730404,
+      "macro_recall": 0.12,
+      "macro_f1": 0.061807734210910556,
+      "weighted_f1": 0.061807734210910556,
+      "nll": 2.631000939370497,
+      "brier": 0.9742369912954726,
+      "ece15": 0.21271276603278433,
+      "ece10": 0.21236420634514758,
+      "ece20": 0.21236420634514763,
+      "mean_confidence": 0.32686782181781865,
+      "median_confidence": 0.3269142450289449
+    },
+    "calibrated": {
+      "accuracy": 0.12,
+      "macro_precision": 0.07387537000730404,
+      "macro_recall": 0.12,
+      "macro_f1": 0.061807734210910556,
+      "weighted_f1": 0.061807734210910556,
+      "nll": 3.0713364154334704,
+      "brier": 1.0593127267619278,
+      "ece15": 0.31667902681582943,
+      "ece10": 0.3166790268158293,
+      "ece20": 0.3233041593066452,
+      "mean_confidence": 0.4366790268158294,
+      "median_confidence": 0.4408262518303888
+    },
+    "delta": {
+      "nll": 0.4403354760629732,
+      "ece15": 0.1039662607830451,
+      "ece10": 0.10431482047068175,
+      "ece20": 0.11093995296149756,
+      "brier": 0.0850757354664552,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "apple",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 1,
+        "class_name": "banana",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 2,
+        "class_name": "bell_pepper",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 3,
+        "class_name": "carrot",
+        "precision": 0.06896551724137931,
+        "recall": 0.1,
+        "f1": 0.08163265306122448,
+        "support": 20
+      },
+      {
+        "class_id": 4,
+        "class_name": "cucumber",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 5,
+        "class_name": "lemon",
+        "precision": 0.4,
+        "recall": 0.1,
+        "f1": 0.16,
+        "support": 20
+      },
+      {
+        "class_id": 6,
+        "class_name": "onion",
+        "precision": 0.11594202898550725,
+        "recall": 0.8,
+        "f1": 0.20253164556962025,
+        "support": 20
+      },
+      {
+        "class_id": 7,
+        "class_name": "orange",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 8,
+        "class_name": "potato",
+        "precision": 0.15384615384615385,
+        "recall": 0.2,
+        "f1": 0.17391304347826086,
+        "support": 20
+      },
+      {
+        "class_id": 9,
+        "class_name": "tomato",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      }
+    ],
+    "confusion_matrix": {
+      "labels": [
+        "apple",
+        "banana",
+        "bell_pepper",
+        "carrot",
+        "cucumber",
+        "lemon",
+        "onion",
+        "orange",
+        "potato",
+        "tomato"
+      ],
+      "raw": [
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          1,
+          13,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          12,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          16,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          15,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          14,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          11,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          16,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1,
+          12,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          13,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          16,
+          0,
+          1,
+          0
+        ]
+      ],
+      "row_normalized": [
+        [
+          0.0,
+          0.05,
+          0.0,
+          0.15,
+          0.0,
+          0.05,
+          0.65,
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.05,
+          0.6,
+          0.0,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.05,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.75,
+          0.0,
+          0.15,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.7,
+          0.0,
+          0.15,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.1,
+          0.55,
+          0.0,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.05,
+          0.6,
+          0.0,
+          0.15,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.65,
+          0.0,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.05,
+          0.0
+        ]
+      ]
+    },
+    "selective": {
+      "primary": {
+        "confidence_type": "uncalibrated_max_softmax (primary)",
+        "confidence_threshold": 0.33247424103387635,
+        "n_total": 200,
+        "n_accepted": 93,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.465,
+        "selective_accuracy": 0.17204301075268819,
+        "selective_risk": 0.8279569892473118,
+        "selective_gain": 0.05204301075268819,
+        "selective_macro_f1": 0.05511904761904762,
+        "full_coverage_accuracy": 0.12,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 8,
+          "banana": 6,
+          "bell_pepper": 7,
+          "carrot": 11,
+          "cucumber": 8,
+          "lemon": 4,
+          "onion": 15,
+          "orange": 7,
+          "potato": 13,
+          "tomato": 14
+        },
+        "aurc_prereg": 0.8263884714549536,
+        "aurc_tie_aware_step": 0.826388471454954
+      },
+      "secondary": {
+        "confidence_type": "temperature_scaled_max_softmax (secondary)",
+        "confidence_threshold": 0.422075882467843,
+        "n_total": 200,
+        "n_accepted": 124,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.62,
+        "selective_accuracy": 0.13709677419354838,
+        "selective_risk": 0.8629032258064516,
+        "selective_gain": 0.01709677419354838,
+        "selective_macro_f1": 0.04570141570141569,
+        "full_coverage_accuracy": 0.12,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 10,
+          "banana": 9,
+          "bell_pepper": 10,
+          "carrot": 14,
+          "cucumber": 13,
+          "lemon": 7,
+          "onion": 16,
+          "orange": 13,
+          "potato": 15,
+          "tomato": 17
+        },
+        "aurc_prereg": 0.8410983282352342,
+        "aurc_tie_aware_step": 0.841098328235234
+      }
+    },
+    "reliability": {
+      "bins": 15,
+      "baseline": [
+        {
+          "bin": 2,
+          "bin_lower": 0.13333333333333333,
+          "bin_upper": 0.2,
+          "n": 8,
+          "mean_confidence": 0.18129519340838873,
+          "accuracy": 0.25,
+          "abs_gap": 0.06870480659161127
+        },
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 25,
+          "mean_confidence": 0.23967073452617169,
+          "accuracy": 0.12,
+          "abs_gap": 0.11967073452617169
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 74,
+          "mean_confidence": 0.3034447793261082,
+          "accuracy": 0.04054054054054054,
+          "abs_gap": 0.2629042387855677
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 68,
+          "mean_confidence": 0.3629936067359181,
+          "accuracy": 0.16176470588235295,
+          "abs_gap": 0.20122890085356512
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 23,
+          "mean_confidence": 0.4272961519013728,
+          "accuracy": 0.17391304347826086,
+          "abs_gap": 0.25338310842311196
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 2,
+          "mean_confidence": 0.48257201561816454,
+          "accuracy": 0.5,
+          "abs_gap": 0.01742798438183546
+        }
+      ],
+      "calibrated": [
+        {
+          "bin": 2,
+          "bin_lower": 0.13333333333333333,
+          "bin_upper": 0.2,
+          "n": 3,
+          "mean_confidence": 0.19518291743089333,
+          "accuracy": 0.0,
+          "abs_gap": 0.19518291743089333
+        },
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 9,
+          "mean_confidence": 0.23540359301507674,
+          "accuracy": 0.2222222222222222,
+          "abs_gap": 0.01318137079285453
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 15,
+          "mean_confidence": 0.3053672567942092,
+          "accuracy": 0.06666666666666667,
+          "abs_gap": 0.23870059012754252
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 34,
+          "mean_confidence": 0.3745435828576668,
+          "accuracy": 0.058823529411764705,
+          "abs_gap": 0.3157200534459021
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 67,
+          "mean_confidence": 0.43571205842750466,
+          "accuracy": 0.07462686567164178,
+          "abs_gap": 0.36108519275586287
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 44,
+          "mean_confidence": 0.4992581112121963,
+          "accuracy": 0.18181818181818182,
+          "abs_gap": 0.3174399293940145
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 21,
+          "mean_confidence": 0.5597368781432894,
+          "accuracy": 0.2857142857142857,
+          "abs_gap": 0.27402259242900373
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 6,
+          "mean_confidence": 0.6219451095278433,
+          "accuracy": 0.0,
+          "abs_gap": 0.6219451095278433
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 1,
+          "mean_confidence": 0.6704236985081101,
+          "accuracy": 0.0,
+          "abs_gap": 0.6704236985081101
+        }
+      ]
+    },
+    "invariants": {
+      "temperature_changes_argmax": false,
+      "accuracy_change": 0.0,
+      "macro_f1_change": 0.0
+    }
+  },
+  "scratchcnn_seed1": {
+    "n": 200,
+    "temperature": 0.6700061488959363,
+    "threshold_tau": 0.33403430208152946,
+    "baseline": {
+      "accuracy": 0.12,
+      "macro_precision": 0.10121784345922276,
+      "macro_recall": 0.12000000000000002,
+      "macro_f1": 0.07419939762738952,
+      "weighted_f1": 0.07419939762738952,
+      "nll": 2.6797758897284107,
+      "brier": 0.975251370356878,
+      "ece15": 0.20221159353335452,
+      "ece10": 0.20221159353335452,
+      "ece20": 0.2022115935333545,
+      "mean_confidence": 0.3222115935333545,
+      "median_confidence": 0.3199457560332508
+    },
+    "calibrated": {
+      "accuracy": 0.12,
+      "macro_precision": 0.10121784345922276,
+      "macro_recall": 0.12000000000000002,
+      "macro_f1": 0.07419939762738952,
+      "weighted_f1": 0.07419939762738952,
+      "nll": 3.157622263763772,
+      "brier": 1.0516041798920872,
+      "ece15": 0.30360521515609545,
+      "ece10": 0.30360521515609545,
+      "ece20": 0.3036052151560955,
+      "mean_confidence": 0.4236052151560955,
+      "median_confidence": 0.4298793927649183
+    },
+    "delta": {
+      "nll": 0.47784637403536134,
+      "ece15": 0.10139362162274093,
+      "ece10": 0.10139362162274093,
+      "ece20": 0.10139362162274101,
+      "brier": 0.07635280953520918,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "apple",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 1,
+        "class_name": "banana",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 2,
+        "class_name": "bell_pepper",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 3,
+        "class_name": "carrot",
+        "precision": 0.07142857142857142,
+        "recall": 0.1,
+        "f1": 0.08333333333333333,
+        "support": 20
+      },
+      {
+        "class_id": 4,
+        "class_name": "cucumber",
+        "precision": 0.4444444444444444,
+        "recall": 0.2,
+        "f1": 0.27586206896551724,
+        "support": 20
+      },
+      {
+        "class_id": 5,
+        "class_name": "lemon",
+        "precision": 0.25,
+        "recall": 0.05,
+        "f1": 0.08333333333333333,
+        "support": 20
+      },
+      {
+        "class_id": 6,
+        "class_name": "onion",
+        "precision": 0.10344827586206896,
+        "recall": 0.75,
+        "f1": 0.18181818181818182,
+        "support": 20
+      },
+      {
+        "class_id": 7,
+        "class_name": "orange",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 8,
+        "class_name": "potato",
+        "precision": 0.14285714285714285,
+        "recall": 0.1,
+        "f1": 0.11764705882352941,
+        "support": 20
+      },
+      {
+        "class_id": 9,
+        "class_name": "tomato",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      }
+    ],
+    "confusion_matrix": {
+      "labels": [
+        "apple",
+        "banana",
+        "bell_pepper",
+        "carrot",
+        "cucumber",
+        "lemon",
+        "onion",
+        "orange",
+        "potato",
+        "tomato"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          14,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          14,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          15,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          4,
+          0,
+          14,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          14,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          15,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1,
+          14,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          14,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          15,
+          0,
+          2,
+          0
+        ]
+      ],
+      "row_normalized": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.05,
+          0.05,
+          0.7,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.05,
+          0.05,
+          0.7,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.05,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.75,
+          0.0,
+          0.15,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          0.2,
+          0.0,
+          0.7,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.05,
+          0.05,
+          0.7,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.75,
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.05,
+          0.7,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.05,
+          0.0,
+          0.7,
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.75,
+          0.0,
+          0.1,
+          0.0
+        ]
+      ]
+    },
+    "selective": {
+      "primary": {
+        "confidence_type": "uncalibrated_max_softmax (primary)",
+        "confidence_threshold": 0.33403430208152946,
+        "n_total": 200,
+        "n_accepted": 84,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.42,
+        "selective_accuracy": 0.13095238095238096,
+        "selective_risk": 0.8690476190476191,
+        "selective_gain": 0.010952380952380963,
+        "selective_macro_f1": 0.05060041407867495,
+        "full_coverage_accuracy": 0.12,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 11,
+          "banana": 6,
+          "bell_pepper": 5,
+          "carrot": 9,
+          "cucumber": 9,
+          "lemon": 6,
+          "onion": 10,
+          "orange": 6,
+          "potato": 11,
+          "tomato": 11
+        },
+        "aurc_prereg": 0.849693213006151,
+        "aurc_tie_aware_step": 0.8496932130061511
+      },
+      "secondary": {
+        "confidence_type": "temperature_scaled_max_softmax (secondary)",
+        "confidence_threshold": 0.43455496190537535,
+        "n_total": 200,
+        "n_accepted": 96,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.48,
+        "selective_accuracy": 0.14583333333333334,
+        "selective_risk": 0.8541666666666666,
+        "selective_gain": 0.025833333333333347,
+        "selective_macro_f1": 0.05738687689907203,
+        "full_coverage_accuracy": 0.12,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 9,
+          "banana": 8,
+          "bell_pepper": 7,
+          "carrot": 11,
+          "cucumber": 9,
+          "lemon": 6,
+          "onion": 12,
+          "orange": 9,
+          "potato": 12,
+          "tomato": 13
+        },
+        "aurc_prereg": 0.8514790571541035,
+        "aurc_tie_aware_step": 0.8514790571541035
+      }
+    },
+    "reliability": {
+      "bins": 15,
+      "baseline": [
+        {
+          "bin": 2,
+          "bin_lower": 0.13333333333333333,
+          "bin_upper": 0.2,
+          "n": 7,
+          "mean_confidence": 0.19032291979136295,
+          "accuracy": 0.0,
+          "abs_gap": 0.19032291979136295
+        },
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 47,
+          "mean_confidence": 0.23880528327730288,
+          "accuracy": 0.10638297872340426,
+          "abs_gap": 0.13242230455389864
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 62,
+          "mean_confidence": 0.30199726776267993,
+          "accuracy": 0.12903225806451613,
+          "abs_gap": 0.1729650096981638
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 54,
+          "mean_confidence": 0.3658444690431248,
+          "accuracy": 0.05555555555555555,
+          "abs_gap": 0.31028891348756926
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 21,
+          "mean_confidence": 0.4262894360178592,
+          "accuracy": 0.3333333333333333,
+          "abs_gap": 0.09295610268452587
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 8,
+          "mean_confidence": 0.4896323730908642,
+          "accuracy": 0.125,
+          "abs_gap": 0.3646323730908642
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 1,
+          "mean_confidence": 0.5376408833812789,
+          "accuracy": 0.0,
+          "abs_gap": 0.5376408833812789
+        }
+      ],
+      "calibrated": [
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 12,
+          "mean_confidence": 0.2320672343975069,
+          "accuracy": 0.16666666666666666,
+          "abs_gap": 0.06540056773084024
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 30,
+          "mean_confidence": 0.3035492237297476,
+          "accuracy": 0.06666666666666667,
+          "abs_gap": 0.23688255706308092
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 39,
+          "mean_confidence": 0.3637034196201508,
+          "accuracy": 0.10256410256410256,
+          "abs_gap": 0.2611393170560482
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 50,
+          "mean_confidence": 0.43915211534197135,
+          "accuracy": 0.1,
+          "abs_gap": 0.3391521153419713
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 41,
+          "mean_confidence": 0.49537224025673443,
+          "accuracy": 0.12195121951219512,
+          "abs_gap": 0.3734210207445393
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 21,
+          "mean_confidence": 0.5608279253436509,
+          "accuracy": 0.2857142857142857,
+          "abs_gap": 0.2751136396293652
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 4,
+          "mean_confidence": 0.6261823115445397,
+          "accuracy": 0.0,
+          "abs_gap": 0.6261823115445397
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 3,
+          "mean_confidence": 0.6984476151170685,
+          "accuracy": 0.0,
+          "abs_gap": 0.6984476151170685
+        }
+      ]
+    },
+    "invariants": {
+      "temperature_changes_argmax": false,
+      "accuracy_change": 0.0,
+      "macro_f1_change": 0.0
+    }
+  },
+  "scratchcnn_seed2": {
+    "n": 200,
+    "temperature": 0.7137512088061223,
+    "threshold_tau": 0.33515607535522657,
+    "baseline": {
+      "accuracy": 0.11,
+      "macro_precision": 0.06278217575304954,
+      "macro_recall": 0.11000000000000001,
+      "macro_f1": 0.058630271370587,
+      "weighted_f1": 0.05863027137058701,
+      "nll": 2.877082057717721,
+      "brier": 1.0186651373546451,
+      "ece15": 0.258658365680982,
+      "ece10": 0.25865836568098205,
+      "ece20": 0.258658365680982,
+      "mean_confidence": 0.36865836568098204,
+      "median_confidence": 0.34532678917104087
+    },
+    "calibrated": {
+      "accuracy": 0.11,
+      "macro_precision": 0.06278217575304954,
+      "macro_recall": 0.11000000000000001,
+      "macro_f1": 0.058630271370587,
+      "weighted_f1": 0.05863027137058701,
+      "nll": 3.3948992003928877,
+      "brier": 1.096598901741997,
+      "ece15": 0.34880800987691235,
+      "ece10": 0.3488080098769123,
+      "ece20": 0.3488080098769124,
+      "mean_confidence": 0.45880800987691245,
+      "median_confidence": 0.4451389082014564
+    },
+    "delta": {
+      "nll": 0.5178171426751668,
+      "ece15": 0.09014964419593036,
+      "ece10": 0.09014964419593025,
+      "ece20": 0.09014964419593041,
+      "brier": 0.07793376438735189,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "apple",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 1,
+        "class_name": "banana",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 2,
+        "class_name": "bell_pepper",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 3,
+        "class_name": "carrot",
+        "precision": 0.08,
+        "recall": 0.1,
+        "f1": 0.08888888888888889,
+        "support": 20
+      },
+      {
+        "class_id": 4,
+        "class_name": "cucumber",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 5,
+        "class_name": "lemon",
+        "precision": 0.3333333333333333,
+        "recall": 0.1,
+        "f1": 0.15384615384615385,
+        "support": 20
+      },
+      {
+        "class_id": 6,
+        "class_name": "onion",
+        "precision": 0.10679611650485436,
+        "recall": 0.55,
+        "f1": 0.17886178861788618,
+        "support": 20
+      },
+      {
+        "class_id": 7,
+        "class_name": "orange",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 8,
+        "class_name": "potato",
+        "precision": 0.1076923076923077,
+        "recall": 0.35,
+        "f1": 0.16470588235294117,
+        "support": 20
+      },
+      {
+        "class_id": 9,
+        "class_name": "tomato",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      }
+    ],
+    "confusion_matrix": {
+      "labels": [
+        "apple",
+        "banana",
+        "bell_pepper",
+        "carrot",
+        "cucumber",
+        "lemon",
+        "onion",
+        "orange",
+        "potato",
+        "tomato"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          9,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          9,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          12,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          10,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          12,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          8,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          11,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1,
+          10,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          10,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          12,
+          0,
+          6,
+          0
+        ]
+      ],
+      "row_normalized": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.1,
+          0.45,
+          0.0,
+          0.3,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.05,
+          0.45,
+          0.0,
+          0.4,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.25,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.4,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.3,
+          0.0
+        ],
+        [
+          0.0,
+          0.05,
+          0.0,
+          0.1,
+          0.0,
+          0.1,
+          0.4,
+          0.0,
+          0.35,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.55,
+          0.0,
+          0.35,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.05,
+          0.5,
+          0.0,
+          0.25,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.35,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.3,
+          0.0
+        ]
+      ]
+    },
+    "selective": {
+      "primary": {
+        "confidence_type": "uncalibrated_max_softmax (primary)",
+        "confidence_threshold": 0.33515607535522657,
+        "n_total": 200,
+        "n_accepted": 107,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.535,
+        "selective_accuracy": 0.1308411214953271,
+        "selective_risk": 0.8691588785046729,
+        "selective_gain": 0.02084112149532709,
+        "selective_macro_f1": 0.05514460511679644,
+        "full_coverage_accuracy": 0.11,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 10,
+          "banana": 10,
+          "bell_pepper": 10,
+          "carrot": 14,
+          "cucumber": 10,
+          "lemon": 7,
+          "onion": 13,
+          "orange": 8,
+          "potato": 12,
+          "tomato": 13
+        },
+        "aurc_prereg": 0.8661482653189515,
+        "aurc_tie_aware_step": 0.8661482653189517
+      },
+      "secondary": {
+        "confidence_type": "temperature_scaled_max_softmax (secondary)",
+        "confidence_threshold": 0.41155765477538553,
+        "n_total": 200,
+        "n_accepted": 123,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.615,
+        "selective_accuracy": 0.13008130081300814,
+        "selective_risk": 0.8699186991869918,
+        "selective_gain": 0.020081300813008143,
+        "selective_macro_f1": 0.05321883944834764,
+        "full_coverage_accuracy": 0.11,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 12,
+          "banana": 10,
+          "bell_pepper": 13,
+          "carrot": 16,
+          "cucumber": 12,
+          "lemon": 8,
+          "onion": 15,
+          "orange": 8,
+          "potato": 14,
+          "tomato": 15
+        },
+        "aurc_prereg": 0.8730920529480151,
+        "aurc_tie_aware_step": 0.8730920529480152
+      }
+    },
+    "reliability": {
+      "bins": 15,
+      "baseline": [
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 29,
+          "mean_confidence": 0.24972711205075845,
+          "accuracy": 0.06896551724137931,
+          "abs_gap": 0.18076159480937914
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 62,
+          "mean_confidence": 0.30301373066361775,
+          "accuracy": 0.0967741935483871,
+          "abs_gap": 0.20623953711523066
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 49,
+          "mean_confidence": 0.36653470543180594,
+          "accuracy": 0.12244897959183673,
+          "abs_gap": 0.2440857258399692
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 25,
+          "mean_confidence": 0.43670101411691936,
+          "accuracy": 0.16,
+          "abs_gap": 0.2767010141169194
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 16,
+          "mean_confidence": 0.5051536075751613,
+          "accuracy": 0.0625,
+          "abs_gap": 0.44265360757516126
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 17,
+          "mean_confidence": 0.559135347525422,
+          "accuracy": 0.11764705882352941,
+          "abs_gap": 0.4414882887018926
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 2,
+          "mean_confidence": 0.6186255186819419,
+          "accuracy": 0.5,
+          "abs_gap": 0.11862551868194193
+        }
+      ],
+      "calibrated": [
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 29,
+          "mean_confidence": 0.31099937847027215,
+          "accuracy": 0.06896551724137931,
+          "abs_gap": 0.24203386122889284
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 43,
+          "mean_confidence": 0.3695389105674848,
+          "accuracy": 0.09302325581395349,
+          "abs_gap": 0.2765156547535313
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 44,
+          "mean_confidence": 0.4371722574019344,
+          "accuracy": 0.06818181818181818,
+          "abs_gap": 0.3689904392201162
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 34,
+          "mean_confidence": 0.49413271991537977,
+          "accuracy": 0.20588235294117646,
+          "abs_gap": 0.2882503669742033
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 22,
+          "mean_confidence": 0.5653602617067229,
+          "accuracy": 0.09090909090909091,
+          "abs_gap": 0.474451170797632
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 22,
+          "mean_confidence": 0.6341832440127084,
+          "accuracy": 0.13636363636363635,
+          "abs_gap": 0.49781960764907207
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 3,
+          "mean_confidence": 0.7150511208780568,
+          "accuracy": 0.3333333333333333,
+          "abs_gap": 0.38171778754472346
+        },
+        {
+          "bin": 11,
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "n": 3,
+          "mean_confidence": 0.7604148513576842,
+          "accuracy": 0.0,
+          "abs_gap": 0.7604148513576842
+        }
+      ]
+    },
+    "invariants": {
+      "temperature_changes_argmax": false,
+      "accuracy_change": 0.0,
+      "macro_f1_change": 0.0
+    }
+  },
+  "resnet18_seed0": {
+    "n": 200,
+    "temperature": 0.653270272849104,
+    "threshold_tau": 0.8319458538875524,
+    "baseline": {
+      "accuracy": 0.51,
+      "macro_precision": 0.5765964298859035,
+      "macro_recall": 0.51,
+      "macro_f1": 0.4501876867094259,
+      "weighted_f1": 0.4501876867094258,
+      "nll": 1.3679891346512685,
+      "brier": 0.6355988677448581,
+      "ece15": 0.16987260148676198,
+      "ece10": 0.1614328250967531,
+      "ece20": 0.16906790422377957,
+      "mean_confidence": 0.6678733556769967,
+      "median_confidence": 0.6902041604829876
+    },
+    "calibrated": {
+      "accuracy": 0.51,
+      "macro_precision": 0.5765964298859035,
+      "macro_recall": 0.51,
+      "macro_f1": 0.4501876867094259,
+      "weighted_f1": 0.4501876867094258,
+      "nll": 1.6566124969846783,
+      "brier": 0.7191811564604259,
+      "ece15": 0.283130762827435,
+      "ece10": 0.28492791811571694,
+      "ece20": 0.2864247995923388,
+      "mean_confidence": 0.7930370442294179,
+      "median_confidence": 0.862731144758704
+    },
+    "delta": {
+      "nll": 0.2886233623334098,
+      "ece15": 0.11325816134067301,
+      "ece10": 0.12349509301896383,
+      "ece20": 0.11735689536855923,
+      "brier": 0.08358228871556783,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "apple",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 1,
+        "class_name": "banana",
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285714,
+        "support": 20
+      },
+      {
+        "class_id": 2,
+        "class_name": "bell_pepper",
+        "precision": 0.5789473684210527,
+        "recall": 0.55,
+        "f1": 0.5641025641025641,
+        "support": 20
+      },
+      {
+        "class_id": 3,
+        "class_name": "carrot",
+        "precision": 0.5,
+        "recall": 0.05,
+        "f1": 0.09090909090909091,
+        "support": 20
+      },
+      {
+        "class_id": 4,
+        "class_name": "cucumber",
+        "precision": 0.38461538461538464,
+        "recall": 1.0,
+        "f1": 0.5555555555555556,
+        "support": 20
+      },
+      {
+        "class_id": 5,
+        "class_name": "lemon",
+        "precision": 0.36363636363636365,
+        "recall": 1.0,
+        "f1": 0.5333333333333333,
+        "support": 20
+      },
+      {
+        "class_id": 6,
+        "class_name": "onion",
+        "precision": 0.5769230769230769,
+        "recall": 0.75,
+        "f1": 0.6521739130434783,
+        "support": 20
+      },
+      {
+        "class_id": 7,
+        "class_name": "orange",
+        "precision": 0.7368421052631579,
+        "recall": 0.7,
+        "f1": 0.717948717948718,
+        "support": 20
+      },
+      {
+        "class_id": 8,
+        "class_name": "potato",
+        "precision": 0.625,
+        "recall": 0.5,
+        "f1": 0.5555555555555556,
+        "support": 20
+      },
+      {
+        "class_id": 9,
+        "class_name": "tomato",
+        "precision": 1.0,
+        "recall": 0.15,
+        "f1": 0.2608695652173913,
+        "support": 20
+      }
+    ],
+    "confusion_matrix": {
+      "labels": [
+        "apple",
+        "banana",
+        "bell_pepper",
+        "carrot",
+        "cucumber",
+        "lemon",
+        "onion",
+        "orange",
+        "potato",
+        "tomato"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          2,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          6,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          16,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          15,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          6,
+          5,
+          0,
+          3
+        ]
+      ],
+      "row_normalized": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.7,
+          0.25,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.4,
+          0.1,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.55,
+          0.0,
+          0.3,
+          0.15,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          0.8,
+          0.05,
+          0.0,
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.05,
+          0.75,
+          0.0,
+          0.15,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3,
+          0.0,
+          0.7,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.25,
+          0.05,
+          0.0,
+          0.0,
+          0.3,
+          0.25,
+          0.0,
+          0.15
+        ]
+      ]
+    },
+    "selective": {
+      "primary": {
+        "confidence_type": "uncalibrated_max_softmax (primary)",
+        "confidence_threshold": 0.8319458538875524,
+        "n_total": 200,
+        "n_accepted": 59,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.295,
+        "selective_accuracy": 0.7966101694915254,
+        "selective_risk": 0.2033898305084746,
+        "selective_gain": 0.2866101694915254,
+        "selective_macro_f1": 0.5829192350244983,
+        "full_coverage_accuracy": 0.51,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 5,
+          "banana": 4,
+          "bell_pepper": 4,
+          "carrot": 2,
+          "cucumber": 16,
+          "lemon": 16,
+          "onion": 4,
+          "orange": 7,
+          "potato": 1,
+          "tomato": 0
+        },
+        "aurc_prereg": 0.28839614323195617,
+        "aurc_tie_aware_step": 0.2883961432319562
+      },
+      "secondary": {
+        "confidence_type": "temperature_scaled_max_softmax (secondary)",
+        "confidence_threshold": 0.9518602113427826,
+        "n_total": 200,
+        "n_accepted": 65,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.325,
+        "selective_accuracy": 0.7538461538461538,
+        "selective_risk": 0.24615384615384617,
+        "selective_gain": 0.24384615384615382,
+        "selective_macro_f1": 0.5315165728580363,
+        "full_coverage_accuracy": 0.51,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 6,
+          "banana": 4,
+          "bell_pepper": 4,
+          "carrot": 3,
+          "cucumber": 17,
+          "lemon": 17,
+          "onion": 5,
+          "orange": 6,
+          "potato": 2,
+          "tomato": 1
+        },
+        "aurc_prereg": 0.28864197292278104,
+        "aurc_tie_aware_step": 0.2886419729227811
+      }
+    },
+    "reliability": {
+      "bins": 15,
+      "baseline": [
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 6,
+          "mean_confidence": 0.2393268786551602,
+          "accuracy": 0.16666666666666666,
+          "abs_gap": 0.07266021198849354
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 9,
+          "mean_confidence": 0.30762027905925104,
+          "accuracy": 0.2222222222222222,
+          "abs_gap": 0.08539805683702884
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 12,
+          "mean_confidence": 0.3622081650864402,
+          "accuracy": 0.4166666666666667,
+          "abs_gap": 0.05445850158022647
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 15,
+          "mean_confidence": 0.4302732294483714,
+          "accuracy": 0.3333333333333333,
+          "abs_gap": 0.09693989611503806
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 17,
+          "mean_confidence": 0.49929117380229,
+          "accuracy": 0.23529411764705882,
+          "abs_gap": 0.26399705615523117
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 17,
+          "mean_confidence": 0.5626051021159226,
+          "accuracy": 0.35294117647058826,
+          "abs_gap": 0.20966392564533437
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 20,
+          "mean_confidence": 0.6337176709151653,
+          "accuracy": 0.35,
+          "abs_gap": 0.2837176709151653
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 9,
+          "mean_confidence": 0.6996865372728668,
+          "accuracy": 0.6666666666666666,
+          "abs_gap": 0.03301987060620015
+        },
+        {
+          "bin": 11,
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "n": 24,
+          "mean_confidence": 0.7627227521622965,
+          "accuracy": 0.4583333333333333,
+          "abs_gap": 0.30438941882896314
+        },
+        {
+          "bin": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.8666666666666667,
+          "n": 27,
+          "mean_confidence": 0.8348413814377685,
+          "accuracy": 0.6666666666666666,
+          "abs_gap": 0.1681747147711019
+        },
+        {
+          "bin": 13,
+          "bin_lower": 0.8666666666666667,
+          "bin_upper": 0.9333333333333333,
+          "n": 27,
+          "mean_confidence": 0.8980044887445371,
+          "accuracy": 0.7407407407407407,
+          "abs_gap": 0.1572637480037964
+        },
+        {
+          "bin": 14,
+          "bin_lower": 0.9333333333333333,
+          "bin_upper": 1.0,
+          "n": 17,
+          "mean_confidence": 0.9678574963521297,
+          "accuracy": 1.0,
+          "abs_gap": 0.0321425036478703
+        }
+      ],
+      "calibrated": [
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 1,
+          "mean_confidence": 0.2564420113206186,
+          "accuracy": 0.0,
+          "abs_gap": 0.2564420113206186
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 5,
+          "mean_confidence": 0.30781128749912207,
+          "accuracy": 0.2,
+          "abs_gap": 0.10781128749912205
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 3,
+          "mean_confidence": 0.384993492001861,
+          "accuracy": 0.3333333333333333,
+          "abs_gap": 0.05166015866852769
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 10,
+          "mean_confidence": 0.42468425141061183,
+          "accuracy": 0.3,
+          "abs_gap": 0.12468425141061185
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 12,
+          "mean_confidence": 0.4992190116831911,
+          "accuracy": 0.5,
+          "abs_gap": 0.0007809883168088949
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 8,
+          "mean_confidence": 0.570257469876666,
+          "accuracy": 0.125,
+          "abs_gap": 0.44525746987666603
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 14,
+          "mean_confidence": 0.6365008412623904,
+          "accuracy": 0.21428571428571427,
+          "abs_gap": 0.42221512697667607
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 15,
+          "mean_confidence": 0.7049882625756855,
+          "accuracy": 0.3333333333333333,
+          "abs_gap": 0.37165492924235216
+        },
+        {
+          "bin": 11,
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "n": 17,
+          "mean_confidence": 0.7651367387214049,
+          "accuracy": 0.35294117647058826,
+          "abs_gap": 0.4121955622508166
+        },
+        {
+          "bin": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.8666666666666667,
+          "n": 16,
+          "mean_confidence": 0.8391895033357053,
+          "accuracy": 0.4375,
+          "abs_gap": 0.4016895033357053
+        },
+        {
+          "bin": 13,
+          "bin_lower": 0.8666666666666667,
+          "bin_upper": 0.9333333333333333,
+          "n": 24,
+          "mean_confidence": 0.9061867178381456,
+          "accuracy": 0.5416666666666666,
+          "abs_gap": 0.364520051171479
+        },
+        {
+          "bin": 14,
+          "bin_lower": 0.9333333333333333,
+          "bin_upper": 1.0,
+          "n": 75,
+          "mean_confidence": 0.975849679355795,
+          "accuracy": 0.7466666666666667,
+          "abs_gap": 0.22918301268912833
+        }
+      ]
+    },
+    "invariants": {
+      "temperature_changes_argmax": false,
+      "accuracy_change": 0.0,
+      "macro_f1_change": 0.0
+    }
+  },
+  "resnet18_seed1": {
+    "n": 200,
+    "temperature": 0.6032595109445771,
+    "threshold_tau": 0.7820319920512446,
+    "baseline": {
+      "accuracy": 0.475,
+      "macro_precision": 0.4099034538663022,
+      "macro_recall": 0.475,
+      "macro_f1": 0.39240550739438806,
+      "weighted_f1": 0.392405507394388,
+      "nll": 1.4050435022033563,
+      "brier": 0.6905594406770277,
+      "ece15": 0.22824108964241138,
+      "ece10": 0.22824108964241133,
+      "ece20": 0.22824108964241135,
+      "mean_confidence": 0.7032410896424114,
+      "median_confidence": 0.7218395548045986
+    },
+    "calibrated": {
+      "accuracy": 0.475,
+      "macro_precision": 0.4099034538663022,
+      "macro_recall": 0.475,
+      "macro_f1": 0.39240550739438806,
+      "weighted_f1": 0.392405507394388,
+      "nll": 1.8687543495197798,
+      "brier": 0.7998437098083658,
+      "ece15": 0.3555358880000855,
+      "ece10": 0.3555358880000855,
+      "ece20": 0.3555358880000854,
+      "mean_confidence": 0.8305358880000856,
+      "median_confidence": 0.9127820590524376
+    },
+    "delta": {
+      "nll": 0.46371084731642354,
+      "ece15": 0.12729479835767413,
+      "ece10": 0.12729479835767418,
+      "ece20": 0.12729479835767404,
+      "brier": 0.10928426913133815,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "apple",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 1,
+        "class_name": "banana",
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285714,
+        "support": 20
+      },
+      {
+        "class_id": 2,
+        "class_name": "bell_pepper",
+        "precision": 0.5882352941176471,
+        "recall": 0.5,
+        "f1": 0.5405405405405406,
+        "support": 20
+      },
+      {
+        "class_id": 3,
+        "class_name": "carrot",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 4,
+        "class_name": "cucumber",
+        "precision": 0.39215686274509803,
+        "recall": 1.0,
+        "f1": 0.5633802816901409,
+        "support": 20
+      },
+      {
+        "class_id": 5,
+        "class_name": "lemon",
+        "precision": 0.36363636363636365,
+        "recall": 1.0,
+        "f1": 0.5333333333333333,
+        "support": 20
+      },
+      {
+        "class_id": 6,
+        "class_name": "onion",
+        "precision": 0.4594594594594595,
+        "recall": 0.85,
+        "f1": 0.5964912280701754,
+        "support": 20
+      },
+      {
+        "class_id": 7,
+        "class_name": "orange",
+        "precision": 0.7692307692307693,
+        "recall": 0.5,
+        "f1": 0.6060606060606061,
+        "support": 20
+      },
+      {
+        "class_id": 8,
+        "class_name": "potato",
+        "precision": 0.5263157894736842,
+        "recall": 0.5,
+        "f1": 0.5128205128205128,
+        "support": 20
+      },
+      {
+        "class_id": 9,
+        "class_name": "tomato",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      }
+    ],
+    "confusion_matrix": {
+      "labels": [
+        "apple",
+        "banana",
+        "bell_pepper",
+        "carrot",
+        "cucumber",
+        "lemon",
+        "onion",
+        "orange",
+        "potato",
+        "tomato"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          8,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          11,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          6,
+          3,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          13,
+          1,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          9,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          11,
+          2,
+          0,
+          0
+        ]
+      ],
+      "row_normalized": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.55,
+          0.4,
+          0.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.4,
+          0.0,
+          0.0,
+          0.55,
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.3,
+          0.15,
+          0.05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.65,
+          0.05,
+          0.0,
+          0.0,
+          0.3,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.85,
+          0.0,
+          0.15,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          0.45,
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.35,
+          0.0,
+          0.0,
+          0.0,
+          0.55,
+          0.1,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selective": {
+      "primary": {
+        "confidence_type": "uncalibrated_max_softmax (primary)",
+        "confidence_threshold": 0.7820319920512446,
+        "n_total": 200,
+        "n_accepted": 84,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.42,
+        "selective_accuracy": 0.6785714285714286,
+        "selective_risk": 0.3214285714285714,
+        "selective_gain": 0.20357142857142863,
+        "selective_macro_f1": 0.45301320528211286,
+        "full_coverage_accuracy": 0.475,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 6,
+          "banana": 9,
+          "bell_pepper": 6,
+          "carrot": 5,
+          "cucumber": 19,
+          "lemon": 19,
+          "onion": 9,
+          "orange": 6,
+          "potato": 4,
+          "tomato": 1
+        },
+        "aurc_prereg": 0.3299574167890231,
+        "aurc_tie_aware_step": 0.3299574167890234
+      },
+      "secondary": {
+        "confidence_type": "temperature_scaled_max_softmax (secondary)",
+        "confidence_threshold": 0.9407524516811585,
+        "n_total": 200,
+        "n_accepted": 89,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.445,
+        "selective_accuracy": 0.651685393258427,
+        "selective_risk": 0.348314606741573,
+        "selective_gain": 0.17668539325842703,
+        "selective_macro_f1": 0.4314828308945956,
+        "full_coverage_accuracy": 0.475,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 7,
+          "banana": 10,
+          "bell_pepper": 8,
+          "carrot": 5,
+          "cucumber": 19,
+          "lemon": 19,
+          "onion": 8,
+          "orange": 6,
+          "potato": 5,
+          "tomato": 2
+        },
+        "aurc_prereg": 0.32780270766572245,
+        "aurc_tie_aware_step": 0.3278027076657225
+      }
+    },
+    "reliability": {
+      "bins": 15,
+      "baseline": [
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 3,
+          "mean_confidence": 0.2518908453251543,
+          "accuracy": 0.0,
+          "abs_gap": 0.2518908453251543
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 8,
+          "mean_confidence": 0.29677931959142567,
+          "accuracy": 0.125,
+          "abs_gap": 0.17177931959142567
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 9,
+          "mean_confidence": 0.3563751221568517,
+          "accuracy": 0.1111111111111111,
+          "abs_gap": 0.24526401104574058
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 15,
+          "mean_confidence": 0.44200496903736036,
+          "accuracy": 0.26666666666666666,
+          "abs_gap": 0.1753383023706937
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 19,
+          "mean_confidence": 0.49531661190750303,
+          "accuracy": 0.3684210526315789,
+          "abs_gap": 0.1268955592759241
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 19,
+          "mean_confidence": 0.5718458380955947,
+          "accuracy": 0.3684210526315789,
+          "abs_gap": 0.20342478546401582
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 10,
+          "mean_confidence": 0.6401358983777473,
+          "accuracy": 0.1,
+          "abs_gap": 0.5401358983777473
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 20,
+          "mean_confidence": 0.7024554802209378,
+          "accuracy": 0.45,
+          "abs_gap": 0.25245548022093783
+        },
+        {
+          "bin": 11,
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "n": 17,
+          "mean_confidence": 0.763752169334789,
+          "accuracy": 0.6470588235294118,
+          "abs_gap": 0.11669334580537716
+        },
+        {
+          "bin": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.8666666666666667,
+          "n": 14,
+          "mean_confidence": 0.8425868502762077,
+          "accuracy": 0.5714285714285714,
+          "abs_gap": 0.2711582788476363
+        },
+        {
+          "bin": 13,
+          "bin_lower": 0.8666666666666667,
+          "bin_upper": 0.9333333333333333,
+          "n": 23,
+          "mean_confidence": 0.9002260043404805,
+          "accuracy": 0.5652173913043478,
+          "abs_gap": 0.3350086130361327
+        },
+        {
+          "bin": 14,
+          "bin_lower": 0.9333333333333333,
+          "bin_upper": 1.0,
+          "n": 43,
+          "mean_confidence": 0.9643977716316017,
+          "accuracy": 0.7674418604651163,
+          "abs_gap": 0.19695591116648536
+        }
+      ],
+      "calibrated": [
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 2,
+          "mean_confidence": 0.3202347343939561,
+          "accuracy": 0.0,
+          "abs_gap": 0.3202347343939561
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 3,
+          "mean_confidence": 0.37047391661014833,
+          "accuracy": 0.0,
+          "abs_gap": 0.37047391661014833
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 9,
+          "mean_confidence": 0.43202505139287284,
+          "accuracy": 0.1111111111111111,
+          "abs_gap": 0.32091394028176173
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 5,
+          "mean_confidence": 0.5077421263452577,
+          "accuracy": 0.2,
+          "abs_gap": 0.3077421263452577
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 11,
+          "mean_confidence": 0.5621932715727179,
+          "accuracy": 0.36363636363636365,
+          "abs_gap": 0.19855690793635428
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 18,
+          "mean_confidence": 0.6422479503974059,
+          "accuracy": 0.2777777777777778,
+          "abs_gap": 0.3644701726196281
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 12,
+          "mean_confidence": 0.6988718648780607,
+          "accuracy": 0.5,
+          "abs_gap": 0.19887186487806074
+        },
+        {
+          "bin": 11,
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "n": 10,
+          "mean_confidence": 0.7707543279965782,
+          "accuracy": 0.1,
+          "abs_gap": 0.6707543279965782
+        },
+        {
+          "bin": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.8666666666666667,
+          "n": 12,
+          "mean_confidence": 0.8345811130806552,
+          "accuracy": 0.3333333333333333,
+          "abs_gap": 0.5012477797473218
+        },
+        {
+          "bin": 13,
+          "bin_lower": 0.8666666666666667,
+          "bin_upper": 0.9333333333333333,
+          "n": 26,
+          "mean_confidence": 0.9028978377210184,
+          "accuracy": 0.5384615384615384,
+          "abs_gap": 0.36443629925947996
+        },
+        {
+          "bin": 14,
+          "bin_lower": 0.9333333333333333,
+          "bin_upper": 1.0,
+          "n": 92,
+          "mean_confidence": 0.9847765043094189,
+          "accuracy": 0.6413043478260869,
+          "abs_gap": 0.34347215648333196
+        }
+      ]
+    },
+    "invariants": {
+      "temperature_changes_argmax": false,
+      "accuracy_change": 0.0,
+      "macro_f1_change": 0.0
+    }
+  },
+  "resnet18_seed2": {
+    "n": 200,
+    "temperature": 0.738270073748601,
+    "threshold_tau": 0.8193350491570327,
+    "baseline": {
+      "accuracy": 0.495,
+      "macro_precision": 0.5082598688971669,
+      "macro_recall": 0.495,
+      "macro_f1": 0.4230930290922682,
+      "weighted_f1": 0.4230930290922682,
+      "nll": 1.366381640498612,
+      "brier": 0.649216664829452,
+      "ece15": 0.1842873651517815,
+      "ece10": 0.18428736515178157,
+      "ece20": 0.18896798505601525,
+      "mean_confidence": 0.6792873651517815,
+      "median_confidence": 0.718028360980999
+    },
+    "calibrated": {
+      "accuracy": 0.495,
+      "macro_precision": 0.5082598688971669,
+      "macro_recall": 0.495,
+      "macro_f1": 0.4230930290922682,
+      "weighted_f1": 0.4230930290922682,
+      "nll": 1.5557985877346294,
+      "brier": 0.7021513972051945,
+      "ece15": 0.27088179335623186,
+      "ece10": 0.2708817933562319,
+      "ece20": 0.2708817933562319,
+      "mean_confidence": 0.7658817933562319,
+      "median_confidence": 0.8452059812884897
+    },
+    "delta": {
+      "nll": 0.18941694723601743,
+      "ece15": 0.08659442820445035,
+      "ece10": 0.08659442820445035,
+      "ece20": 0.08191380830021666,
+      "brier": 0.05293473237574253,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "apple",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 1,
+        "class_name": "banana",
+        "precision": 1.0,
+        "recall": 0.35,
+        "f1": 0.5185185185185185,
+        "support": 20
+      },
+      {
+        "class_id": 2,
+        "class_name": "bell_pepper",
+        "precision": 0.625,
+        "recall": 0.5,
+        "f1": 0.5555555555555556,
+        "support": 20
+      },
+      {
+        "class_id": 3,
+        "class_name": "carrot",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 20
+      },
+      {
+        "class_id": 4,
+        "class_name": "cucumber",
+        "precision": 0.425531914893617,
+        "recall": 1.0,
+        "f1": 0.5970149253731343,
+        "support": 20
+      },
+      {
+        "class_id": 5,
+        "class_name": "lemon",
+        "precision": 0.40816326530612246,
+        "recall": 1.0,
+        "f1": 0.5797101449275363,
+        "support": 20
+      },
+      {
+        "class_id": 6,
+        "class_name": "onion",
+        "precision": 0.5416666666666666,
+        "recall": 0.65,
+        "f1": 0.5909090909090909,
+        "support": 20
+      },
+      {
+        "class_id": 7,
+        "class_name": "orange",
+        "precision": 0.6875,
+        "recall": 0.55,
+        "f1": 0.6111111111111112,
+        "support": 20
+      },
+      {
+        "class_id": 8,
+        "class_name": "potato",
+        "precision": 0.39473684210526316,
+        "recall": 0.75,
+        "f1": 0.5172413793103449,
+        "support": 20
+      },
+      {
+        "class_id": 9,
+        "class_name": "tomato",
+        "precision": 1.0,
+        "recall": 0.15,
+        "f1": 0.2608695652173913,
+        "support": 20
+      }
+    ],
+    "confusion_matrix": {
+      "labels": [
+        "apple",
+        "banana",
+        "bell_pepper",
+        "carrot",
+        "cucumber",
+        "lemon",
+        "onion",
+        "orange",
+        "potato",
+        "tomato"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          3,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          7,
+          1,
+          0,
+          11,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          6,
+          3,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          13,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          8,
+          3,
+          2,
+          3
+        ]
+      ],
+      "row_normalized": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.55,
+          0.15,
+          0.1,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.35,
+          0.05,
+          0.0,
+          0.55,
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.3,
+          0.15,
+          0.0,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.65,
+          0.0,
+          0.3,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.45,
+          0.0,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.25,
+          0.0,
+          0.0,
+          0.75,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.4,
+          0.15,
+          0.1,
+          0.15
+        ]
+      ]
+    },
+    "selective": {
+      "primary": {
+        "confidence_type": "uncalibrated_max_softmax (primary)",
+        "confidence_threshold": 0.8193350491570327,
+        "n_total": 200,
+        "n_accepted": 69,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.345,
+        "selective_accuracy": 0.7246376811594203,
+        "selective_risk": 0.2753623188405797,
+        "selective_gain": 0.2296376811594203,
+        "selective_macro_f1": 0.5198186316607369,
+        "full_coverage_accuracy": 0.495,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 3,
+          "banana": 7,
+          "bell_pepper": 5,
+          "carrot": 4,
+          "cucumber": 14,
+          "lemon": 18,
+          "onion": 5,
+          "orange": 9,
+          "potato": 4,
+          "tomato": 0
+        },
+        "aurc_prereg": 0.3027588916658469,
+        "aurc_tie_aware_step": 0.3027588916658469
+      },
+      "secondary": {
+        "confidence_type": "temperature_scaled_max_softmax (secondary)",
+        "confidence_threshold": 0.9189140814516373,
+        "n_total": 200,
+        "n_accepted": 71,
+        "n_ties_at_threshold": 0,
+        "actual_coverage": 0.355,
+        "selective_accuracy": 0.7183098591549296,
+        "selective_risk": 0.2816901408450704,
+        "selective_gain": 0.22330985915492962,
+        "selective_macro_f1": 0.5159173126614987,
+        "full_coverage_accuracy": 0.495,
+        "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+        "accepted_per_class": {
+          "apple": 3,
+          "banana": 8,
+          "bell_pepper": 5,
+          "carrot": 5,
+          "cucumber": 16,
+          "lemon": 18,
+          "onion": 4,
+          "orange": 8,
+          "potato": 4,
+          "tomato": 0
+        },
+        "aurc_prereg": 0.301410297844692,
+        "aurc_tie_aware_step": 0.30141029784469187
+      }
+    },
+    "reliability": {
+      "bins": 15,
+      "baseline": [
+        {
+          "bin": 2,
+          "bin_lower": 0.13333333333333333,
+          "bin_upper": 0.2,
+          "n": 2,
+          "mean_confidence": 0.17964213957325958,
+          "accuracy": 0.0,
+          "abs_gap": 0.17964213957325958
+        },
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 3,
+          "mean_confidence": 0.25161185223963556,
+          "accuracy": 0.0,
+          "abs_gap": 0.25161185223963556
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 5,
+          "mean_confidence": 0.3115574958654004,
+          "accuracy": 0.2,
+          "abs_gap": 0.11155749586540037
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 23,
+          "mean_confidence": 0.36786039389488856,
+          "accuracy": 0.21739130434782608,
+          "abs_gap": 0.15046908954706248
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 11,
+          "mean_confidence": 0.43578090842759,
+          "accuracy": 0.09090909090909091,
+          "abs_gap": 0.34487181751849905
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 17,
+          "mean_confidence": 0.502557944695104,
+          "accuracy": 0.23529411764705882,
+          "abs_gap": 0.26726382704804513
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 13,
+          "mean_confidence": 0.5677960634061949,
+          "accuracy": 0.46153846153846156,
+          "abs_gap": 0.10625760186773336
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 19,
+          "mean_confidence": 0.6307456370857231,
+          "accuracy": 0.42105263157894735,
+          "abs_gap": 0.20969300550677572
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 9,
+          "mean_confidence": 0.6997611253287244,
+          "accuracy": 0.6666666666666666,
+          "abs_gap": 0.033094458662057735
+        },
+        {
+          "bin": 11,
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "n": 22,
+          "mean_confidence": 0.7594973463532733,
+          "accuracy": 0.7272727272727273,
+          "abs_gap": 0.03222461908054597
+        },
+        {
+          "bin": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.8666666666666667,
+          "n": 22,
+          "mean_confidence": 0.8291884577207385,
+          "accuracy": 0.5454545454545454,
+          "abs_gap": 0.28373391226619304
+        },
+        {
+          "bin": 13,
+          "bin_lower": 0.8666666666666667,
+          "bin_upper": 0.9333333333333333,
+          "n": 24,
+          "mean_confidence": 0.9040020726845025,
+          "accuracy": 0.5833333333333334,
+          "abs_gap": 0.32066873935116913
+        },
+        {
+          "bin": 14,
+          "bin_lower": 0.9333333333333333,
+          "bin_upper": 1.0,
+          "n": 30,
+          "mean_confidence": 0.9692399370712358,
+          "accuracy": 0.8666666666666667,
+          "abs_gap": 0.1025732704045691
+        }
+      ],
+      "calibrated": [
+        {
+          "bin": 2,
+          "bin_lower": 0.13333333333333333,
+          "bin_upper": 0.2,
+          "n": 1,
+          "mean_confidence": 0.19929447342027706,
+          "accuracy": 0.0,
+          "abs_gap": 0.19929447342027706
+        },
+        {
+          "bin": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "n": 1,
+          "mean_confidence": 0.20854618806367248,
+          "accuracy": 0.0,
+          "abs_gap": 0.20854618806367248
+        },
+        {
+          "bin": 4,
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "n": 3,
+          "mean_confidence": 0.3046252159690957,
+          "accuracy": 0.0,
+          "abs_gap": 0.3046252159690957
+        },
+        {
+          "bin": 5,
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "n": 5,
+          "mean_confidence": 0.3752802084033268,
+          "accuracy": 0.2,
+          "abs_gap": 0.1752802084033268
+        },
+        {
+          "bin": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "n": 17,
+          "mean_confidence": 0.4290133234838362,
+          "accuracy": 0.29411764705882354,
+          "abs_gap": 0.13489567642501266
+        },
+        {
+          "bin": 7,
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "n": 12,
+          "mean_confidence": 0.4967840369169069,
+          "accuracy": 0.08333333333333333,
+          "abs_gap": 0.4134507035835736
+        },
+        {
+          "bin": 8,
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "n": 10,
+          "mean_confidence": 0.567969111155488,
+          "accuracy": 0.1,
+          "abs_gap": 0.467969111155488
+        },
+        {
+          "bin": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "n": 15,
+          "mean_confidence": 0.6271619886677663,
+          "accuracy": 0.3333333333333333,
+          "abs_gap": 0.293828655334433
+        },
+        {
+          "bin": 10,
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "n": 11,
+          "mean_confidence": 0.6884851525799556,
+          "accuracy": 0.2727272727272727,
+          "abs_gap": 0.41575787985268287
+        },
+        {
+          "bin": 11,
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "n": 19,
+          "mean_confidence": 0.7641332501705658,
+          "accuracy": 0.5789473684210527,
+          "abs_gap": 0.18518588174951311
+        },
+        {
+          "bin": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.8666666666666667,
+          "n": 15,
+          "mean_confidence": 0.8452938407401862,
+          "accuracy": 0.6,
+          "abs_gap": 0.24529384074018623
+        },
+        {
+          "bin": 13,
+          "bin_lower": 0.8666666666666667,
+          "bin_upper": 0.9333333333333333,
+          "n": 28,
+          "mean_confidence": 0.9043229083661101,
+          "accuracy": 0.6428571428571429,
+          "abs_gap": 0.26146576550896716
+        },
+        {
+          "bin": 14,
+          "bin_lower": 0.9333333333333333,
+          "bin_upper": 1.0,
+          "n": 63,
+          "mean_confidence": 0.976891554905792,
+          "accuracy": 0.7142857142857143,
+          "abs_gap": 0.26260584062007775
+        }
+      ]
+    },
+    "invariants": {
+      "temperature_changes_argmax": false,
+      "accuracy_change": 0.0,
+      "macro_f1_change": 0.0
+    }
+  }
+}

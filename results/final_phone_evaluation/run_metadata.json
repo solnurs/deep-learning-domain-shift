@@ -1,0 +1,210 @@
+{
+  "mode": "phone_final_evaluation",
+  "status": "COMPLETED",
+  "protocol_id": "final_experiment_freeze_v1.0_2026-12-21",
+  "seed_policy": "seed_averaged_metrics",
+  "seed_policy_status_at_run": "approved",
+  "dataset": {
+    "mode": "phone_final_evaluation",
+    "dataset_root": "data/test_phone",
+    "manifest_path": "data/test_phone/manifest.csv",
+    "image_id_column": "image_id",
+    "path_column": "filename",
+    "phone_test_accessed": true
+  },
+  "manifest_info": {
+    "mode": "phone_final_evaluation",
+    "manifest_path": "data/test_phone/manifest.csv",
+    "manifest_sha256": "3d2f842739f8618985dbc18958fb94cbf703aae20655eb1b10b65ab7a1ab6712",
+    "n_rows": 200,
+    "verified_file_hashes": 200,
+    "sha256sums": {
+      "ok": 201,
+      "bad": 0,
+      "bad_files": []
+    }
+  },
+  "frozen_artifact_verification": {
+    "all_passed": true,
+    "n_checked": 18
+  },
+  "models": {
+    "scratchcnn_seed0": {
+      "run_id": "scratchcnn_seed0",
+      "model_id": "scratchcnn",
+      "seed": 0,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed0/best_model.pt",
+      "checkpoint_sha256": "9e57d91bb1ae8e2378ab5dda056d1b5a44bb7a113bdb5c762160f5e6f615437b",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.6729226280003385,
+      "threshold_tau": 0.33247424103387635,
+      "secondary_temperature_scaled_tau": 0.422075882467843,
+      "inference_seconds": 4.065619625034742,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "n_accepted": 93
+      }
+    },
+    "scratchcnn_seed1": {
+      "run_id": "scratchcnn_seed1",
+      "model_id": "scratchcnn",
+      "seed": 1,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed1/best_model.pt",
+      "checkpoint_sha256": "38acdb5476bbd072d11b617c7b67e484937d5d2c5099c7116c3cf4a25b9071a9",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.6700061488959363,
+      "threshold_tau": 0.33403430208152946,
+      "secondary_temperature_scaled_tau": 0.43455496190537535,
+      "inference_seconds": 3.913760750030633,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "calibrated_probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "n_accepted": 84
+      }
+    },
+    "scratchcnn_seed2": {
+      "run_id": "scratchcnn_seed2",
+      "model_id": "scratchcnn",
+      "seed": 2,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed2/best_model.pt",
+      "checkpoint_sha256": "9eab11c22c34ac9d63c563180eb10568cb6f5713928b23d1aa514afb86be3f48",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.7137512088061223,
+      "threshold_tau": 0.33515607535522657,
+      "secondary_temperature_scaled_tau": 0.41155765477538553,
+      "inference_seconds": 3.8828226249897853,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 2.220446049250313e-16,
+        "calibrated_probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "n_accepted": 107
+      }
+    },
+    "resnet18_seed0": {
+      "run_id": "resnet18_seed0",
+      "model_id": "resnet18",
+      "seed": 0,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed0/best_model.pt",
+      "checkpoint_sha256": "bcee607893aa925dfa4efcba1e416368dd54d2b0ee936a7d582e3a907263a4d5",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 5,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.653270272849104,
+      "threshold_tau": 0.8319458538875524,
+      "secondary_temperature_scaled_tau": 0.9518602113427826,
+      "inference_seconds": 5.153063042031135,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 59
+      }
+    },
+    "resnet18_seed1": {
+      "run_id": "resnet18_seed1",
+      "model_id": "resnet18",
+      "seed": 1,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed1/best_model.pt",
+      "checkpoint_sha256": "3cf4974a6878b594b54565e07fa068d2ada0bf5b184edb5c7a16cbf676c1f480",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 4,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.6032595109445771,
+      "threshold_tau": 0.7820319920512446,
+      "secondary_temperature_scaled_tau": 0.9407524516811585,
+      "inference_seconds": 5.4554757089936174,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 84
+      }
+    },
+    "resnet18_seed2": {
+      "run_id": "resnet18_seed2",
+      "model_id": "resnet18",
+      "seed": 2,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed2/best_model.pt",
+      "checkpoint_sha256": "589722f376a263d6908e868f88647a0f05d7c09f240d6ff73a92f3c2f2f8a623",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 4,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.738270073748601,
+      "threshold_tau": 0.8193350491570327,
+      "secondary_temperature_scaled_tau": 0.9189140814516373,
+      "inference_seconds": 5.222163291007746,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 69
+      }
+    }
+  },
+  "outputs": {
+    "predictions_dir": "predictions",
+    "results_dir": "results/final_phone_evaluation",
+    "prediction_files": [
+      "resnet18_seed0.csv",
+      "resnet18_seed1.csv",
+      "resnet18_seed1_last.csv",
+      "resnet18_seed2.csv",
+      "resnet18_seed2_last.csv",
+      "scratchcnn_seed0.csv",
+      "scratchcnn_seed1.csv",
+      "scratchcnn_seed2.csv"
+    ]
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-20T21:32:44.091959+00:00",
+    "python": "3.12.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "torch": "2.14.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "pillow": "13.0.0",
+    "device": "cpu",
+    "batch_size": 32,
+    "protocol_id": "final_experiment_freeze_v1.0_2026-12-21",
+    "seed_policy": "seed_averaged_metrics",
+    "seed_policy_status": "approved",
+    "last_epoch_sensitivity_status": "approved",
+    "specimen_cluster_sensitivity_status": "approved",
+    "e2_phone_evaluation_status": "not_approved",
+    "phone_test_access_status": "authorized_stage13b_2026-12-21"
+  }
+}

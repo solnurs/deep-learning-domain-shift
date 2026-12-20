@@ -1,0 +1,5540 @@
+{
+  "mode": "phone_final_evaluation",
+  "status": "COMPLETED",
+  "protocol_id": "final_experiment_freeze_v1.0_2026-12-21",
+  "seed_policy": "seed_averaged_metrics",
+  "seed_policy_status_at_run": "approved",
+  "dataset": {
+    "mode": "phone_final_evaluation",
+    "dataset_root": "data/test_phone",
+    "manifest_path": "data/test_phone/manifest.csv",
+    "image_id_column": "image_id",
+    "path_column": "filename",
+    "phone_test_accessed": true
+  },
+  "manifest_info": {
+    "mode": "phone_final_evaluation",
+    "manifest_path": "data/test_phone/manifest.csv",
+    "manifest_sha256": "3d2f842739f8618985dbc18958fb94cbf703aae20655eb1b10b65ab7a1ab6712",
+    "n_rows": 200,
+    "verified_file_hashes": 200,
+    "sha256sums": {
+      "ok": 201,
+      "bad": 0,
+      "bad_files": []
+    }
+  },
+  "frozen_artifact_verification": {
+    "all_passed": true,
+    "n_checked": 18
+  },
+  "models": {
+    "scratchcnn_seed0": {
+      "run_id": "scratchcnn_seed0",
+      "model_id": "scratchcnn",
+      "seed": 0,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed0/best_model.pt",
+      "checkpoint_sha256": "9e57d91bb1ae8e2378ab5dda056d1b5a44bb7a113bdb5c762160f5e6f615437b",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.6729226280003385,
+      "threshold_tau": 0.33247424103387635,
+      "secondary_temperature_scaled_tau": 0.422075882467843,
+      "inference_seconds": 4.065619625034742,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "n_accepted": 93
+      }
+    },
+    "scratchcnn_seed1": {
+      "run_id": "scratchcnn_seed1",
+      "model_id": "scratchcnn",
+      "seed": 1,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed1/best_model.pt",
+      "checkpoint_sha256": "38acdb5476bbd072d11b617c7b67e484937d5d2c5099c7116c3cf4a25b9071a9",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.6700061488959363,
+      "threshold_tau": 0.33403430208152946,
+      "secondary_temperature_scaled_tau": 0.43455496190537535,
+      "inference_seconds": 3.913760750030633,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "calibrated_probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "n_accepted": 84
+      }
+    },
+    "scratchcnn_seed2": {
+      "run_id": "scratchcnn_seed2",
+      "model_id": "scratchcnn",
+      "seed": 2,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/scratchcnn_seed2/best_model.pt",
+      "checkpoint_sha256": "9eab11c22c34ac9d63c563180eb10568cb6f5713928b23d1aa514afb86be3f48",
+      "checkpoint_size_bytes": 1579893,
+      "checkpoint_epoch": 5,
+      "config_hash": "359bd07ba00255f51d685b41ea0c2c8533c9eb2338d790fd136f14d7ad99b177",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 391466,
+      "temperature": 0.7137512088061223,
+      "threshold_tau": 0.33515607535522657,
+      "secondary_temperature_scaled_tau": 0.41155765477538553,
+      "inference_seconds": 3.8828226249897853,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 2.220446049250313e-16,
+        "calibrated_probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "n_accepted": 107
+      }
+    },
+    "resnet18_seed0": {
+      "run_id": "resnet18_seed0",
+      "model_id": "resnet18",
+      "seed": 0,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed0/best_model.pt",
+      "checkpoint_sha256": "bcee607893aa925dfa4efcba1e416368dd54d2b0ee936a7d582e3a907263a4d5",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 5,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.653270272849104,
+      "threshold_tau": 0.8319458538875524,
+      "secondary_temperature_scaled_tau": 0.9518602113427826,
+      "inference_seconds": 5.153063042031135,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 59
+      }
+    },
+    "resnet18_seed1": {
+      "run_id": "resnet18_seed1",
+      "model_id": "resnet18",
+      "seed": 1,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed1/best_model.pt",
+      "checkpoint_sha256": "3cf4974a6878b594b54565e07fa068d2ada0bf5b184edb5c7a16cbf676c1f480",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 4,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.6032595109445771,
+      "threshold_tau": 0.7820319920512446,
+      "secondary_temperature_scaled_tau": 0.9407524516811585,
+      "inference_seconds": 5.4554757089936174,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 3.3306690738754696e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 84
+      }
+    },
+    "resnet18_seed2": {
+      "run_id": "resnet18_seed2",
+      "model_id": "resnet18",
+      "seed": 2,
+      "checkpoint_kind": "best",
+      "checkpoint_path": "experiments/runs/resnet18_seed2/best_model.pt",
+      "checkpoint_sha256": "589722f376a263d6908e868f88647a0f05d7c09f240d6ff73a92f3c2f2f8a623",
+      "checkpoint_size_bytes": 44808075,
+      "checkpoint_epoch": 4,
+      "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+      "dataset_version": "train-693c32d1_val-4582ace7",
+      "preprocessing_id": "letterbox224_imagenet_v1",
+      "n_parameters": 11181642,
+      "temperature": 0.738270073748601,
+      "threshold_tau": 0.8193350491570327,
+      "secondary_temperature_scaled_tau": 0.9189140814516373,
+      "inference_seconds": 5.222163291007746,
+      "prediction_validation": {
+        "n_rows": 200,
+        "probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+        "n_accepted": 69
+      }
+    }
+  },
+  "metrics_by_run": {
+    "scratchcnn_seed0": {
+      "n": 200,
+      "temperature": 0.6729226280003385,
+      "threshold_tau": 0.33247424103387635,
+      "baseline": {
+        "accuracy": 0.12,
+        "macro_precision": 0.07387537000730404,
+        "macro_recall": 0.12,
+        "macro_f1": 0.061807734210910556,
+        "weighted_f1": 0.061807734210910556,
+        "nll": 2.631000939370497,
+        "brier": 0.9742369912954726,
+        "ece15": 0.21271276603278433,
+        "ece10": 0.21236420634514758,
+        "ece20": 0.21236420634514763,
+        "mean_confidence": 0.32686782181781865,
+        "median_confidence": 0.3269142450289449
+      },
+      "calibrated": {
+        "accuracy": 0.12,
+        "macro_precision": 0.07387537000730404,
+        "macro_recall": 0.12,
+        "macro_f1": 0.061807734210910556,
+        "weighted_f1": 0.061807734210910556,
+        "nll": 3.0713364154334704,
+        "brier": 1.0593127267619278,
+        "ece15": 0.31667902681582943,
+        "ece10": 0.3166790268158293,
+        "ece20": 0.3233041593066452,
+        "mean_confidence": 0.4366790268158294,
+        "median_confidence": 0.4408262518303888
+      },
+      "delta": {
+        "nll": 0.4403354760629732,
+        "ece15": 0.1039662607830451,
+        "ece10": 0.10431482047068175,
+        "ece20": 0.11093995296149756,
+        "brier": 0.0850757354664552,
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "apple",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 1,
+          "class_name": "banana",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 2,
+          "class_name": "bell_pepper",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 3,
+          "class_name": "carrot",
+          "precision": 0.06896551724137931,
+          "recall": 0.1,
+          "f1": 0.08163265306122448,
+          "support": 20
+        },
+        {
+          "class_id": 4,
+          "class_name": "cucumber",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 5,
+          "class_name": "lemon",
+          "precision": 0.4,
+          "recall": 0.1,
+          "f1": 0.16,
+          "support": 20
+        },
+        {
+          "class_id": 6,
+          "class_name": "onion",
+          "precision": 0.11594202898550725,
+          "recall": 0.8,
+          "f1": 0.20253164556962025,
+          "support": 20
+        },
+        {
+          "class_id": 7,
+          "class_name": "orange",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 8,
+          "class_name": "potato",
+          "precision": 0.15384615384615385,
+          "recall": 0.2,
+          "f1": 0.17391304347826086,
+          "support": 20
+        },
+        {
+          "class_id": 9,
+          "class_name": "tomato",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      ],
+      "confusion_matrix": {
+        "labels": [
+          "apple",
+          "banana",
+          "bell_pepper",
+          "carrot",
+          "cucumber",
+          "lemon",
+          "onion",
+          "orange",
+          "potato",
+          "tomato"
+        ],
+        "raw": [
+          [
+            0,
+            1,
+            0,
+            3,
+            0,
+            1,
+            13,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            12,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            16,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            15,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            14,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            2,
+            11,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            16,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0,
+            1,
+            12,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            13,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            16,
+            0,
+            1,
+            0
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.0,
+            0.05,
+            0.0,
+            0.15,
+            0.0,
+            0.05,
+            0.65,
+            0.0,
+            0.1,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.05,
+            0.6,
+            0.0,
+            0.2,
+            0.0
+          ],
+          [
+            0.0,
+            0.05,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.8,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.75,
+            0.0,
+            0.15,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.7,
+            0.0,
+            0.15,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.1,
+            0.55,
+            0.0,
+            0.2,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.8,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.2,
+            0.0,
+            0.05,
+            0.6,
+            0.0,
+            0.15,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.65,
+            0.0,
+            0.2,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.8,
+            0.0,
+            0.05,
+            0.0
+          ]
+        ]
+      },
+      "selective": {
+        "primary": {
+          "confidence_type": "uncalibrated_max_softmax (primary)",
+          "confidence_threshold": 0.33247424103387635,
+          "n_total": 200,
+          "n_accepted": 93,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.465,
+          "selective_accuracy": 0.17204301075268819,
+          "selective_risk": 0.8279569892473118,
+          "selective_gain": 0.05204301075268819,
+          "selective_macro_f1": 0.05511904761904762,
+          "full_coverage_accuracy": 0.12,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 8,
+            "banana": 6,
+            "bell_pepper": 7,
+            "carrot": 11,
+            "cucumber": 8,
+            "lemon": 4,
+            "onion": 15,
+            "orange": 7,
+            "potato": 13,
+            "tomato": 14
+          },
+          "aurc_prereg": 0.8263884714549536,
+          "aurc_tie_aware_step": 0.826388471454954
+        },
+        "secondary": {
+          "confidence_type": "temperature_scaled_max_softmax (secondary)",
+          "confidence_threshold": 0.422075882467843,
+          "n_total": 200,
+          "n_accepted": 124,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.62,
+          "selective_accuracy": 0.13709677419354838,
+          "selective_risk": 0.8629032258064516,
+          "selective_gain": 0.01709677419354838,
+          "selective_macro_f1": 0.04570141570141569,
+          "full_coverage_accuracy": 0.12,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 10,
+            "banana": 9,
+            "bell_pepper": 10,
+            "carrot": 14,
+            "cucumber": 13,
+            "lemon": 7,
+            "onion": 16,
+            "orange": 13,
+            "potato": 15,
+            "tomato": 17
+          },
+          "aurc_prereg": 0.8410983282352342,
+          "aurc_tie_aware_step": 0.841098328235234
+        }
+      },
+      "reliability": {
+        "bins": 15,
+        "baseline": [
+          {
+            "bin": 2,
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "n": 8,
+            "mean_confidence": 0.18129519340838873,
+            "accuracy": 0.25,
+            "abs_gap": 0.06870480659161127
+          },
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 25,
+            "mean_confidence": 0.23967073452617169,
+            "accuracy": 0.12,
+            "abs_gap": 0.11967073452617169
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 74,
+            "mean_confidence": 0.3034447793261082,
+            "accuracy": 0.04054054054054054,
+            "abs_gap": 0.2629042387855677
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 68,
+            "mean_confidence": 0.3629936067359181,
+            "accuracy": 0.16176470588235295,
+            "abs_gap": 0.20122890085356512
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 23,
+            "mean_confidence": 0.4272961519013728,
+            "accuracy": 0.17391304347826086,
+            "abs_gap": 0.25338310842311196
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 2,
+            "mean_confidence": 0.48257201561816454,
+            "accuracy": 0.5,
+            "abs_gap": 0.01742798438183546
+          }
+        ],
+        "calibrated": [
+          {
+            "bin": 2,
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "n": 3,
+            "mean_confidence": 0.19518291743089333,
+            "accuracy": 0.0,
+            "abs_gap": 0.19518291743089333
+          },
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 9,
+            "mean_confidence": 0.23540359301507674,
+            "accuracy": 0.2222222222222222,
+            "abs_gap": 0.01318137079285453
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 15,
+            "mean_confidence": 0.3053672567942092,
+            "accuracy": 0.06666666666666667,
+            "abs_gap": 0.23870059012754252
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 34,
+            "mean_confidence": 0.3745435828576668,
+            "accuracy": 0.058823529411764705,
+            "abs_gap": 0.3157200534459021
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 67,
+            "mean_confidence": 0.43571205842750466,
+            "accuracy": 0.07462686567164178,
+            "abs_gap": 0.36108519275586287
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 44,
+            "mean_confidence": 0.4992581112121963,
+            "accuracy": 0.18181818181818182,
+            "abs_gap": 0.3174399293940145
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 21,
+            "mean_confidence": 0.5597368781432894,
+            "accuracy": 0.2857142857142857,
+            "abs_gap": 0.27402259242900373
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 6,
+            "mean_confidence": 0.6219451095278433,
+            "accuracy": 0.0,
+            "abs_gap": 0.6219451095278433
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 1,
+            "mean_confidence": 0.6704236985081101,
+            "accuracy": 0.0,
+            "abs_gap": 0.6704236985081101
+          }
+        ]
+      },
+      "invariants": {
+        "temperature_changes_argmax": false,
+        "accuracy_change": 0.0,
+        "macro_f1_change": 0.0
+      }
+    },
+    "scratchcnn_seed1": {
+      "n": 200,
+      "temperature": 0.6700061488959363,
+      "threshold_tau": 0.33403430208152946,
+      "baseline": {
+        "accuracy": 0.12,
+        "macro_precision": 0.10121784345922276,
+        "macro_recall": 0.12000000000000002,
+        "macro_f1": 0.07419939762738952,
+        "weighted_f1": 0.07419939762738952,
+        "nll": 2.6797758897284107,
+        "brier": 0.975251370356878,
+        "ece15": 0.20221159353335452,
+        "ece10": 0.20221159353335452,
+        "ece20": 0.2022115935333545,
+        "mean_confidence": 0.3222115935333545,
+        "median_confidence": 0.3199457560332508
+      },
+      "calibrated": {
+        "accuracy": 0.12,
+        "macro_precision": 0.10121784345922276,
+        "macro_recall": 0.12000000000000002,
+        "macro_f1": 0.07419939762738952,
+        "weighted_f1": 0.07419939762738952,
+        "nll": 3.157622263763772,
+        "brier": 1.0516041798920872,
+        "ece15": 0.30360521515609545,
+        "ece10": 0.30360521515609545,
+        "ece20": 0.3036052151560955,
+        "mean_confidence": 0.4236052151560955,
+        "median_confidence": 0.4298793927649183
+      },
+      "delta": {
+        "nll": 0.47784637403536134,
+        "ece15": 0.10139362162274093,
+        "ece10": 0.10139362162274093,
+        "ece20": 0.10139362162274101,
+        "brier": 0.07635280953520918,
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "apple",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 1,
+          "class_name": "banana",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 2,
+          "class_name": "bell_pepper",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 3,
+          "class_name": "carrot",
+          "precision": 0.07142857142857142,
+          "recall": 0.1,
+          "f1": 0.08333333333333333,
+          "support": 20
+        },
+        {
+          "class_id": 4,
+          "class_name": "cucumber",
+          "precision": 0.4444444444444444,
+          "recall": 0.2,
+          "f1": 0.27586206896551724,
+          "support": 20
+        },
+        {
+          "class_id": 5,
+          "class_name": "lemon",
+          "precision": 0.25,
+          "recall": 0.05,
+          "f1": 0.08333333333333333,
+          "support": 20
+        },
+        {
+          "class_id": 6,
+          "class_name": "onion",
+          "precision": 0.10344827586206896,
+          "recall": 0.75,
+          "f1": 0.18181818181818182,
+          "support": 20
+        },
+        {
+          "class_id": 7,
+          "class_name": "orange",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 8,
+          "class_name": "potato",
+          "precision": 0.14285714285714285,
+          "recall": 0.1,
+          "f1": 0.11764705882352941,
+          "support": 20
+        },
+        {
+          "class_id": 9,
+          "class_name": "tomato",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      ],
+      "confusion_matrix": {
+        "labels": [
+          "apple",
+          "banana",
+          "bell_pepper",
+          "carrot",
+          "cucumber",
+          "lemon",
+          "onion",
+          "orange",
+          "potato",
+          "tomato"
+        ],
+        "raw": [
+          [
+            0,
+            0,
+            0,
+            3,
+            1,
+            1,
+            14,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1,
+            1,
+            14,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            15,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            4,
+            0,
+            14,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1,
+            1,
+            14,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            15,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0,
+            1,
+            14,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            1,
+            0,
+            14,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            15,
+            0,
+            2,
+            0
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.05,
+            0.05,
+            0.7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.05,
+            0.05,
+            0.7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.05,
+            0.0,
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.75,
+            0.0,
+            0.15,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            0.2,
+            0.0,
+            0.7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.05,
+            0.05,
+            0.7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.75,
+            0.0,
+            0.1,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.2,
+            0.0,
+            0.05,
+            0.7,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.05,
+            0.0,
+            0.7,
+            0.0,
+            0.1,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.75,
+            0.0,
+            0.1,
+            0.0
+          ]
+        ]
+      },
+      "selective": {
+        "primary": {
+          "confidence_type": "uncalibrated_max_softmax (primary)",
+          "confidence_threshold": 0.33403430208152946,
+          "n_total": 200,
+          "n_accepted": 84,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.42,
+          "selective_accuracy": 0.13095238095238096,
+          "selective_risk": 0.8690476190476191,
+          "selective_gain": 0.010952380952380963,
+          "selective_macro_f1": 0.05060041407867495,
+          "full_coverage_accuracy": 0.12,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 11,
+            "banana": 6,
+            "bell_pepper": 5,
+            "carrot": 9,
+            "cucumber": 9,
+            "lemon": 6,
+            "onion": 10,
+            "orange": 6,
+            "potato": 11,
+            "tomato": 11
+          },
+          "aurc_prereg": 0.849693213006151,
+          "aurc_tie_aware_step": 0.8496932130061511
+        },
+        "secondary": {
+          "confidence_type": "temperature_scaled_max_softmax (secondary)",
+          "confidence_threshold": 0.43455496190537535,
+          "n_total": 200,
+          "n_accepted": 96,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.48,
+          "selective_accuracy": 0.14583333333333334,
+          "selective_risk": 0.8541666666666666,
+          "selective_gain": 0.025833333333333347,
+          "selective_macro_f1": 0.05738687689907203,
+          "full_coverage_accuracy": 0.12,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 9,
+            "banana": 8,
+            "bell_pepper": 7,
+            "carrot": 11,
+            "cucumber": 9,
+            "lemon": 6,
+            "onion": 12,
+            "orange": 9,
+            "potato": 12,
+            "tomato": 13
+          },
+          "aurc_prereg": 0.8514790571541035,
+          "aurc_tie_aware_step": 0.8514790571541035
+        }
+      },
+      "reliability": {
+        "bins": 15,
+        "baseline": [
+          {
+            "bin": 2,
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "n": 7,
+            "mean_confidence": 0.19032291979136295,
+            "accuracy": 0.0,
+            "abs_gap": 0.19032291979136295
+          },
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 47,
+            "mean_confidence": 0.23880528327730288,
+            "accuracy": 0.10638297872340426,
+            "abs_gap": 0.13242230455389864
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 62,
+            "mean_confidence": 0.30199726776267993,
+            "accuracy": 0.12903225806451613,
+            "abs_gap": 0.1729650096981638
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 54,
+            "mean_confidence": 0.3658444690431248,
+            "accuracy": 0.05555555555555555,
+            "abs_gap": 0.31028891348756926
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 21,
+            "mean_confidence": 0.4262894360178592,
+            "accuracy": 0.3333333333333333,
+            "abs_gap": 0.09295610268452587
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 8,
+            "mean_confidence": 0.4896323730908642,
+            "accuracy": 0.125,
+            "abs_gap": 0.3646323730908642
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 1,
+            "mean_confidence": 0.5376408833812789,
+            "accuracy": 0.0,
+            "abs_gap": 0.5376408833812789
+          }
+        ],
+        "calibrated": [
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 12,
+            "mean_confidence": 0.2320672343975069,
+            "accuracy": 0.16666666666666666,
+            "abs_gap": 0.06540056773084024
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 30,
+            "mean_confidence": 0.3035492237297476,
+            "accuracy": 0.06666666666666667,
+            "abs_gap": 0.23688255706308092
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 39,
+            "mean_confidence": 0.3637034196201508,
+            "accuracy": 0.10256410256410256,
+            "abs_gap": 0.2611393170560482
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 50,
+            "mean_confidence": 0.43915211534197135,
+            "accuracy": 0.1,
+            "abs_gap": 0.3391521153419713
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 41,
+            "mean_confidence": 0.49537224025673443,
+            "accuracy": 0.12195121951219512,
+            "abs_gap": 0.3734210207445393
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 21,
+            "mean_confidence": 0.5608279253436509,
+            "accuracy": 0.2857142857142857,
+            "abs_gap": 0.2751136396293652
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 4,
+            "mean_confidence": 0.6261823115445397,
+            "accuracy": 0.0,
+            "abs_gap": 0.6261823115445397
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 3,
+            "mean_confidence": 0.6984476151170685,
+            "accuracy": 0.0,
+            "abs_gap": 0.6984476151170685
+          }
+        ]
+      },
+      "invariants": {
+        "temperature_changes_argmax": false,
+        "accuracy_change": 0.0,
+        "macro_f1_change": 0.0
+      }
+    },
+    "scratchcnn_seed2": {
+      "n": 200,
+      "temperature": 0.7137512088061223,
+      "threshold_tau": 0.33515607535522657,
+      "baseline": {
+        "accuracy": 0.11,
+        "macro_precision": 0.06278217575304954,
+        "macro_recall": 0.11000000000000001,
+        "macro_f1": 0.058630271370587,
+        "weighted_f1": 0.05863027137058701,
+        "nll": 2.877082057717721,
+        "brier": 1.0186651373546451,
+        "ece15": 0.258658365680982,
+        "ece10": 0.25865836568098205,
+        "ece20": 0.258658365680982,
+        "mean_confidence": 0.36865836568098204,
+        "median_confidence": 0.34532678917104087
+      },
+      "calibrated": {
+        "accuracy": 0.11,
+        "macro_precision": 0.06278217575304954,
+        "macro_recall": 0.11000000000000001,
+        "macro_f1": 0.058630271370587,
+        "weighted_f1": 0.05863027137058701,
+        "nll": 3.3948992003928877,
+        "brier": 1.096598901741997,
+        "ece15": 0.34880800987691235,
+        "ece10": 0.3488080098769123,
+        "ece20": 0.3488080098769124,
+        "mean_confidence": 0.45880800987691245,
+        "median_confidence": 0.4451389082014564
+      },
+      "delta": {
+        "nll": 0.5178171426751668,
+        "ece15": 0.09014964419593036,
+        "ece10": 0.09014964419593025,
+        "ece20": 0.09014964419593041,
+        "brier": 0.07793376438735189,
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "apple",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 1,
+          "class_name": "banana",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 2,
+          "class_name": "bell_pepper",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 3,
+          "class_name": "carrot",
+          "precision": 0.08,
+          "recall": 0.1,
+          "f1": 0.08888888888888889,
+          "support": 20
+        },
+        {
+          "class_id": 4,
+          "class_name": "cucumber",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 5,
+          "class_name": "lemon",
+          "precision": 0.3333333333333333,
+          "recall": 0.1,
+          "f1": 0.15384615384615385,
+          "support": 20
+        },
+        {
+          "class_id": 6,
+          "class_name": "onion",
+          "precision": 0.10679611650485436,
+          "recall": 0.55,
+          "f1": 0.17886178861788618,
+          "support": 20
+        },
+        {
+          "class_id": 7,
+          "class_name": "orange",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 8,
+          "class_name": "potato",
+          "precision": 0.1076923076923077,
+          "recall": 0.35,
+          "f1": 0.16470588235294117,
+          "support": 20
+        },
+        {
+          "class_id": 9,
+          "class_name": "tomato",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      ],
+      "confusion_matrix": {
+        "labels": [
+          "apple",
+          "banana",
+          "bell_pepper",
+          "carrot",
+          "cucumber",
+          "lemon",
+          "onion",
+          "orange",
+          "potato",
+          "tomato"
+        ],
+        "raw": [
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            2,
+            9,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            9,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            12,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            10,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            12,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            0,
+            2,
+            8,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            11,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0,
+            1,
+            10,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            10,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            12,
+            0,
+            6,
+            0
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.1,
+            0.45,
+            0.0,
+            0.3,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.0,
+            0.05,
+            0.45,
+            0.0,
+            0.4,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.6,
+            0.0,
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.4,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.6,
+            0.0,
+            0.3,
+            0.0
+          ],
+          [
+            0.0,
+            0.05,
+            0.0,
+            0.1,
+            0.0,
+            0.1,
+            0.4,
+            0.0,
+            0.35,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.55,
+            0.0,
+            0.35,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.2,
+            0.0,
+            0.05,
+            0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.35,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.6,
+            0.0,
+            0.3,
+            0.0
+          ]
+        ]
+      },
+      "selective": {
+        "primary": {
+          "confidence_type": "uncalibrated_max_softmax (primary)",
+          "confidence_threshold": 0.33515607535522657,
+          "n_total": 200,
+          "n_accepted": 107,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.535,
+          "selective_accuracy": 0.1308411214953271,
+          "selective_risk": 0.8691588785046729,
+          "selective_gain": 0.02084112149532709,
+          "selective_macro_f1": 0.05514460511679644,
+          "full_coverage_accuracy": 0.11,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 10,
+            "banana": 10,
+            "bell_pepper": 10,
+            "carrot": 14,
+            "cucumber": 10,
+            "lemon": 7,
+            "onion": 13,
+            "orange": 8,
+            "potato": 12,
+            "tomato": 13
+          },
+          "aurc_prereg": 0.8661482653189515,
+          "aurc_tie_aware_step": 0.8661482653189517
+        },
+        "secondary": {
+          "confidence_type": "temperature_scaled_max_softmax (secondary)",
+          "confidence_threshold": 0.41155765477538553,
+          "n_total": 200,
+          "n_accepted": 123,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.615,
+          "selective_accuracy": 0.13008130081300814,
+          "selective_risk": 0.8699186991869918,
+          "selective_gain": 0.020081300813008143,
+          "selective_macro_f1": 0.05321883944834764,
+          "full_coverage_accuracy": 0.11,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 12,
+            "banana": 10,
+            "bell_pepper": 13,
+            "carrot": 16,
+            "cucumber": 12,
+            "lemon": 8,
+            "onion": 15,
+            "orange": 8,
+            "potato": 14,
+            "tomato": 15
+          },
+          "aurc_prereg": 0.8730920529480151,
+          "aurc_tie_aware_step": 0.8730920529480152
+        }
+      },
+      "reliability": {
+        "bins": 15,
+        "baseline": [
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 29,
+            "mean_confidence": 0.24972711205075845,
+            "accuracy": 0.06896551724137931,
+            "abs_gap": 0.18076159480937914
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 62,
+            "mean_confidence": 0.30301373066361775,
+            "accuracy": 0.0967741935483871,
+            "abs_gap": 0.20623953711523066
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 49,
+            "mean_confidence": 0.36653470543180594,
+            "accuracy": 0.12244897959183673,
+            "abs_gap": 0.2440857258399692
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 25,
+            "mean_confidence": 0.43670101411691936,
+            "accuracy": 0.16,
+            "abs_gap": 0.2767010141169194
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 16,
+            "mean_confidence": 0.5051536075751613,
+            "accuracy": 0.0625,
+            "abs_gap": 0.44265360757516126
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 17,
+            "mean_confidence": 0.559135347525422,
+            "accuracy": 0.11764705882352941,
+            "abs_gap": 0.4414882887018926
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 2,
+            "mean_confidence": 0.6186255186819419,
+            "accuracy": 0.5,
+            "abs_gap": 0.11862551868194193
+          }
+        ],
+        "calibrated": [
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 29,
+            "mean_confidence": 0.31099937847027215,
+            "accuracy": 0.06896551724137931,
+            "abs_gap": 0.24203386122889284
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 43,
+            "mean_confidence": 0.3695389105674848,
+            "accuracy": 0.09302325581395349,
+            "abs_gap": 0.2765156547535313
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 44,
+            "mean_confidence": 0.4371722574019344,
+            "accuracy": 0.06818181818181818,
+            "abs_gap": 0.3689904392201162
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 34,
+            "mean_confidence": 0.49413271991537977,
+            "accuracy": 0.20588235294117646,
+            "abs_gap": 0.2882503669742033
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 22,
+            "mean_confidence": 0.5653602617067229,
+            "accuracy": 0.09090909090909091,
+            "abs_gap": 0.474451170797632
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 22,
+            "mean_confidence": 0.6341832440127084,
+            "accuracy": 0.13636363636363635,
+            "abs_gap": 0.49781960764907207
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 3,
+            "mean_confidence": 0.7150511208780568,
+            "accuracy": 0.3333333333333333,
+            "abs_gap": 0.38171778754472346
+          },
+          {
+            "bin": 11,
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "n": 3,
+            "mean_confidence": 0.7604148513576842,
+            "accuracy": 0.0,
+            "abs_gap": 0.7604148513576842
+          }
+        ]
+      },
+      "invariants": {
+        "temperature_changes_argmax": false,
+        "accuracy_change": 0.0,
+        "macro_f1_change": 0.0
+      }
+    },
+    "resnet18_seed0": {
+      "n": 200,
+      "temperature": 0.653270272849104,
+      "threshold_tau": 0.8319458538875524,
+      "baseline": {
+        "accuracy": 0.51,
+        "macro_precision": 0.5765964298859035,
+        "macro_recall": 0.51,
+        "macro_f1": 0.4501876867094259,
+        "weighted_f1": 0.4501876867094258,
+        "nll": 1.3679891346512685,
+        "brier": 0.6355988677448581,
+        "ece15": 0.16987260148676198,
+        "ece10": 0.1614328250967531,
+        "ece20": 0.16906790422377957,
+        "mean_confidence": 0.6678733556769967,
+        "median_confidence": 0.6902041604829876
+      },
+      "calibrated": {
+        "accuracy": 0.51,
+        "macro_precision": 0.5765964298859035,
+        "macro_recall": 0.51,
+        "macro_f1": 0.4501876867094259,
+        "weighted_f1": 0.4501876867094258,
+        "nll": 1.6566124969846783,
+        "brier": 0.7191811564604259,
+        "ece15": 0.283130762827435,
+        "ece10": 0.28492791811571694,
+        "ece20": 0.2864247995923388,
+        "mean_confidence": 0.7930370442294179,
+        "median_confidence": 0.862731144758704
+      },
+      "delta": {
+        "nll": 0.2886233623334098,
+        "ece15": 0.11325816134067301,
+        "ece10": 0.12349509301896383,
+        "ece20": 0.11735689536855923,
+        "brier": 0.08358228871556783,
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "apple",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 1,
+          "class_name": "banana",
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285714,
+          "support": 20
+        },
+        {
+          "class_id": 2,
+          "class_name": "bell_pepper",
+          "precision": 0.5789473684210527,
+          "recall": 0.55,
+          "f1": 0.5641025641025641,
+          "support": 20
+        },
+        {
+          "class_id": 3,
+          "class_name": "carrot",
+          "precision": 0.5,
+          "recall": 0.05,
+          "f1": 0.09090909090909091,
+          "support": 20
+        },
+        {
+          "class_id": 4,
+          "class_name": "cucumber",
+          "precision": 0.38461538461538464,
+          "recall": 1.0,
+          "f1": 0.5555555555555556,
+          "support": 20
+        },
+        {
+          "class_id": 5,
+          "class_name": "lemon",
+          "precision": 0.36363636363636365,
+          "recall": 1.0,
+          "f1": 0.5333333333333333,
+          "support": 20
+        },
+        {
+          "class_id": 6,
+          "class_name": "onion",
+          "precision": 0.5769230769230769,
+          "recall": 0.75,
+          "f1": 0.6521739130434783,
+          "support": 20
+        },
+        {
+          "class_id": 7,
+          "class_name": "orange",
+          "precision": 0.7368421052631579,
+          "recall": 0.7,
+          "f1": 0.717948717948718,
+          "support": 20
+        },
+        {
+          "class_id": 8,
+          "class_name": "potato",
+          "precision": 0.625,
+          "recall": 0.5,
+          "f1": 0.5555555555555556,
+          "support": 20
+        },
+        {
+          "class_id": 9,
+          "class_name": "tomato",
+          "precision": 1.0,
+          "recall": 0.15,
+          "f1": 0.2608695652173913,
+          "support": 20
+        }
+      ],
+      "confusion_matrix": {
+        "labels": [
+          "apple",
+          "banana",
+          "bell_pepper",
+          "carrot",
+          "cucumber",
+          "lemon",
+          "onion",
+          "orange",
+          "potato",
+          "tomato"
+        ],
+        "raw": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            14,
+            5,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            8,
+            2,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            6,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            16,
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            15,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            1,
+            0,
+            0,
+            6,
+            5,
+            0,
+            3
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.7,
+            0.25,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.4,
+            0.1,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.55,
+            0.0,
+            0.3,
+            0.15,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            0.8,
+            0.05,
+            0.0,
+            0.0,
+            0.1,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05,
+            0.0,
+            0.0,
+            0.05,
+            0.75,
+            0.0,
+            0.15,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3,
+            0.0,
+            0.7,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.25,
+            0.05,
+            0.0,
+            0.0,
+            0.3,
+            0.25,
+            0.0,
+            0.15
+          ]
+        ]
+      },
+      "selective": {
+        "primary": {
+          "confidence_type": "uncalibrated_max_softmax (primary)",
+          "confidence_threshold": 0.8319458538875524,
+          "n_total": 200,
+          "n_accepted": 59,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.295,
+          "selective_accuracy": 0.7966101694915254,
+          "selective_risk": 0.2033898305084746,
+          "selective_gain": 0.2866101694915254,
+          "selective_macro_f1": 0.5829192350244983,
+          "full_coverage_accuracy": 0.51,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 5,
+            "banana": 4,
+            "bell_pepper": 4,
+            "carrot": 2,
+            "cucumber": 16,
+            "lemon": 16,
+            "onion": 4,
+            "orange": 7,
+            "potato": 1,
+            "tomato": 0
+          },
+          "aurc_prereg": 0.28839614323195617,
+          "aurc_tie_aware_step": 0.2883961432319562
+        },
+        "secondary": {
+          "confidence_type": "temperature_scaled_max_softmax (secondary)",
+          "confidence_threshold": 0.9518602113427826,
+          "n_total": 200,
+          "n_accepted": 65,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.325,
+          "selective_accuracy": 0.7538461538461538,
+          "selective_risk": 0.24615384615384617,
+          "selective_gain": 0.24384615384615382,
+          "selective_macro_f1": 0.5315165728580363,
+          "full_coverage_accuracy": 0.51,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 6,
+            "banana": 4,
+            "bell_pepper": 4,
+            "carrot": 3,
+            "cucumber": 17,
+            "lemon": 17,
+            "onion": 5,
+            "orange": 6,
+            "potato": 2,
+            "tomato": 1
+          },
+          "aurc_prereg": 0.28864197292278104,
+          "aurc_tie_aware_step": 0.2886419729227811
+        }
+      },
+      "reliability": {
+        "bins": 15,
+        "baseline": [
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 6,
+            "mean_confidence": 0.2393268786551602,
+            "accuracy": 0.16666666666666666,
+            "abs_gap": 0.07266021198849354
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 9,
+            "mean_confidence": 0.30762027905925104,
+            "accuracy": 0.2222222222222222,
+            "abs_gap": 0.08539805683702884
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 12,
+            "mean_confidence": 0.3622081650864402,
+            "accuracy": 0.4166666666666667,
+            "abs_gap": 0.05445850158022647
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 15,
+            "mean_confidence": 0.4302732294483714,
+            "accuracy": 0.3333333333333333,
+            "abs_gap": 0.09693989611503806
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 17,
+            "mean_confidence": 0.49929117380229,
+            "accuracy": 0.23529411764705882,
+            "abs_gap": 0.26399705615523117
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 17,
+            "mean_confidence": 0.5626051021159226,
+            "accuracy": 0.35294117647058826,
+            "abs_gap": 0.20966392564533437
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 20,
+            "mean_confidence": 0.6337176709151653,
+            "accuracy": 0.35,
+            "abs_gap": 0.2837176709151653
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 9,
+            "mean_confidence": 0.6996865372728668,
+            "accuracy": 0.6666666666666666,
+            "abs_gap": 0.03301987060620015
+          },
+          {
+            "bin": 11,
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "n": 24,
+            "mean_confidence": 0.7627227521622965,
+            "accuracy": 0.4583333333333333,
+            "abs_gap": 0.30438941882896314
+          },
+          {
+            "bin": 12,
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "n": 27,
+            "mean_confidence": 0.8348413814377685,
+            "accuracy": 0.6666666666666666,
+            "abs_gap": 0.1681747147711019
+          },
+          {
+            "bin": 13,
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "n": 27,
+            "mean_confidence": 0.8980044887445371,
+            "accuracy": 0.7407407407407407,
+            "abs_gap": 0.1572637480037964
+          },
+          {
+            "bin": 14,
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "n": 17,
+            "mean_confidence": 0.9678574963521297,
+            "accuracy": 1.0,
+            "abs_gap": 0.0321425036478703
+          }
+        ],
+        "calibrated": [
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 1,
+            "mean_confidence": 0.2564420113206186,
+            "accuracy": 0.0,
+            "abs_gap": 0.2564420113206186
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 5,
+            "mean_confidence": 0.30781128749912207,
+            "accuracy": 0.2,
+            "abs_gap": 0.10781128749912205
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 3,
+            "mean_confidence": 0.384993492001861,
+            "accuracy": 0.3333333333333333,
+            "abs_gap": 0.05166015866852769
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 10,
+            "mean_confidence": 0.42468425141061183,
+            "accuracy": 0.3,
+            "abs_gap": 0.12468425141061185
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 12,
+            "mean_confidence": 0.4992190116831911,
+            "accuracy": 0.5,
+            "abs_gap": 0.0007809883168088949
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 8,
+            "mean_confidence": 0.570257469876666,
+            "accuracy": 0.125,
+            "abs_gap": 0.44525746987666603
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 14,
+            "mean_confidence": 0.6365008412623904,
+            "accuracy": 0.21428571428571427,
+            "abs_gap": 0.42221512697667607
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 15,
+            "mean_confidence": 0.7049882625756855,
+            "accuracy": 0.3333333333333333,
+            "abs_gap": 0.37165492924235216
+          },
+          {
+            "bin": 11,
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "n": 17,
+            "mean_confidence": 0.7651367387214049,
+            "accuracy": 0.35294117647058826,
+            "abs_gap": 0.4121955622508166
+          },
+          {
+            "bin": 12,
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "n": 16,
+            "mean_confidence": 0.8391895033357053,
+            "accuracy": 0.4375,
+            "abs_gap": 0.4016895033357053
+          },
+          {
+            "bin": 13,
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "n": 24,
+            "mean_confidence": 0.9061867178381456,
+            "accuracy": 0.5416666666666666,
+            "abs_gap": 0.364520051171479
+          },
+          {
+            "bin": 14,
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "n": 75,
+            "mean_confidence": 0.975849679355795,
+            "accuracy": 0.7466666666666667,
+            "abs_gap": 0.22918301268912833
+          }
+        ]
+      },
+      "invariants": {
+        "temperature_changes_argmax": false,
+        "accuracy_change": 0.0,
+        "macro_f1_change": 0.0
+      }
+    },
+    "resnet18_seed1": {
+      "n": 200,
+      "temperature": 0.6032595109445771,
+      "threshold_tau": 0.7820319920512446,
+      "baseline": {
+        "accuracy": 0.475,
+        "macro_precision": 0.4099034538663022,
+        "macro_recall": 0.475,
+        "macro_f1": 0.39240550739438806,
+        "weighted_f1": 0.392405507394388,
+        "nll": 1.4050435022033563,
+        "brier": 0.6905594406770277,
+        "ece15": 0.22824108964241138,
+        "ece10": 0.22824108964241133,
+        "ece20": 0.22824108964241135,
+        "mean_confidence": 0.7032410896424114,
+        "median_confidence": 0.7218395548045986
+      },
+      "calibrated": {
+        "accuracy": 0.475,
+        "macro_precision": 0.4099034538663022,
+        "macro_recall": 0.475,
+        "macro_f1": 0.39240550739438806,
+        "weighted_f1": 0.392405507394388,
+        "nll": 1.8687543495197798,
+        "brier": 0.7998437098083658,
+        "ece15": 0.3555358880000855,
+        "ece10": 0.3555358880000855,
+        "ece20": 0.3555358880000854,
+        "mean_confidence": 0.8305358880000856,
+        "median_confidence": 0.9127820590524376
+      },
+      "delta": {
+        "nll": 0.46371084731642354,
+        "ece15": 0.12729479835767413,
+        "ece10": 0.12729479835767418,
+        "ece20": 0.12729479835767404,
+        "brier": 0.10928426913133815,
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "apple",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 1,
+          "class_name": "banana",
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285714,
+          "support": 20
+        },
+        {
+          "class_id": 2,
+          "class_name": "bell_pepper",
+          "precision": 0.5882352941176471,
+          "recall": 0.5,
+          "f1": 0.5405405405405406,
+          "support": 20
+        },
+        {
+          "class_id": 3,
+          "class_name": "carrot",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 4,
+          "class_name": "cucumber",
+          "precision": 0.39215686274509803,
+          "recall": 1.0,
+          "f1": 0.5633802816901409,
+          "support": 20
+        },
+        {
+          "class_id": 5,
+          "class_name": "lemon",
+          "precision": 0.36363636363636365,
+          "recall": 1.0,
+          "f1": 0.5333333333333333,
+          "support": 20
+        },
+        {
+          "class_id": 6,
+          "class_name": "onion",
+          "precision": 0.4594594594594595,
+          "recall": 0.85,
+          "f1": 0.5964912280701754,
+          "support": 20
+        },
+        {
+          "class_id": 7,
+          "class_name": "orange",
+          "precision": 0.7692307692307693,
+          "recall": 0.5,
+          "f1": 0.6060606060606061,
+          "support": 20
+        },
+        {
+          "class_id": 8,
+          "class_name": "potato",
+          "precision": 0.5263157894736842,
+          "recall": 0.5,
+          "f1": 0.5128205128205128,
+          "support": 20
+        },
+        {
+          "class_id": 9,
+          "class_name": "tomato",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      ],
+      "confusion_matrix": {
+        "labels": [
+          "apple",
+          "banana",
+          "bell_pepper",
+          "carrot",
+          "cucumber",
+          "lemon",
+          "onion",
+          "orange",
+          "potato",
+          "tomato"
+        ],
+        "raw": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            8,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            11,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            6,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            13,
+            1,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            17,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            9,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            11,
+            2,
+            0,
+            0
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.55,
+            0.4,
+            0.05,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4,
+            0.0,
+            0.0,
+            0.55,
+            0.05,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.3,
+            0.15,
+            0.05,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.65,
+            0.05,
+            0.0,
+            0.0,
+            0.3,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.85,
+            0.0,
+            0.15,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            0.45,
+            0.0,
+            0.0,
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.35,
+            0.0,
+            0.0,
+            0.0,
+            0.55,
+            0.1,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "selective": {
+        "primary": {
+          "confidence_type": "uncalibrated_max_softmax (primary)",
+          "confidence_threshold": 0.7820319920512446,
+          "n_total": 200,
+          "n_accepted": 84,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.42,
+          "selective_accuracy": 0.6785714285714286,
+          "selective_risk": 0.3214285714285714,
+          "selective_gain": 0.20357142857142863,
+          "selective_macro_f1": 0.45301320528211286,
+          "full_coverage_accuracy": 0.475,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 6,
+            "banana": 9,
+            "bell_pepper": 6,
+            "carrot": 5,
+            "cucumber": 19,
+            "lemon": 19,
+            "onion": 9,
+            "orange": 6,
+            "potato": 4,
+            "tomato": 1
+          },
+          "aurc_prereg": 0.3299574167890231,
+          "aurc_tie_aware_step": 0.3299574167890234
+        },
+        "secondary": {
+          "confidence_type": "temperature_scaled_max_softmax (secondary)",
+          "confidence_threshold": 0.9407524516811585,
+          "n_total": 200,
+          "n_accepted": 89,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.445,
+          "selective_accuracy": 0.651685393258427,
+          "selective_risk": 0.348314606741573,
+          "selective_gain": 0.17668539325842703,
+          "selective_macro_f1": 0.4314828308945956,
+          "full_coverage_accuracy": 0.475,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 7,
+            "banana": 10,
+            "bell_pepper": 8,
+            "carrot": 5,
+            "cucumber": 19,
+            "lemon": 19,
+            "onion": 8,
+            "orange": 6,
+            "potato": 5,
+            "tomato": 2
+          },
+          "aurc_prereg": 0.32780270766572245,
+          "aurc_tie_aware_step": 0.3278027076657225
+        }
+      },
+      "reliability": {
+        "bins": 15,
+        "baseline": [
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 3,
+            "mean_confidence": 0.2518908453251543,
+            "accuracy": 0.0,
+            "abs_gap": 0.2518908453251543
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 8,
+            "mean_confidence": 0.29677931959142567,
+            "accuracy": 0.125,
+            "abs_gap": 0.17177931959142567
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 9,
+            "mean_confidence": 0.3563751221568517,
+            "accuracy": 0.1111111111111111,
+            "abs_gap": 0.24526401104574058
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 15,
+            "mean_confidence": 0.44200496903736036,
+            "accuracy": 0.26666666666666666,
+            "abs_gap": 0.1753383023706937
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 19,
+            "mean_confidence": 0.49531661190750303,
+            "accuracy": 0.3684210526315789,
+            "abs_gap": 0.1268955592759241
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 19,
+            "mean_confidence": 0.5718458380955947,
+            "accuracy": 0.3684210526315789,
+            "abs_gap": 0.20342478546401582
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 10,
+            "mean_confidence": 0.6401358983777473,
+            "accuracy": 0.1,
+            "abs_gap": 0.5401358983777473
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 20,
+            "mean_confidence": 0.7024554802209378,
+            "accuracy": 0.45,
+            "abs_gap": 0.25245548022093783
+          },
+          {
+            "bin": 11,
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "n": 17,
+            "mean_confidence": 0.763752169334789,
+            "accuracy": 0.6470588235294118,
+            "abs_gap": 0.11669334580537716
+          },
+          {
+            "bin": 12,
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "n": 14,
+            "mean_confidence": 0.8425868502762077,
+            "accuracy": 0.5714285714285714,
+            "abs_gap": 0.2711582788476363
+          },
+          {
+            "bin": 13,
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "n": 23,
+            "mean_confidence": 0.9002260043404805,
+            "accuracy": 0.5652173913043478,
+            "abs_gap": 0.3350086130361327
+          },
+          {
+            "bin": 14,
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "n": 43,
+            "mean_confidence": 0.9643977716316017,
+            "accuracy": 0.7674418604651163,
+            "abs_gap": 0.19695591116648536
+          }
+        ],
+        "calibrated": [
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 2,
+            "mean_confidence": 0.3202347343939561,
+            "accuracy": 0.0,
+            "abs_gap": 0.3202347343939561
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 3,
+            "mean_confidence": 0.37047391661014833,
+            "accuracy": 0.0,
+            "abs_gap": 0.37047391661014833
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 9,
+            "mean_confidence": 0.43202505139287284,
+            "accuracy": 0.1111111111111111,
+            "abs_gap": 0.32091394028176173
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 5,
+            "mean_confidence": 0.5077421263452577,
+            "accuracy": 0.2,
+            "abs_gap": 0.3077421263452577
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 11,
+            "mean_confidence": 0.5621932715727179,
+            "accuracy": 0.36363636363636365,
+            "abs_gap": 0.19855690793635428
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 18,
+            "mean_confidence": 0.6422479503974059,
+            "accuracy": 0.2777777777777778,
+            "abs_gap": 0.3644701726196281
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 12,
+            "mean_confidence": 0.6988718648780607,
+            "accuracy": 0.5,
+            "abs_gap": 0.19887186487806074
+          },
+          {
+            "bin": 11,
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "n": 10,
+            "mean_confidence": 0.7707543279965782,
+            "accuracy": 0.1,
+            "abs_gap": 0.6707543279965782
+          },
+          {
+            "bin": 12,
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "n": 12,
+            "mean_confidence": 0.8345811130806552,
+            "accuracy": 0.3333333333333333,
+            "abs_gap": 0.5012477797473218
+          },
+          {
+            "bin": 13,
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "n": 26,
+            "mean_confidence": 0.9028978377210184,
+            "accuracy": 0.5384615384615384,
+            "abs_gap": 0.36443629925947996
+          },
+          {
+            "bin": 14,
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "n": 92,
+            "mean_confidence": 0.9847765043094189,
+            "accuracy": 0.6413043478260869,
+            "abs_gap": 0.34347215648333196
+          }
+        ]
+      },
+      "invariants": {
+        "temperature_changes_argmax": false,
+        "accuracy_change": 0.0,
+        "macro_f1_change": 0.0
+      }
+    },
+    "resnet18_seed2": {
+      "n": 200,
+      "temperature": 0.738270073748601,
+      "threshold_tau": 0.8193350491570327,
+      "baseline": {
+        "accuracy": 0.495,
+        "macro_precision": 0.5082598688971669,
+        "macro_recall": 0.495,
+        "macro_f1": 0.4230930290922682,
+        "weighted_f1": 0.4230930290922682,
+        "nll": 1.366381640498612,
+        "brier": 0.649216664829452,
+        "ece15": 0.1842873651517815,
+        "ece10": 0.18428736515178157,
+        "ece20": 0.18896798505601525,
+        "mean_confidence": 0.6792873651517815,
+        "median_confidence": 0.718028360980999
+      },
+      "calibrated": {
+        "accuracy": 0.495,
+        "macro_precision": 0.5082598688971669,
+        "macro_recall": 0.495,
+        "macro_f1": 0.4230930290922682,
+        "weighted_f1": 0.4230930290922682,
+        "nll": 1.5557985877346294,
+        "brier": 0.7021513972051945,
+        "ece15": 0.27088179335623186,
+        "ece10": 0.2708817933562319,
+        "ece20": 0.2708817933562319,
+        "mean_confidence": 0.7658817933562319,
+        "median_confidence": 0.8452059812884897
+      },
+      "delta": {
+        "nll": 0.18941694723601743,
+        "ece15": 0.08659442820445035,
+        "ece10": 0.08659442820445035,
+        "ece20": 0.08191380830021666,
+        "brier": 0.05293473237574253,
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "apple",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 1,
+          "class_name": "banana",
+          "precision": 1.0,
+          "recall": 0.35,
+          "f1": 0.5185185185185185,
+          "support": 20
+        },
+        {
+          "class_id": 2,
+          "class_name": "bell_pepper",
+          "precision": 0.625,
+          "recall": 0.5,
+          "f1": 0.5555555555555556,
+          "support": 20
+        },
+        {
+          "class_id": 3,
+          "class_name": "carrot",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        {
+          "class_id": 4,
+          "class_name": "cucumber",
+          "precision": 0.425531914893617,
+          "recall": 1.0,
+          "f1": 0.5970149253731343,
+          "support": 20
+        },
+        {
+          "class_id": 5,
+          "class_name": "lemon",
+          "precision": 0.40816326530612246,
+          "recall": 1.0,
+          "f1": 0.5797101449275363,
+          "support": 20
+        },
+        {
+          "class_id": 6,
+          "class_name": "onion",
+          "precision": 0.5416666666666666,
+          "recall": 0.65,
+          "f1": 0.5909090909090909,
+          "support": 20
+        },
+        {
+          "class_id": 7,
+          "class_name": "orange",
+          "precision": 0.6875,
+          "recall": 0.55,
+          "f1": 0.6111111111111112,
+          "support": 20
+        },
+        {
+          "class_id": 8,
+          "class_name": "potato",
+          "precision": 0.39473684210526316,
+          "recall": 0.75,
+          "f1": 0.5172413793103449,
+          "support": 20
+        },
+        {
+          "class_id": 9,
+          "class_name": "tomato",
+          "precision": 1.0,
+          "recall": 0.15,
+          "f1": 0.2608695652173913,
+          "support": 20
+        }
+      ],
+      "confusion_matrix": {
+        "labels": [
+          "apple",
+          "banana",
+          "bell_pepper",
+          "carrot",
+          "cucumber",
+          "lemon",
+          "onion",
+          "orange",
+          "potato",
+          "tomato"
+        ],
+        "raw": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            3,
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            7,
+            1,
+            0,
+            11,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            6,
+            3,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            13,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            8,
+            3,
+            2,
+            3
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.55,
+            0.15,
+            0.1,
+            0.2,
+            0.0
+          ],
+          [
+            0.0,
+            0.35,
+            0.05,
+            0.0,
+            0.55,
+            0.05,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.3,
+            0.15,
+            0.0,
+            0.0,
+            0.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05,
+            0.0,
+            0.0,
+            0.0,
+            0.65,
+            0.0,
+            0.3,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.45,
+            0.0,
+            0.55,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.75,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.2,
+            0.0,
+            0.0,
+            0.0,
+            0.4,
+            0.15,
+            0.1,
+            0.15
+          ]
+        ]
+      },
+      "selective": {
+        "primary": {
+          "confidence_type": "uncalibrated_max_softmax (primary)",
+          "confidence_threshold": 0.8193350491570327,
+          "n_total": 200,
+          "n_accepted": 69,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.345,
+          "selective_accuracy": 0.7246376811594203,
+          "selective_risk": 0.2753623188405797,
+          "selective_gain": 0.2296376811594203,
+          "selective_macro_f1": 0.5198186316607369,
+          "full_coverage_accuracy": 0.495,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 3,
+            "banana": 7,
+            "bell_pepper": 5,
+            "carrot": 4,
+            "cucumber": 14,
+            "lemon": 18,
+            "onion": 5,
+            "orange": 9,
+            "potato": 4,
+            "tomato": 0
+          },
+          "aurc_prereg": 0.3027588916658469,
+          "aurc_tie_aware_step": 0.3027588916658469
+        },
+        "secondary": {
+          "confidence_type": "temperature_scaled_max_softmax (secondary)",
+          "confidence_threshold": 0.9189140814516373,
+          "n_total": 200,
+          "n_accepted": 71,
+          "n_ties_at_threshold": 0,
+          "actual_coverage": 0.355,
+          "selective_accuracy": 0.7183098591549296,
+          "selective_risk": 0.2816901408450704,
+          "selective_gain": 0.22330985915492962,
+          "selective_macro_f1": 0.5159173126614987,
+          "full_coverage_accuracy": 0.495,
+          "inclusion_rule": "accept if confidence >= tau (ties accepted)",
+          "accepted_per_class": {
+            "apple": 3,
+            "banana": 8,
+            "bell_pepper": 5,
+            "carrot": 5,
+            "cucumber": 16,
+            "lemon": 18,
+            "onion": 4,
+            "orange": 8,
+            "potato": 4,
+            "tomato": 0
+          },
+          "aurc_prereg": 0.301410297844692,
+          "aurc_tie_aware_step": 0.30141029784469187
+        }
+      },
+      "reliability": {
+        "bins": 15,
+        "baseline": [
+          {
+            "bin": 2,
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "n": 2,
+            "mean_confidence": 0.17964213957325958,
+            "accuracy": 0.0,
+            "abs_gap": 0.17964213957325958
+          },
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 3,
+            "mean_confidence": 0.25161185223963556,
+            "accuracy": 0.0,
+            "abs_gap": 0.25161185223963556
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 5,
+            "mean_confidence": 0.3115574958654004,
+            "accuracy": 0.2,
+            "abs_gap": 0.11155749586540037
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 23,
+            "mean_confidence": 0.36786039389488856,
+            "accuracy": 0.21739130434782608,
+            "abs_gap": 0.15046908954706248
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 11,
+            "mean_confidence": 0.43578090842759,
+            "accuracy": 0.09090909090909091,
+            "abs_gap": 0.34487181751849905
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 17,
+            "mean_confidence": 0.502557944695104,
+            "accuracy": 0.23529411764705882,
+            "abs_gap": 0.26726382704804513
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 13,
+            "mean_confidence": 0.5677960634061949,
+            "accuracy": 0.46153846153846156,
+            "abs_gap": 0.10625760186773336
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 19,
+            "mean_confidence": 0.6307456370857231,
+            "accuracy": 0.42105263157894735,
+            "abs_gap": 0.20969300550677572
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 9,
+            "mean_confidence": 0.6997611253287244,
+            "accuracy": 0.6666666666666666,
+            "abs_gap": 0.033094458662057735
+          },
+          {
+            "bin": 11,
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "n": 22,
+            "mean_confidence": 0.7594973463532733,
+            "accuracy": 0.7272727272727273,
+            "abs_gap": 0.03222461908054597
+          },
+          {
+            "bin": 12,
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "n": 22,
+            "mean_confidence": 0.8291884577207385,
+            "accuracy": 0.5454545454545454,
+            "abs_gap": 0.28373391226619304
+          },
+          {
+            "bin": 13,
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "n": 24,
+            "mean_confidence": 0.9040020726845025,
+            "accuracy": 0.5833333333333334,
+            "abs_gap": 0.32066873935116913
+          },
+          {
+            "bin": 14,
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "n": 30,
+            "mean_confidence": 0.9692399370712358,
+            "accuracy": 0.8666666666666667,
+            "abs_gap": 0.1025732704045691
+          }
+        ],
+        "calibrated": [
+          {
+            "bin": 2,
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "n": 1,
+            "mean_confidence": 0.19929447342027706,
+            "accuracy": 0.0,
+            "abs_gap": 0.19929447342027706
+          },
+          {
+            "bin": 3,
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "n": 1,
+            "mean_confidence": 0.20854618806367248,
+            "accuracy": 0.0,
+            "abs_gap": 0.20854618806367248
+          },
+          {
+            "bin": 4,
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "n": 3,
+            "mean_confidence": 0.3046252159690957,
+            "accuracy": 0.0,
+            "abs_gap": 0.3046252159690957
+          },
+          {
+            "bin": 5,
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "n": 5,
+            "mean_confidence": 0.3752802084033268,
+            "accuracy": 0.2,
+            "abs_gap": 0.1752802084033268
+          },
+          {
+            "bin": 6,
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "n": 17,
+            "mean_confidence": 0.4290133234838362,
+            "accuracy": 0.29411764705882354,
+            "abs_gap": 0.13489567642501266
+          },
+          {
+            "bin": 7,
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "n": 12,
+            "mean_confidence": 0.4967840369169069,
+            "accuracy": 0.08333333333333333,
+            "abs_gap": 0.4134507035835736
+          },
+          {
+            "bin": 8,
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "n": 10,
+            "mean_confidence": 0.567969111155488,
+            "accuracy": 0.1,
+            "abs_gap": 0.467969111155488
+          },
+          {
+            "bin": 9,
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "n": 15,
+            "mean_confidence": 0.6271619886677663,
+            "accuracy": 0.3333333333333333,
+            "abs_gap": 0.293828655334433
+          },
+          {
+            "bin": 10,
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "n": 11,
+            "mean_confidence": 0.6884851525799556,
+            "accuracy": 0.2727272727272727,
+            "abs_gap": 0.41575787985268287
+          },
+          {
+            "bin": 11,
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "n": 19,
+            "mean_confidence": 0.7641332501705658,
+            "accuracy": 0.5789473684210527,
+            "abs_gap": 0.18518588174951311
+          },
+          {
+            "bin": 12,
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "n": 15,
+            "mean_confidence": 0.8452938407401862,
+            "accuracy": 0.6,
+            "abs_gap": 0.24529384074018623
+          },
+          {
+            "bin": 13,
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "n": 28,
+            "mean_confidence": 0.9043229083661101,
+            "accuracy": 0.6428571428571429,
+            "abs_gap": 0.26146576550896716
+          },
+          {
+            "bin": 14,
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "n": 63,
+            "mean_confidence": 0.976891554905792,
+            "accuracy": 0.7142857142857143,
+            "abs_gap": 0.26260584062007775
+          }
+        ]
+      },
+      "invariants": {
+        "temperature_changes_argmax": false,
+        "accuracy_change": 0.0,
+        "macro_f1_change": 0.0
+      }
+    }
+  },
+  "hypotheses": {
+    "hypotheses": {
+      "H1": {
+        "hypothesis": "H1",
+        "method": "independent bootstrap over validation and phone (not paired)",
+        "n_validation": 229,
+        "n_phone": 200,
+        "n_boot": 10000,
+        "seed": 2026,
+        "resampling": "photo",
+        "cluster_info": null,
+        "models": {
+          "scratchcnn": {
+            "estimand": "seed-averaged domain drop MacroF1_validation - MacroF1_phone",
+            "domain_drop": 0.5622662809484856,
+            "ci_low": 0.49432335525014576,
+            "ci_high": 0.6198513046439236,
+            "classification": "supported",
+            "per_seed": [
+              {
+                "run_id": "scratchcnn_seed0",
+                "macro_f1_validation": 0.6338214646987759,
+                "macro_f1_phone": 0.061807734210910556,
+                "domain_drop": 0.5720137304878653,
+                "ci_low": 0.4981920776041042,
+                "ci_high": 0.636198314304541,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.628531177853334,
+                "mean_phone_macro_f1_bootstrap": 0.06066507381808554
+              },
+              {
+                "run_id": "scratchcnn_seed1",
+                "macro_f1_validation": 0.6003192979019755,
+                "macro_f1_phone": 0.07419939762738952,
+                "domain_drop": 0.526119900274586,
+                "ci_low": 0.4498961446106637,
+                "ci_high": 0.594216660348324,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.5946441869370225,
+                "mean_phone_macro_f1_bootstrap": 0.07271435351048006
+              },
+              {
+                "run_id": "scratchcnn_seed2",
+                "macro_f1_validation": 0.6472954834535923,
+                "macro_f1_phone": 0.058630271370587,
+                "domain_drop": 0.5886652120830054,
+                "ci_low": 0.5139785415263907,
+                "ci_high": 0.6509321663468565,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.6415427803329998,
+                "mean_phone_macro_f1_bootstrap": 0.05771322458126278
+              }
+            ],
+            "seed_summary": {
+              "mean": 0.5622662809484856,
+              "sd": 0.03239195249896441,
+              "min": 0.526119900274586,
+              "max": 0.5886652120830054,
+              "n_seeds_positive": 3
+            }
+          },
+          "resnet18": {
+            "estimand": "seed-averaged domain drop MacroF1_validation - MacroF1_phone",
+            "domain_drop": 0.5199802638233305,
+            "ci_low": 0.46526522439451984,
+            "ci_high": 0.5827333734087939,
+            "classification": "supported",
+            "per_seed": [
+              {
+                "run_id": "resnet18_seed0",
+                "macro_f1_validation": 0.9442428559793301,
+                "macro_f1_phone": 0.4501876867094259,
+                "domain_drop": 0.4940551692699042,
+                "ci_low": 0.42916443205920496,
+                "ci_high": 0.5667777671986968,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.9431590397044293,
+                "mean_phone_macro_f1_bootstrap": 0.4451494073208456
+              },
+              {
+                "run_id": "resnet18_seed1",
+                "macro_f1_validation": 0.9421938411210824,
+                "macro_f1_phone": 0.39240550739438806,
+                "domain_drop": 0.5497883337266943,
+                "ci_low": 0.4922848135835669,
+                "ci_high": 0.6128022285109888,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.9410930435394004,
+                "mean_phone_macro_f1_bootstrap": 0.3881726935218328
+              },
+              {
+                "run_id": "resnet18_seed2",
+                "macro_f1_validation": 0.9391903175656612,
+                "macro_f1_phone": 0.4230930290922682,
+                "domain_drop": 0.516097288473393,
+                "ci_low": 0.45229769467321934,
+                "ci_high": 0.5878488526413868,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.9379897856973166,
+                "mean_phone_macro_f1_bootstrap": 0.4181141757425198
+              }
+            ],
+            "seed_summary": {
+              "mean": 0.5199802638233305,
+              "sd": 0.02806874646770087,
+              "min": 0.4940551692699042,
+              "max": 0.5497883337266943,
+              "n_seeds_positive": 3
+            }
+          }
+        },
+        "h1_overall": "fully supported",
+        "decision_rule": "Supported for model m if D_bar_m > 0 and CI lower > 0; contrary if CI upper < 0; inconclusive if CI includes 0. H1 fully supported if both models supported, partially supported if exactly one, not supported otherwise."
+      },
+      "H2": {
+        "hypothesis": "H2",
+        "method": "paired bootstrap over phone photos (same indices for both models and all seeds)",
+        "model_a": "resnet18",
+        "model_b": "scratchcnn",
+        "estimand": "seed-averaged phone MacroF1(resnet18) - MacroF1(scratchcnn)",
+        "n_phone": 200,
+        "n_boot": 10000,
+        "seed": 2026,
+        "resampling": "photo",
+        "cluster_info": null,
+        "delta": 0.357016273329065,
+        "ci_low": 0.2942929307836267,
+        "ci_high": 0.41156277210181247,
+        "classification": "supported",
+        "per_seed": [
+          {
+            "pair_index": 0,
+            "run_a": "resnet18_seed0",
+            "run_b": "scratchcnn_seed0",
+            "macro_f1_a": 0.4501876867094259,
+            "macro_f1_b": 0.061807734210910556,
+            "delta": 0.3883799524985153,
+            "ci_low": 0.31466780706769687,
+            "ci_high": 0.45461482597032243,
+            "classification": "supported"
+          },
+          {
+            "pair_index": 1,
+            "run_a": "resnet18_seed1",
+            "run_b": "scratchcnn_seed1",
+            "macro_f1_a": 0.39240550739438806,
+            "macro_f1_b": 0.07419939762738952,
+            "delta": 0.31820610976699854,
+            "ci_low": 0.2514837557636381,
+            "ci_high": 0.37692349298108424,
+            "classification": "supported"
+          },
+          {
+            "pair_index": 2,
+            "run_a": "resnet18_seed2",
+            "run_b": "scratchcnn_seed2",
+            "macro_f1_a": 0.4230930290922682,
+            "macro_f1_b": 0.058630271370587,
+            "delta": 0.3644627577216812,
+            "ci_low": 0.294033960502094,
+            "ci_high": 0.42515386116602993,
+            "classification": "supported"
+          }
+        ],
+        "seed_heterogeneity": {
+          "n_seeds_positive": 3,
+          "n_seeds_negative": 0,
+          "sign_agreement_all_positive": true,
+          "sign_agreement_all_negative": false,
+          "n_per_seed_ci_low_positive": 3,
+          "mean": 0.357016273329065,
+          "sd": 0.03567463592363655,
+          "min": 0.31820610976699854,
+          "max": 0.3883799524985153,
+          "note": "secondary, descriptive; does not change the primary decision rule"
+        },
+        "decision_rule": "Supported if delta_bar > 0 and CI lower > 0; contrary evidence if CI upper < 0; inconclusive if CI includes 0. Primary verdict comes solely from the seed-averaged paired bootstrap.",
+        "accuracy_difference_secondary": {
+          "delta": 0.37666666666666665,
+          "ci_low": 0.3016666666666667,
+          "ci_high": 0.45,
+          "classification": "supported",
+          "note": "secondary, descriptive"
+        },
+        "per_class_f1_difference_secondary": {
+          "note": "secondary, descriptive; seed-averaged paired bootstrap",
+          "classes": [
+            {
+              "class_id": 0,
+              "class_name": "apple",
+              "f1_difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0
+            },
+            {
+              "class_id": 1,
+              "class_name": "banana",
+              "f1_difference": 0.5537918871252204,
+              "ci_low": 0.3238095238095238,
+              "ci_high": 0.7395916447387034
+            },
+            {
+              "class_id": 2,
+              "class_name": "bell_pepper",
+              "f1_difference": 0.5533995533995534,
+              "ci_low": 0.34125056647303587,
+              "ci_high": 0.721171037108537
+            },
+            {
+              "class_id": 3,
+              "class_name": "carrot",
+              "f1_difference": -0.0543152614581186,
+              "ci_low": -0.18653198653198655,
+              "ci_high": 0.0625
+            },
+            {
+              "class_id": 4,
+              "class_name": "cucumber",
+              "f1_difference": 0.4800295645511045,
+              "ci_low": 0.3181552091535703,
+              "ci_high": 0.6229181586164463
+            },
+            {
+              "class_id": 5,
+              "class_name": "lemon",
+              "f1_difference": 0.41639910813823855,
+              "ci_low": 0.19400986412540563,
+              "ci_high": 0.5939283857958891
+            },
+            {
+              "class_id": 6,
+              "class_name": "onion",
+              "f1_difference": 0.42545420533901884,
+              "ci_low": 0.2753781514374661,
+              "ci_high": 0.5559999597962832
+            },
+            {
+              "class_id": 7,
+              "class_name": "orange",
+              "f1_difference": 0.6450401450401451,
+              "ci_low": 0.45378346748128534,
+              "ci_high": 0.7851324291341307
+            },
+            {
+              "class_id": 8,
+              "class_name": "potato",
+              "f1_difference": 0.3764504876772272,
+              "ci_low": 0.163634799081825,
+              "ci_high": 0.5658952960003417
+            },
+            {
+              "class_id": 9,
+              "class_name": "tomato",
+              "f1_difference": 0.17391304347826086,
+              "ci_low": 0.0,
+              "ci_high": 0.3333333333333333
+            }
+          ]
+        }
+      },
+      "H3b": {
+        "per_run": {
+          "scratchcnn_seed0": {
+            "hypothesis": "H3b",
+            "method": "paired bootstrap over phone photos, frozen T* held fixed",
+            "n": 200,
+            "n_boot": 10000,
+            "seed": 2026,
+            "n_bins": 15,
+            "temperature": 0.6729226280003385,
+            "nll": {
+              "delta_point": 0.440335476062973,
+              "ci_low": 0.36954689479100233,
+              "ci_high": 0.5123254920884184,
+              "classification": "worsened"
+            },
+            "ece": {
+              "delta_point": 0.1039662607830451,
+              "ci_low": 0.08560665367932327,
+              "ci_high": 0.1142680331383136,
+              "classification": "worsened",
+              "n_bins": 15
+            },
+            "brier": {
+              "delta_point": 0.08507573546645507,
+              "ci_low": 0.07131075590947016,
+              "ci_high": 0.09818285581513357,
+              "classification": "worsened"
+            },
+            "accuracy": {
+              "delta_point": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "classification": "no detectable change",
+              "unchanged_by_construction": true
+            },
+            "decision_rule": "For NLL/ECE/Brier (lower is better): improved if CI upper < 0; worsened if CI lower > 0; no detectable change if CI includes 0. Descriptive; T* is fixed before seeing test data."
+          },
+          "scratchcnn_seed1": {
+            "hypothesis": "H3b",
+            "method": "paired bootstrap over phone photos, frozen T* held fixed",
+            "n": 200,
+            "n_boot": 10000,
+            "seed": 2026,
+            "n_bins": 15,
+            "temperature": 0.6700061488959363,
+            "nll": {
+              "delta_point": 0.4778463740353607,
+              "ci_low": 0.3987283491936718,
+              "ci_high": 0.5580896801360188,
+              "classification": "worsened"
+            },
+            "ece": {
+              "delta_point": 0.10139362162274093,
+              "ci_low": 0.07778461266509078,
+              "ci_high": 0.12012302475302566,
+              "classification": "worsened",
+              "n_bins": 15
+            },
+            "brier": {
+              "delta_point": 0.07635280953520908,
+              "ci_low": 0.06297337528160338,
+              "ci_high": 0.0891087048933397,
+              "classification": "worsened"
+            },
+            "accuracy": {
+              "delta_point": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "classification": "no detectable change",
+              "unchanged_by_construction": true
+            },
+            "decision_rule": "For NLL/ECE/Brier (lower is better): improved if CI upper < 0; worsened if CI lower > 0; no detectable change if CI includes 0. Descriptive; T* is fixed before seeing test data."
+          },
+          "scratchcnn_seed2": {
+            "hypothesis": "H3b",
+            "method": "paired bootstrap over phone photos, frozen T* held fixed",
+            "n": 200,
+            "n_boot": 10000,
+            "seed": 2026,
+            "n_bins": 15,
+            "temperature": 0.7137512088061223,
+            "nll": {
+              "delta_point": 0.5178171426751668,
+              "ci_low": 0.4360434149112554,
+              "ci_high": 0.5983632269997035,
+              "classification": "worsened"
+            },
+            "ece": {
+              "delta_point": 0.09014964419593036,
+              "ci_low": 0.07976383726166505,
+              "ci_high": 0.0943815804505762,
+              "classification": "worsened",
+              "n_bins": 15
+            },
+            "brier": {
+              "delta_point": 0.07793376438735194,
+              "ci_low": 0.06664439105413254,
+              "ci_high": 0.08872587042866462,
+              "classification": "worsened"
+            },
+            "accuracy": {
+              "delta_point": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "classification": "no detectable change",
+              "unchanged_by_construction": true
+            },
+            "decision_rule": "For NLL/ECE/Brier (lower is better): improved if CI upper < 0; worsened if CI lower > 0; no detectable change if CI includes 0. Descriptive; T* is fixed before seeing test data."
+          },
+          "resnet18_seed0": {
+            "hypothesis": "H3b",
+            "method": "paired bootstrap over phone photos, frozen T* held fixed",
+            "n": 200,
+            "n_boot": 10000,
+            "seed": 2026,
+            "n_bins": 15,
+            "temperature": 0.653270272849104,
+            "nll": {
+              "delta_point": 0.28862336233340996,
+              "ci_low": 0.19807467842616894,
+              "ci_high": 0.3838333863654652,
+              "classification": "worsened"
+            },
+            "ece": {
+              "delta_point": 0.11325816134067301,
+              "ci_low": 0.07992316186914199,
+              "ci_high": 0.13587134856746622,
+              "classification": "worsened",
+              "n_bins": 15
+            },
+            "brier": {
+              "delta_point": 0.08358228871556779,
+              "ci_low": 0.06039554933202612,
+              "ci_high": 0.10729519272848191,
+              "classification": "worsened"
+            },
+            "accuracy": {
+              "delta_point": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "classification": "no detectable change",
+              "unchanged_by_construction": true
+            },
+            "decision_rule": "For NLL/ECE/Brier (lower is better): improved if CI upper < 0; worsened if CI lower > 0; no detectable change if CI includes 0. Descriptive; T* is fixed before seeing test data."
+          },
+          "resnet18_seed1": {
+            "hypothesis": "H3b",
+            "method": "paired bootstrap over phone photos, frozen T* held fixed",
+            "n": 200,
+            "n_boot": 10000,
+            "seed": 2026,
+            "n_bins": 15,
+            "temperature": 0.6032595109445771,
+            "nll": {
+              "delta_point": 0.4637108473164233,
+              "ci_low": 0.34554407373176055,
+              "ci_high": 0.5878666019961883,
+              "classification": "worsened"
+            },
+            "ece": {
+              "delta_point": 0.12729479835767413,
+              "ci_low": 0.09968086302621657,
+              "ci_high": 0.140533043176971,
+              "classification": "worsened",
+              "n_bins": 15
+            },
+            "brier": {
+              "delta_point": 0.10928426913133822,
+              "ci_low": 0.08332455889737984,
+              "ci_high": 0.13603718169200912,
+              "classification": "worsened"
+            },
+            "accuracy": {
+              "delta_point": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "classification": "no detectable change",
+              "unchanged_by_construction": true
+            },
+            "decision_rule": "For NLL/ECE/Brier (lower is better): improved if CI upper < 0; worsened if CI lower > 0; no detectable change if CI includes 0. Descriptive; T* is fixed before seeing test data."
+          },
+          "resnet18_seed2": {
+            "hypothesis": "H3b",
+            "method": "paired bootstrap over phone photos, frozen T* held fixed",
+            "n": 200,
+            "n_boot": 10000,
+            "seed": 2026,
+            "n_bins": 15,
+            "temperature": 0.738270073748601,
+            "nll": {
+              "delta_point": 0.18941694723601774,
+              "ci_low": 0.12834512277251414,
+              "ci_high": 0.25445485522504147,
+              "classification": "worsened"
+            },
+            "ece": {
+              "delta_point": 0.08659442820445035,
+              "ci_low": 0.043284176857415764,
+              "ci_high": 0.09436844324198011,
+              "classification": "worsened",
+              "n_bins": 15
+            },
+            "brier": {
+              "delta_point": 0.05293473237574255,
+              "ci_low": 0.037421219937519935,
+              "ci_high": 0.06942648960437577,
+              "classification": "worsened"
+            },
+            "accuracy": {
+              "delta_point": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "classification": "no detectable change",
+              "unchanged_by_construction": true
+            },
+            "decision_rule": "For NLL/ECE/Brier (lower is better): improved if CI upper < 0; worsened if CI lower > 0; no detectable change if CI includes 0. Descriptive; T* is fixed before seeing test data."
+          }
+        },
+        "by_model": {
+          "scratchcnn": {
+            "nll": {
+              "mean_delta": 0.4786663309245001,
+              "sd_delta": 0.038747340711664593,
+              "classifications": {
+                "scratchcnn_seed0": "worsened",
+                "scratchcnn_seed1": "worsened",
+                "scratchcnn_seed2": "worsened"
+              }
+            },
+            "ece": {
+              "mean_delta": 0.09850317553390546,
+              "sd_delta": 0.00734783862255982,
+              "classifications": {
+                "scratchcnn_seed0": "worsened",
+                "scratchcnn_seed1": "worsened",
+                "scratchcnn_seed2": "worsened"
+              }
+            },
+            "brier": {
+              "mean_delta": 0.07978743646300536,
+              "sd_delta": 0.004647519157953399,
+              "classifications": {
+                "scratchcnn_seed0": "worsened",
+                "scratchcnn_seed1": "worsened",
+                "scratchcnn_seed2": "worsened"
+              }
+            },
+            "accuracy": {
+              "mean_delta": 0.0,
+              "sd_delta": 0.0,
+              "classifications": {
+                "scratchcnn_seed0": "no detectable change",
+                "scratchcnn_seed1": "no detectable change",
+                "scratchcnn_seed2": "no detectable change"
+              }
+            }
+          },
+          "resnet18": {
+            "nll": {
+              "mean_delta": 0.3139170522952837,
+              "sd_delta": 0.13888525468618124,
+              "classifications": {
+                "resnet18_seed0": "worsened",
+                "resnet18_seed1": "worsened",
+                "resnet18_seed2": "worsened"
+              }
+            },
+            "ece": {
+              "mean_delta": 0.10904912930093251,
+              "sd_delta": 0.020674065775411206,
+              "classifications": {
+                "resnet18_seed0": "worsened",
+                "resnet18_seed1": "worsened",
+                "resnet18_seed2": "worsened"
+              }
+            },
+            "brier": {
+              "mean_delta": 0.08193376340754953,
+              "sd_delta": 0.028210916325262094,
+              "classifications": {
+                "resnet18_seed0": "worsened",
+                "resnet18_seed1": "worsened",
+                "resnet18_seed2": "worsened"
+              }
+            },
+            "accuracy": {
+              "mean_delta": 0.0,
+              "sd_delta": 0.0,
+              "classifications": {
+                "resnet18_seed0": "no detectable change",
+                "resnet18_seed1": "no detectable change",
+                "resnet18_seed2": "no detectable change"
+              }
+            }
+          }
+        }
+      },
+      "H4": {
+        "primary": {
+          "hypothesis": "H4",
+          "method": "paired bootstrap over phone photos (same indices for all models and seeds), tau frozen",
+          "confidence_type": "uncalibrated_max_softmax (primary)",
+          "n_phone": 200,
+          "n_boot": 10000,
+          "seed": 2026,
+          "resampling": "photo",
+          "cluster_info": null,
+          "boundary_convention": "SA = 0 when the resample accepted set is empty; no iteration is dropped",
+          "degeneracy_rule": "not estimable / inconclusive at tau if B0 >= 1% of iterations for any seed of the model or observed coverage is 0 for any seed",
+          "decision_rule": "Supported if seed-averaged delta_SA > 0 and CI lower > 0; contrary if CI upper < 0; inconclusive if CI includes 0; degeneracy rule overrides.",
+          "models": {
+            "scratchcnn": {
+              "estimand": "seed-averaged selective gain SA(tau) - full-coverage accuracy",
+              "delta_sa": 0.02794550440013208,
+              "ci_low": -0.007512330238490034,
+              "ci_high": 0.06532101690572574,
+              "classification": "inconclusive",
+              "coverage_per_seed": {
+                "scratchcnn_seed0": 0.465,
+                "scratchcnn_seed1": 0.42,
+                "scratchcnn_seed2": 0.535
+              },
+              "coverage_mean": 0.47333333333333333,
+              "per_seed": [
+                {
+                  "run_id": "scratchcnn_seed0",
+                  "tau": 0.33247424103387635,
+                  "n_accepted": 93,
+                  "coverage": 0.465,
+                  "selective_accuracy": 0.17204301075268819,
+                  "full_coverage_accuracy": 0.12,
+                  "delta_sa": 0.05204301075268819,
+                  "ci_low": 0.003910646284408664,
+                  "ci_high": 0.10272777222777218,
+                  "classification": "supported",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "scratchcnn_seed1",
+                  "tau": 0.33403430208152946,
+                  "n_accepted": 84,
+                  "coverage": 0.42,
+                  "selective_accuracy": 0.13095238095238096,
+                  "full_coverage_accuracy": 0.12,
+                  "delta_sa": 0.010952380952380963,
+                  "ci_low": -0.04166666666666667,
+                  "ci_high": 0.0641897226173542,
+                  "classification": "inconclusive",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "scratchcnn_seed2",
+                  "tau": 0.33515607535522657,
+                  "n_accepted": 107,
+                  "coverage": 0.535,
+                  "selective_accuracy": 0.1308411214953271,
+                  "full_coverage_accuracy": 0.11,
+                  "delta_sa": 0.02084112149532709,
+                  "ci_low": -0.01909260832625318,
+                  "ci_high": 0.061470588235294124,
+                  "classification": "inconclusive",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                }
+              ],
+              "B0_any_seed_iterations": 0,
+              "B0_any_seed_fraction": 0.0,
+              "degeneracy": {
+                "triggered": false,
+                "observed_coverage_zero": false,
+                "any_seed_B0_fraction_ge_threshold": false,
+                "threshold_fraction": 0.01
+              }
+            },
+            "resnet18": {
+              "estimand": "seed-averaged selective gain SA(tau) - full-coverage accuracy",
+              "delta_sa": 0.23993975974079143,
+              "ci_low": 0.16692989680616604,
+              "ci_high": 0.314168156615113,
+              "classification": "supported",
+              "coverage_per_seed": {
+                "resnet18_seed0": 0.295,
+                "resnet18_seed1": 0.42,
+                "resnet18_seed2": 0.345
+              },
+              "coverage_mean": 0.35333333333333333,
+              "per_seed": [
+                {
+                  "run_id": "resnet18_seed0",
+                  "tau": 0.8319458538875524,
+                  "n_accepted": 59,
+                  "coverage": 0.295,
+                  "selective_accuracy": 0.7966101694915254,
+                  "full_coverage_accuracy": 0.51,
+                  "delta_sa": 0.2866101694915254,
+                  "ci_low": 0.18796337772397093,
+                  "ci_high": 0.3829283381712627,
+                  "classification": "supported",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "resnet18_seed1",
+                  "tau": 0.7820319920512446,
+                  "n_accepted": 84,
+                  "coverage": 0.42,
+                  "selective_accuracy": 0.6785714285714286,
+                  "full_coverage_accuracy": 0.475,
+                  "delta_sa": 0.20357142857142863,
+                  "ci_low": 0.12620613590263685,
+                  "ci_high": 0.28500649350649343,
+                  "classification": "supported",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "resnet18_seed2",
+                  "tau": 0.8193350491570327,
+                  "n_accepted": 69,
+                  "coverage": 0.345,
+                  "selective_accuracy": 0.7246376811594203,
+                  "full_coverage_accuracy": 0.495,
+                  "delta_sa": 0.2296376811594203,
+                  "ci_low": 0.1394169057686499,
+                  "ci_high": 0.3224600409836065,
+                  "classification": "supported",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                }
+              ],
+              "B0_any_seed_iterations": 0,
+              "B0_any_seed_fraction": 0.0,
+              "degeneracy": {
+                "triggered": false,
+                "observed_coverage_zero": false,
+                "any_seed_B0_fraction_ge_threshold": false,
+                "threshold_fraction": 0.01
+              }
+            }
+          }
+        },
+        "secondary": {
+          "hypothesis": "H4",
+          "method": "paired bootstrap over phone photos (same indices for all models and seeds), tau frozen",
+          "confidence_type": "temperature_scaled_max_softmax (secondary)",
+          "n_phone": 200,
+          "n_boot": 10000,
+          "seed": 2026,
+          "resampling": "photo",
+          "cluster_info": null,
+          "boundary_convention": "SA = 0 when the resample accepted set is empty; no iteration is dropped",
+          "degeneracy_rule": "not estimable / inconclusive at tau if B0 >= 1% of iterations for any seed of the model or observed coverage is 0 for any seed",
+          "decision_rule": "Supported if seed-averaged delta_SA > 0 and CI lower > 0; contrary if CI upper < 0; inconclusive if CI includes 0; degeneracy rule overrides.",
+          "models": {
+            "scratchcnn": {
+              "estimand": "seed-averaged selective gain SA(tau) - full-coverage accuracy",
+              "delta_sa": 0.02100380277996329,
+              "ci_low": -0.007443218992725123,
+              "ci_high": 0.05058684795709753,
+              "classification": "inconclusive",
+              "coverage_per_seed": {
+                "scratchcnn_seed0": 0.62,
+                "scratchcnn_seed1": 0.48,
+                "scratchcnn_seed2": 0.615
+              },
+              "coverage_mean": 0.5716666666666667,
+              "per_seed": [
+                {
+                  "run_id": "scratchcnn_seed0",
+                  "tau": 0.422075882467843,
+                  "n_accepted": 124,
+                  "coverage": 0.62,
+                  "selective_accuracy": 0.13709677419354838,
+                  "full_coverage_accuracy": 0.12,
+                  "delta_sa": 0.01709677419354838,
+                  "ci_low": -0.017182330827067663,
+                  "ci_high": 0.05037898647520451,
+                  "classification": "inconclusive",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "scratchcnn_seed1",
+                  "tau": 0.43455496190537535,
+                  "n_accepted": 96,
+                  "coverage": 0.48,
+                  "selective_accuracy": 0.14583333333333334,
+                  "full_coverage_accuracy": 0.12,
+                  "delta_sa": 0.025833333333333347,
+                  "ci_low": -0.020834696261682238,
+                  "ci_high": 0.0730453616013775,
+                  "classification": "inconclusive",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "scratchcnn_seed2",
+                  "tau": 0.41155765477538553,
+                  "n_accepted": 123,
+                  "coverage": 0.615,
+                  "selective_accuracy": 0.13008130081300814,
+                  "full_coverage_accuracy": 0.11,
+                  "delta_sa": 0.020081300813008143,
+                  "ci_low": -0.013032786885245909,
+                  "ci_high": 0.05259508547008542,
+                  "classification": "inconclusive",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                }
+              ],
+              "B0_any_seed_iterations": 0,
+              "B0_any_seed_fraction": 0.0,
+              "degeneracy": {
+                "triggered": false,
+                "observed_coverage_zero": false,
+                "any_seed_B0_fraction_ge_threshold": false,
+                "threshold_fraction": 0.01
+              }
+            },
+            "resnet18": {
+              "estimand": "seed-averaged selective gain SA(tau) - full-coverage accuracy",
+              "delta_sa": 0.2146138020865035,
+              "ci_low": 0.14658575446810734,
+              "ci_high": 0.2841519835121644,
+              "classification": "supported",
+              "coverage_per_seed": {
+                "resnet18_seed0": 0.325,
+                "resnet18_seed1": 0.445,
+                "resnet18_seed2": 0.355
+              },
+              "coverage_mean": 0.375,
+              "per_seed": [
+                {
+                  "run_id": "resnet18_seed0",
+                  "tau": 0.9518602113427826,
+                  "n_accepted": 65,
+                  "coverage": 0.325,
+                  "selective_accuracy": 0.7538461538461538,
+                  "full_coverage_accuracy": 0.51,
+                  "delta_sa": 0.24384615384615382,
+                  "ci_low": 0.14833333333333332,
+                  "ci_high": 0.33643131868131865,
+                  "classification": "supported",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "resnet18_seed1",
+                  "tau": 0.9407524516811585,
+                  "n_accepted": 89,
+                  "coverage": 0.445,
+                  "selective_accuracy": 0.651685393258427,
+                  "full_coverage_accuracy": 0.475,
+                  "delta_sa": 0.17668539325842703,
+                  "ci_low": 0.10102040816326524,
+                  "ci_high": 0.2555620155038759,
+                  "classification": "supported",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                },
+                {
+                  "run_id": "resnet18_seed2",
+                  "tau": 0.9189140814516373,
+                  "n_accepted": 71,
+                  "coverage": 0.355,
+                  "selective_accuracy": 0.7183098591549296,
+                  "full_coverage_accuracy": 0.495,
+                  "delta_sa": 0.22330985915492962,
+                  "ci_low": 0.1323716770048737,
+                  "ci_high": 0.31538492063492063,
+                  "classification": "supported",
+                  "B0": 0,
+                  "B0_fraction": 0.0,
+                  "observed_coverage_zero": false,
+                  "boundary_dominated_seed": false
+                }
+              ],
+              "B0_any_seed_iterations": 0,
+              "B0_any_seed_fraction": 0.0,
+              "degeneracy": {
+                "triggered": false,
+                "observed_coverage_zero": false,
+                "any_seed_B0_fraction_ge_threshold": false,
+                "threshold_fraction": 0.01
+              }
+            }
+          }
+        }
+      }
+    },
+    "sensitivity_specimen_cluster": {
+      "H1": {
+        "hypothesis": "H1",
+        "method": "independent bootstrap over validation and phone (not paired)",
+        "n_validation": 229,
+        "n_phone": 200,
+        "n_boot": 10000,
+        "seed": 2026,
+        "resampling": "specimen_cluster",
+        "cluster_info": {
+          "n_clusters": 50,
+          "cluster_size": 4,
+          "n_photos": 200
+        },
+        "models": {
+          "scratchcnn": {
+            "estimand": "seed-averaged domain drop MacroF1_validation - MacroF1_phone",
+            "domain_drop": 0.5622662809484856,
+            "ci_low": 0.49584902808124387,
+            "ci_high": 0.6210598637435885,
+            "classification": "supported",
+            "per_seed": [
+              {
+                "run_id": "scratchcnn_seed0",
+                "macro_f1_validation": 0.6338214646987759,
+                "macro_f1_phone": 0.061807734210910556,
+                "domain_drop": 0.5720137304878653,
+                "ci_low": 0.5005089352122473,
+                "ci_high": 0.6369765717530936,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.628531177853334,
+                "mean_phone_macro_f1_bootstrap": 0.059256485153566726
+              },
+              {
+                "run_id": "scratchcnn_seed1",
+                "macro_f1_validation": 0.6003192979019755,
+                "macro_f1_phone": 0.07419939762738952,
+                "domain_drop": 0.526119900274586,
+                "ci_low": 0.45320845937320314,
+                "ci_high": 0.594365481964887,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.5946441869370225,
+                "mean_phone_macro_f1_bootstrap": 0.070966440210102
+              },
+              {
+                "run_id": "scratchcnn_seed2",
+                "macro_f1_validation": 0.6472954834535923,
+                "macro_f1_phone": 0.058630271370587,
+                "domain_drop": 0.5886652120830054,
+                "ci_low": 0.5148719725791358,
+                "ci_high": 0.6522256329728575,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.6415427803329998,
+                "mean_phone_macro_f1_bootstrap": 0.05622928724318951
+              }
+            ],
+            "seed_summary": {
+              "mean": 0.5622662809484856,
+              "sd": 0.03239195249896441,
+              "min": 0.526119900274586,
+              "max": 0.5886652120830054,
+              "n_seeds_positive": 3
+            }
+          },
+          "resnet18": {
+            "estimand": "seed-averaged domain drop MacroF1_validation - MacroF1_phone",
+            "domain_drop": 0.5199802638233305,
+            "ci_low": 0.45808430197766237,
+            "ci_high": 0.6120290328063562,
+            "classification": "supported",
+            "per_seed": [
+              {
+                "run_id": "resnet18_seed0",
+                "macro_f1_validation": 0.9442428559793301,
+                "macro_f1_phone": 0.4501876867094259,
+                "domain_drop": 0.4940551692699042,
+                "ci_low": 0.4251196253570413,
+                "ci_high": 0.5912819959381432,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.9431590397044293,
+                "mean_phone_macro_f1_bootstrap": 0.43430145606514126
+              },
+              {
+                "run_id": "resnet18_seed1",
+                "macro_f1_validation": 0.9421938411210824,
+                "macro_f1_phone": 0.39240550739438806,
+                "domain_drop": 0.5497883337266943,
+                "ci_low": 0.48712517408179035,
+                "ci_high": 0.6378027725697986,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.9410930435394004,
+                "mean_phone_macro_f1_bootstrap": 0.37920190902786893
+              },
+              {
+                "run_id": "resnet18_seed2",
+                "macro_f1_validation": 0.9391903175656612,
+                "macro_f1_phone": 0.4230930290922682,
+                "domain_drop": 0.516097288473393,
+                "ci_low": 0.4444296196268202,
+                "ci_high": 0.6196211393525861,
+                "classification": "supported",
+                "mean_validation_macro_f1_bootstrap": 0.9379897856973166,
+                "mean_phone_macro_f1_bootstrap": 0.40626171935931
+              }
+            ],
+            "seed_summary": {
+              "mean": 0.5199802638233305,
+              "sd": 0.02806874646770087,
+              "min": 0.4940551692699042,
+              "max": 0.5497883337266943,
+              "n_seeds_positive": 3
+            }
+          }
+        },
+        "h1_overall": "fully supported",
+        "decision_rule": "Supported for model m if D_bar_m > 0 and CI lower > 0; contrary if CI upper < 0; inconclusive if CI includes 0. H1 fully supported if both models supported, partially supported if exactly one, not supported otherwise."
+      },
+      "H2": {
+        "hypothesis": "H2",
+        "method": "paired bootstrap over phone photos (same indices for both models and all seeds)",
+        "model_a": "resnet18",
+        "model_b": "scratchcnn",
+        "estimand": "seed-averaged phone MacroF1(resnet18) - MacroF1(scratchcnn)",
+        "n_phone": 200,
+        "n_boot": 10000,
+        "seed": 2026,
+        "resampling": "specimen_cluster",
+        "cluster_info": {
+          "n_clusters": 50,
+          "cluster_size": 4,
+          "n_photos": 200
+        },
+        "delta": 0.357016273329065,
+        "ci_low": 0.270808717662631,
+        "ci_high": 0.41680031139589324,
+        "classification": "supported",
+        "per_seed": [
+          {
+            "pair_index": 0,
+            "run_a": "resnet18_seed0",
+            "run_b": "scratchcnn_seed0",
+            "macro_f1_a": 0.4501876867094259,
+            "macro_f1_b": 0.061807734210910556,
+            "delta": 0.3883799524985153,
+            "ci_low": 0.29326739197619195,
+            "ci_high": 0.45835307546968745,
+            "classification": "supported"
+          },
+          {
+            "pair_index": 1,
+            "run_a": "resnet18_seed1",
+            "run_b": "scratchcnn_seed1",
+            "macro_f1_a": 0.39240550739438806,
+            "macro_f1_b": 0.07419939762738952,
+            "delta": 0.31820610976699854,
+            "ci_low": 0.238207469024919,
+            "ci_high": 0.3742439841517335,
+            "classification": "supported"
+          },
+          {
+            "pair_index": 2,
+            "run_a": "resnet18_seed2",
+            "run_b": "scratchcnn_seed2",
+            "macro_f1_a": 0.4230930290922682,
+            "macro_f1_b": 0.058630271370587,
+            "delta": 0.3644627577216812,
+            "ci_low": 0.26606679626677227,
+            "ci_high": 0.43219652353109816,
+            "classification": "supported"
+          }
+        ],
+        "seed_heterogeneity": {
+          "n_seeds_positive": 3,
+          "n_seeds_negative": 0,
+          "sign_agreement_all_positive": true,
+          "sign_agreement_all_negative": false,
+          "n_per_seed_ci_low_positive": 3,
+          "mean": 0.357016273329065,
+          "sd": 0.03567463592363655,
+          "min": 0.31820610976699854,
+          "max": 0.3883799524985153,
+          "note": "secondary, descriptive; does not change the primary decision rule"
+        },
+        "decision_rule": "Supported if delta_bar > 0 and CI lower > 0; contrary evidence if CI upper < 0; inconclusive if CI includes 0. Primary verdict comes solely from the seed-averaged paired bootstrap.",
+        "accuracy_difference_secondary": {
+          "delta": 0.37666666666666665,
+          "ci_low": 0.26833333333333337,
+          "ci_high": 0.4850416666666661,
+          "classification": "supported",
+          "note": "secondary, descriptive"
+        },
+        "per_class_f1_difference_secondary": {
+          "note": "secondary, descriptive; seed-averaged paired bootstrap",
+          "classes": [
+            {
+              "class_id": 0,
+              "class_name": "apple",
+              "f1_difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0
+            },
+            {
+              "class_id": 1,
+              "class_name": "banana",
+              "f1_difference": 0.5537918871252204,
+              "ci_low": 0.317948717948718,
+              "ci_high": 0.7692307692307693
+            },
+            {
+              "class_id": 2,
+              "class_name": "bell_pepper",
+              "f1_difference": 0.5533995533995534,
+              "ci_low": 0.15990337766808355,
+              "ci_high": 0.7687755727981289
+            },
+            {
+              "class_id": 3,
+              "class_name": "carrot",
+              "f1_difference": -0.0543152614581186,
+              "ci_low": -0.16923658352229778,
+              "ci_high": 0.07407407407407407
+            },
+            {
+              "class_id": 4,
+              "class_name": "cucumber",
+              "f1_difference": 0.4800295645511045,
+              "ci_low": 0.15950052337149112,
+              "ci_high": 0.6844442493623167
+            },
+            {
+              "class_id": 5,
+              "class_name": "lemon",
+              "f1_difference": 0.41639910813823855,
+              "ci_low": 0.09351360392526287,
+              "ci_high": 0.6372412655789952
+            },
+            {
+              "class_id": 6,
+              "class_name": "onion",
+              "f1_difference": 0.42545420533901884,
+              "ci_low": 0.21424343529282733,
+              "ci_high": 0.5807936188250589
+            },
+            {
+              "class_id": 7,
+              "class_name": "orange",
+              "f1_difference": 0.6450401450401451,
+              "ci_low": 0.41111111111111115,
+              "ci_high": 0.7667371095550791
+            },
+            {
+              "class_id": 8,
+              "class_name": "potato",
+              "f1_difference": 0.3764504876772272,
+              "ci_low": 0.1690447616624234,
+              "ci_high": 0.532024236069061
+            },
+            {
+              "class_id": 9,
+              "class_name": "tomato",
+              "f1_difference": 0.17391304347826086,
+              "ci_low": 0.0,
+              "ci_high": 0.3636363636363636
+            }
+          ]
+        }
+      },
+      "H4_primary": {
+        "hypothesis": "H4",
+        "method": "paired bootstrap over phone photos (same indices for all models and seeds), tau frozen",
+        "confidence_type": "uncalibrated_max_softmax (primary)",
+        "n_phone": 200,
+        "n_boot": 10000,
+        "seed": 2026,
+        "resampling": "specimen_cluster",
+        "cluster_info": {
+          "n_clusters": 50,
+          "cluster_size": 4,
+          "n_photos": 200
+        },
+        "boundary_convention": "SA = 0 when the resample accepted set is empty; no iteration is dropped",
+        "degeneracy_rule": "not estimable / inconclusive at tau if B0 >= 1% of iterations for any seed of the model or observed coverage is 0 for any seed",
+        "decision_rule": "Supported if seed-averaged delta_SA > 0 and CI lower > 0; contrary if CI upper < 0; inconclusive if CI includes 0; degeneracy rule overrides.",
+        "models": {
+          "scratchcnn": {
+            "estimand": "seed-averaged selective gain SA(tau) - full-coverage accuracy",
+            "delta_sa": 0.02794550440013208,
+            "ci_low": -0.0035867971913980247,
+            "ci_high": 0.06300332102537982,
+            "classification": "inconclusive",
+            "coverage_per_seed": {
+              "scratchcnn_seed0": 0.465,
+              "scratchcnn_seed1": 0.42,
+              "scratchcnn_seed2": 0.535
+            },
+            "coverage_mean": 0.47333333333333333,
+            "per_seed": [
+              {
+                "run_id": "scratchcnn_seed0",
+                "tau": 0.33247424103387635,
+                "n_accepted": 93,
+                "coverage": 0.465,
+                "selective_accuracy": 0.17204301075268819,
+                "full_coverage_accuracy": 0.12,
+                "delta_sa": 0.05204301075268819,
+                "ci_low": -0.001523169336384438,
+                "ci_high": 0.11244331395348833,
+                "classification": "inconclusive",
+                "B0": 0,
+                "B0_fraction": 0.0,
+                "observed_coverage_zero": false,
+                "boundary_dominated_seed": false
+              },
+              {
+                "run_id": "scratchcnn_seed1",
+                "tau": 0.33403430208152946,
+                "n_accepted": 84,
+                "coverage": 0.42,
+                "selective_accuracy": 0.13095238095238096,
+                "full_coverage_accuracy": 0.12,
+                "delta_sa": 0.010952380952380963,
+                "ci_low": -0.030668143160878816,
+                "ci_high": 0.0572222222222222,
+                "classification": "inconclusive",
+                "B0": 0,
+                "B0_fraction": 0.0,
+                "observed_coverage_zero": false,
+                "boundary_dominated_seed": false
+              },
+              {
+                "run_id": "scratchcnn_seed2",
+                "tau": 0.33515607535522657,
+                "n_accepted": 107,
+                "coverage": 0.535,
+                "selective_accuracy": 0.1308411214953271,
+                "full_coverage_accuracy": 0.11,
+                "delta_sa": 0.02084112149532709,
+                "ci_low": -0.01599009900990099,
+                "ci_high": 0.05638020494469746,
+                "classification": "inconclusive",
+                "B0": 0,
+                "B0_fraction": 0.0,
+                "observed_coverage_zero": false,
+                "boundary_dominated_seed": false
+              }
+            ],
+            "B0_any_seed_iterations": 0,
+            "B0_any_seed_fraction": 0.0,
+            "degeneracy": {
+              "triggered": false,
+              "observed_coverage_zero": false,
+              "any_seed_B0_fraction_ge_threshold": false,
+              "threshold_fraction": 0.01
+            }
+          },
+          "resnet18": {
+            "estimand": "seed-averaged selective gain SA(tau) - full-coverage accuracy",
+            "delta_sa": 0.23993975974079143,
+            "ci_low": 0.14996051651156983,
+            "ci_high": 0.3189213405764596,
+            "classification": "supported",
+            "coverage_per_seed": {
+              "resnet18_seed0": 0.295,
+              "resnet18_seed1": 0.42,
+              "resnet18_seed2": 0.345
+            },
+            "coverage_mean": 0.35333333333333333,
+            "per_seed": [
+              {
+                "run_id": "resnet18_seed0",
+                "tau": 0.8319458538875524,
+                "n_accepted": 59,
+                "coverage": 0.295,
+                "selective_accuracy": 0.7966101694915254,
+                "full_coverage_accuracy": 0.51,
+                "delta_sa": 0.2866101694915254,
+                "ci_low": 0.1899926470588235,
+                "ci_high": 0.3744102465331279,
+                "classification": "supported",
+                "B0": 0,
+                "B0_fraction": 0.0,
+                "observed_coverage_zero": false,
+                "boundary_dominated_seed": false
+              },
+              {
+                "run_id": "resnet18_seed1",
+                "tau": 0.7820319920512446,
+                "n_accepted": 84,
+                "coverage": 0.42,
+                "selective_accuracy": 0.6785714285714286,
+                "full_coverage_accuracy": 0.475,
+                "delta_sa": 0.20357142857142863,
+                "ci_low": 0.09535858247806041,
+                "ci_high": 0.29732665238678085,
+                "classification": "supported",
+                "B0": 0,
+                "B0_fraction": 0.0,
+                "observed_coverage_zero": false,
+                "boundary_dominated_seed": false
+              },
+              {
+                "run_id": "resnet18_seed2",
+                "tau": 0.8193350491570327,
+                "n_accepted": 69,
+                "coverage": 0.345,
+                "selective_accuracy": 0.7246376811594203,
+                "full_coverage_accuracy": 0.495,
+                "delta_sa": 0.2296376811594203,
+                "ci_low": 0.127903013582343,
+                "ci_high": 0.32467234914544824,
+                "classification": "supported",
+                "B0": 0,
+                "B0_fraction": 0.0,
+                "observed_coverage_zero": false,
+                "boundary_dominated_seed": false
+              }
+            ],
+            "B0_any_seed_iterations": 0,
+            "B0_any_seed_fraction": 0.0,
+            "degeneracy": {
+              "triggered": false,
+              "observed_coverage_zero": false,
+              "any_seed_B0_fraction_ge_threshold": false,
+              "threshold_fraction": 0.01
+            }
+          }
+        }
+      },
+      "note": "secondary sensitivity only; photo-level bootstrap remains primary"
+    }
+  },
+  "last_epoch_sensitivity": {
+    "validation_history_check": {
+      "scratchcnn_seed0": {
+        "val_macro_f1": 0.6338214646987759,
+        "history_epoch5_val_macro_f1": 0.6338214646987759,
+        "abs_diff_history": 0.0,
+        "matches_history_epoch5": true,
+        "weights_identical_to_best": true
+      },
+      "scratchcnn_seed1": {
+        "val_macro_f1": 0.6003192979019755,
+        "history_epoch5_val_macro_f1": 0.6003192979019755,
+        "abs_diff_history": 0.0,
+        "matches_history_epoch5": true,
+        "weights_identical_to_best": true
+      },
+      "scratchcnn_seed2": {
+        "val_macro_f1": 0.6472954834535923,
+        "history_epoch5_val_macro_f1": 0.6472954834535923,
+        "abs_diff_history": 0.0,
+        "matches_history_epoch5": true,
+        "weights_identical_to_best": true
+      },
+      "resnet18_seed0": {
+        "val_macro_f1": 0.9442428559793301,
+        "history_epoch5_val_macro_f1": 0.94424285597933,
+        "abs_diff_history": 1.1102230246251565e-16,
+        "matches_history_epoch5": true,
+        "weights_identical_to_best": true
+      },
+      "resnet18_seed1": {
+        "val_macro_f1": 0.9242052899124239,
+        "history_epoch5_val_macro_f1": 0.924205289912424,
+        "abs_diff_history": 1.1102230246251565e-16,
+        "matches_history_epoch5": true,
+        "weights_identical_to_best": false
+      },
+      "resnet18_seed2": {
+        "val_macro_f1": 0.9348048272363314,
+        "history_epoch5_val_macro_f1": 0.9348048272363314,
+        "abs_diff_history": 0.0,
+        "matches_history_epoch5": true,
+        "weights_identical_to_best": false
+      }
+    },
+    "model_info": {
+      "scratchcnn_seed0": {
+        "weights_identical_to_best": true,
+        "reused_best_predictions": true,
+        "reason": "last_checkpoint state_dict is identical to best_model.pt (best_epoch = 5)"
+      },
+      "scratchcnn_seed1": {
+        "weights_identical_to_best": true,
+        "reused_best_predictions": true,
+        "reason": "last_checkpoint state_dict is identical to best_model.pt (best_epoch = 5)"
+      },
+      "scratchcnn_seed2": {
+        "weights_identical_to_best": true,
+        "reused_best_predictions": true,
+        "reason": "last_checkpoint state_dict is identical to best_model.pt (best_epoch = 5)"
+      },
+      "resnet18_seed0": {
+        "weights_identical_to_best": true,
+        "reused_best_predictions": true,
+        "reason": "last_checkpoint state_dict is identical to best_model.pt (best_epoch = 5)"
+      },
+      "resnet18_seed1": {
+        "run_id": "resnet18_seed1",
+        "model_id": "resnet18",
+        "seed": 1,
+        "checkpoint_kind": "last",
+        "checkpoint_path": "experiments/runs/resnet18_seed1/last_checkpoint.pt",
+        "checkpoint_sha256": "e2b6d51a97f0c9c7a4dc9c4d9afa619314b2ee6172ce04831933762b80d4a0fd",
+        "checkpoint_size_bytes": 134339477,
+        "checkpoint_epoch": 5,
+        "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+        "dataset_version": "train-693c32d1_val-4582ace7",
+        "preprocessing_id": "letterbox224_imagenet_v1",
+        "n_parameters": 11181642,
+        "temperature": 0.6032595109445771,
+        "threshold_tau": 0.7820319920512446,
+        "secondary_temperature_scaled_tau": 0.9407524516811585,
+        "inference_seconds": 5.420446916949004,
+        "prediction_validation": {
+          "n_rows": 200,
+          "probability_sum_max_abs_dev": 4.440892098500626e-16,
+          "calibrated_probability_sum_max_abs_dev": 4.440892098500626e-16,
+          "n_accepted": 90
+        },
+        "weights_identical_to_best": false,
+        "reused_best_predictions": false,
+        "history_check": {
+          "val_macro_f1": 0.9242052899124239,
+          "history_epoch5_val_macro_f1": 0.924205289912424,
+          "abs_diff_history": 1.1102230246251565e-16,
+          "matches_history_epoch5": true,
+          "weights_identical_to_best": false
+        }
+      },
+      "resnet18_seed2": {
+        "run_id": "resnet18_seed2",
+        "model_id": "resnet18",
+        "seed": 2,
+        "checkpoint_kind": "last",
+        "checkpoint_path": "experiments/runs/resnet18_seed2/last_checkpoint.pt",
+        "checkpoint_sha256": "3d01aabceb9936252a276f5946fd9c156cbea5390eac34835561dd9b89d195f4",
+        "checkpoint_size_bytes": 134339477,
+        "checkpoint_epoch": 5,
+        "config_hash": "06750ebadb6c5b6de1291e1faf6a9bfb05364d9091b6c973c729164e9ec2e4c8",
+        "dataset_version": "train-693c32d1_val-4582ace7",
+        "preprocessing_id": "letterbox224_imagenet_v1",
+        "n_parameters": 11181642,
+        "temperature": 0.738270073748601,
+        "threshold_tau": 0.8193350491570327,
+        "secondary_temperature_scaled_tau": 0.9189140814516373,
+        "inference_seconds": 5.277791334025096,
+        "prediction_validation": {
+          "n_rows": 200,
+          "probability_sum_max_abs_dev": 4.440892098500626e-16,
+          "calibrated_probability_sum_max_abs_dev": 3.3306690738754696e-16,
+          "n_accepted": 72
+        },
+        "weights_identical_to_best": false,
+        "reused_best_predictions": false,
+        "history_check": {
+          "val_macro_f1": 0.9348048272363314,
+          "history_epoch5_val_macro_f1": 0.9348048272363314,
+          "abs_diff_history": 0.0,
+          "matches_history_epoch5": true,
+          "weights_identical_to_best": false
+        }
+      }
+    },
+    "h1_sensitivity": {
+      "name": "H1_selection_optimism_sensitivity_last_epoch",
+      "status": "secondary_sensitivity",
+      "note": "Pre-registered sensitivity analysis (preregistration Section 4 secondary analysis 2): same independent bootstrap and Macro-F1 protocol using the last-epoch (epoch 5) checkpoint instead of the best-validation checkpoint. Does not replace primary H1.",
+      "method": "independent bootstrap over validation and phone (not paired)",
+      "n_validation": 229,
+      "n_phone": 200,
+      "n_boot": 10000,
+      "seed": 2026,
+      "resampling": "photo",
+      "cluster_info": null,
+      "models": {
+        "scratchcnn": {
+          "estimand": "seed-averaged domain drop MacroF1_validation - MacroF1_phone",
+          "domain_drop": 0.5622662809484856,
+          "ci_low": 0.49432335525014576,
+          "ci_high": 0.6198513046439236,
+          "classification": "supported",
+          "per_seed": [
+            {
+              "run_id": "scratchcnn_seed0",
+              "macro_f1_validation": 0.6338214646987759,
+              "macro_f1_phone": 0.061807734210910556,
+              "domain_drop": 0.5720137304878653,
+              "ci_low": 0.4981920776041042,
+              "ci_high": 0.636198314304541,
+              "classification": "supported",
+              "mean_validation_macro_f1_bootstrap": 0.628531177853334,
+              "mean_phone_macro_f1_bootstrap": 0.06066507381808554
+            },
+            {
+              "run_id": "scratchcnn_seed1",
+              "macro_f1_validation": 0.6003192979019755,
+              "macro_f1_phone": 0.07419939762738952,
+              "domain_drop": 0.526119900274586,
+              "ci_low": 0.4498961446106637,
+              "ci_high": 0.594216660348324,
+              "classification": "supported",
+              "mean_validation_macro_f1_bootstrap": 0.5946441869370225,
+              "mean_phone_macro_f1_bootstrap": 0.07271435351048006
+            },
+            {
+              "run_id": "scratchcnn_seed2",
+              "macro_f1_validation": 0.6472954834535923,
+              "macro_f1_phone": 0.058630271370587,
+              "domain_drop": 0.5886652120830054,
+              "ci_low": 0.5139785415263907,
+              "ci_high": 0.6509321663468565,
+              "classification": "supported",
+              "mean_validation_macro_f1_bootstrap": 0.6415427803329998,
+              "mean_phone_macro_f1_bootstrap": 0.05771322458126278
+            }
+          ],
+          "seed_summary": {
+            "mean": 0.5622662809484856,
+            "sd": 0.03239195249896441,
+            "min": 0.526119900274586,
+            "max": 0.5886652120830054,
+            "n_seeds_positive": 3
+          }
+        },
+        "resnet18": {
+          "estimand": "seed-averaged domain drop MacroF1_validation - MacroF1_phone",
+          "domain_drop": 0.5242950665774928,
+          "ci_low": 0.4688483393282542,
+          "ci_high": 0.5866208281391522,
+          "classification": "supported",
+          "per_seed": [
+            {
+              "run_id": "resnet18_seed0",
+              "macro_f1_validation": 0.9442428559793301,
+              "macro_f1_phone": 0.4501876867094259,
+              "domain_drop": 0.4940551692699042,
+              "ci_low": 0.42916443205920496,
+              "ci_high": 0.5667777671986968,
+              "classification": "supported",
+              "mean_validation_macro_f1_bootstrap": 0.9431590397044293,
+              "mean_phone_macro_f1_bootstrap": 0.4451494073208456
+            },
+            {
+              "run_id": "resnet18_seed1",
+              "macro_f1_validation": 0.9242052899124239,
+              "macro_f1_phone": 0.37900877456984705,
+              "domain_drop": 0.5451965153425768,
+              "ci_low": 0.4841323383943052,
+              "ci_high": 0.6117155177596865,
+              "classification": "supported",
+              "mean_validation_macro_f1_bootstrap": 0.9228600929251496,
+              "mean_phone_macro_f1_bootstrap": 0.37463685559335275
+            },
+            {
+              "run_id": "resnet18_seed2",
+              "macro_f1_validation": 0.9348048272363314,
+              "macro_f1_phone": 0.40117131211633417,
+              "domain_drop": 0.5336335151199972,
+              "ci_low": 0.46586377876343865,
+              "ci_high": 0.6082154669340056,
+              "classification": "supported",
+              "mean_validation_macro_f1_bootstrap": 0.9335371876165868,
+              "mean_phone_macro_f1_bootstrap": 0.395537958623521
+            }
+          ],
+          "seed_summary": {
+            "mean": 0.5242950665774928,
+            "sd": 0.02681910299426455,
+            "min": 0.4940551692699042,
+            "max": 0.5451965153425768,
+            "n_seeds_positive": 3
+          }
+        }
+      },
+      "h1_overall": "fully supported",
+      "decision_rule": "Supported for model m if D_bar_m > 0 and CI lower > 0; contrary if CI upper < 0; inconclusive if CI includes 0. H1 fully supported if both models supported, partially supported if exactly one, not supported otherwise."
+    }
+  },
+  "outputs": {
+    "predictions_dir": "predictions",
+    "results_dir": "results/final_phone_evaluation",
+    "prediction_files": [
+      "resnet18_seed0.csv",
+      "resnet18_seed1.csv",
+      "resnet18_seed1_last.csv",
+      "resnet18_seed2.csv",
+      "resnet18_seed2_last.csv",
+      "scratchcnn_seed0.csv",
+      "scratchcnn_seed1.csv",
+      "scratchcnn_seed2.csv"
+    ]
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-20T21:32:44.091959+00:00",
+    "python": "3.12.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "torch": "2.14.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "pillow": "13.0.0",
+    "device": "cpu",
+    "batch_size": 32,
+    "protocol_id": "final_experiment_freeze_v1.0_2026-12-21",
+    "seed_policy": "seed_averaged_metrics",
+    "seed_policy_status": "approved",
+    "last_epoch_sensitivity_status": "approved",
+    "specimen_cluster_sensitivity_status": "approved",
+    "e2_phone_evaluation_status": "not_approved",
+    "phone_test_access_status": "authorized_stage13b_2026-12-21"
+  }
+}

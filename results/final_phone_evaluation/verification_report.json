@@ -1,0 +1,314 @@
+{
+  "status": "PASS",
+  "n_checks": 55,
+  "n_failed": 0,
+  "checks": [
+    {
+      "name": "prediction files: 6 primary + 2 last-epoch (only differing weights)",
+      "passed": true,
+      "detail": "['resnet18_seed0.csv', 'resnet18_seed1.csv', 'resnet18_seed1_last.csv', 'resnet18_seed2.csv', 'resnet18_seed2_last.csv', 'scratchcnn_seed0.csv', 'scratchcnn_seed1.csv', 'scratchcnn_seed2.csv']"
+    },
+    {
+      "name": "scratchcnn_seed0: validate_prediction_frame PASS (200 rows, schema, simplex, argmax, accepted)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed0: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed0: true_label matches frozen manifest class_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed0: provenance matches frozen protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed0: recomputed metrics equal saved phone_metrics.json (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "scratchcnn_seed1: validate_prediction_frame PASS (200 rows, schema, simplex, argmax, accepted)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed1: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed1: true_label matches frozen manifest class_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed1: provenance matches frozen protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed1: recomputed metrics equal saved phone_metrics.json (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "scratchcnn_seed2: validate_prediction_frame PASS (200 rows, schema, simplex, argmax, accepted)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed2: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed2: true_label matches frozen manifest class_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed2: provenance matches frozen protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "scratchcnn_seed2: recomputed metrics equal saved phone_metrics.json (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "resnet18_seed0: validate_prediction_frame PASS (200 rows, schema, simplex, argmax, accepted)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed0: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed0: true_label matches frozen manifest class_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed0: provenance matches frozen protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed0: recomputed metrics equal saved phone_metrics.json (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "resnet18_seed1: validate_prediction_frame PASS (200 rows, schema, simplex, argmax, accepted)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed1: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed1: true_label matches frozen manifest class_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed1: provenance matches frozen protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed1: recomputed metrics equal saved phone_metrics.json (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "resnet18_seed2: validate_prediction_frame PASS (200 rows, schema, simplex, argmax, accepted)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed2: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed2: true_label matches frozen manifest class_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed2: provenance matches frozen protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed2: recomputed metrics equal saved phone_metrics.json (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "resnet18_seed1_last: validate_prediction_frame PASS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed1_last: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed1_last: provenance matches frozen last checkpoint (sha/epoch 5)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed1_last: recomputed metrics equal saved last metrics (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "resnet18_seed2_last: validate_prediction_frame PASS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed2_last: image_id order matches frozen manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed2_last: provenance matches frozen last checkpoint (sha/epoch 5)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resnet18_seed2_last: recomputed metrics equal saved last metrics (tol 1e-06)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "primary prediction total = 6 x 200 = 1200 rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest integrity info (SHA256SUMS 201 OK, manifest hash, 200 file hashes)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen artifact verification in run metadata (18/18)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "H1 reproducible from saved predictions",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "H2 reproducible from saved predictions",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "H3b reproducible from saved predictions (6 runs, tol 1e-6)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "H4 primary reproducible from saved predictions",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "H4 secondary reproducible",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Specimen-cluster sensitivity reproducible (H1, H2, H4; 50 clusters x 4)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "cluster structure: 50 specimens, 4 photos each",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "last-epoch scratchcnn_seed0: identical weights; best predictions reused",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "last-epoch scratchcnn_seed1: identical weights; best predictions reused",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "last-epoch scratchcnn_seed2: identical weights; best predictions reused",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "last-epoch resnet18_seed0: identical weights; best predictions reused",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Last-epoch sensitivity reproducible (validation + phone last predictions, same bootstrap)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "All 6 last-epoch validation history checks true",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "numeric_tolerance": 1e-06,
+  "max_abs_numeric_diff_observed": 3.084530819652542e-08,
+  "numeric_diff_note": "Saved prediction CSV round-trips float32 logits as decimal; recomputed calibrated metrics differ by <1e-7 (observed max above). All label/classification/selective/bootstrap quantities are identical to tolerance.",
+  "output_sha256": {
+    "predictions/resnet18_seed0.csv": "86f2bcff1c063a29bf958e5009febb676ec1bba8640526c00f43ce27d232c2f5",
+    "predictions/resnet18_seed1.csv": "9c2209aeaf2dd61fcaf59dd81ff53b0750d3b849d8b47d3517fa63062f156915",
+    "predictions/resnet18_seed1_last.csv": "3bd970223a16d5fcd8c39848c01fc6394565800c3e15d7ef91563f39a33157c7",
+    "predictions/resnet18_seed2.csv": "4d6c9b3dc5906fe82be41fb9c0408558fada5de26323af25ea3bfb5b8588d73e",
+    "predictions/resnet18_seed2_last.csv": "ee65bce378ab06edeea034afb135cd11d3a5548f7437bfe55722a867bdaa648f",
+    "predictions/scratchcnn_seed0.csv": "28b9d5b636c3a48a040e80bb9b0410deed379d12067f624db0790050a9ad121b",
+    "predictions/scratchcnn_seed1.csv": "fe7b0d86464584758023703006b825e3644d42b1e6c55f9c3612f475b37f8268",
+    "predictions/scratchcnn_seed2.csv": "c900776a93731b63f0dd674880d34eb5b2ba3cecf38deabde06d6aa3e2ea052a",
+    "results/final_phone_evaluation/dataset_summary.json": "9bc380fb03090aa3a38e9a1c459b94a53b8e0eed9bcca35746cf99933c3dfaa5",
+    "results/final_phone_evaluation/final_evaluation_results.json": "4d0f5c7330b8a3b62135bd7066474481aada4c602458a1bc259fac1cced3fcca",
+    "results/final_phone_evaluation/phone_metrics.json": "9d1a84d8e9a11ea0fd6965ac607dd011f331374d548e71a7b964bfe63da6ed62",
+    "results/final_phone_evaluation/run_metadata.json": "45817416c452e7f23378c61f5e812aacbf2e2d862addeee329ad84bb49e8d555",
+    "results/final_phone_evaluation/web_validation_reference.json": "a43eaf4c4c23f89ce1ff6a49d0cda1e989241207b556d1f365b5d3b0b530d534",
+    "results/final_phone_evaluation/phone_manifest_metadata.csv": "93e546610fb1b88e1791c53fd46affba55b92337ff897b7c81f417219e7db78d",
+    "results/final_phone_evaluation/last_epoch_sensitivity/last_epoch_phone_metrics.json": "8480b0f7ffb86296d091419e261a6febe9278a15550996befc56ddd900d47d6e",
+    "results/final_phone_evaluation/last_epoch_sensitivity/validation_predictions/resnet18_seed1.csv": "e866e9d97991905bdf9ae1046bd6a1c5907857bbb98800154ffcdd6ff3d7551d",
+    "results/final_phone_evaluation/last_epoch_sensitivity/validation_predictions/resnet18_seed2.csv": "d3ea1956671958369e169487b4fea53320498bf19bc45dd43722b315cc9689e5"
+  },
+  "verification_seconds": 1.3,
+  "primary_runs": 6,
+  "primary_predictions": 1200,
+  "last_epoch_extra_runs": 2,
+  "last_epoch_extra_predictions": 400,
+  "reused_best_for_identical_last_checkpoints": 4,
+  "phone_manifest_sha256": "3d2f842739f8618985dbc18958fb94cbf703aae20655eb1b10b65ab7a1ab6712",
+  "protocol_id": "final_experiment_freeze_v1.0_2026-12-21",
+  "seed_policy": "seed_averaged_metrics",
+  "self_hash_note": "verification_report.json itself is excluded from output_sha256 (self-referential hash); its SHA-256 is in verification_report.json.sha256"
+}
