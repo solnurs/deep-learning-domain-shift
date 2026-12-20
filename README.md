@@ -6,7 +6,7 @@ DSSC5113 Final Project — Option A (individual work).
 
 **Scope (final):** two models — **E0 Scratch CNN** and **E1 Fine-tuned ResNet-18** — each trained with random seeds 0, 1, 2. Primary metric: macro-F1. CLIP zero-shot is not part of this project.
 
-**Status:** phone test set validated, frozen and pushed to the public GitHub repository (commit `8a4e26329ac746583fa85641ecec1643b6148b10`, tag `test-set-lock`; see [Test-set lock](#test-set-lock)). Training data acquisition, splitting and model training have not started.
+**Status:** phone test set validated, frozen and pushed to the public GitHub repository (commit `8a4e26329ac746583fa85641ecec1643b6148b10`, tag `test-set-lock`; see [Test-set lock](#test-set-lock)). Training data: Step 2 download and full-resolution QC complete — **958 clean images accepted**; 7 classes are still below 100 after full QC. Train/validation splitting and model training have not started.
 
 ---
 
@@ -105,6 +105,32 @@ General rule: each photograph contains one physical specimen; the class label be
 - **Yellow/orange citrus:** colour alone does not separate lemon from orange. `lemon_s2_flash` is an orange-yellow lemon (Meyer-type) and stays `lemon`; `orange_s4_dim` is a yellow-orange orange and stays `orange` — both follow the identity of the physical specimen recorded at collection. Labels are never changed after the freeze.
 - **Ripeness / colour variation:** green bananas, red onions and yellow tomatoes keep their class labels; ripeness is not a separate class.
 - **Multiple objects / occlusion:** only single-specimen photos are included in the test set; any photo with a second class in frame is excluded.
+
+### Training images: labeling and quality-control rules
+
+The same 10 class definitions and class IDs apply to all training images. In addition:
+
+- **Valid training image:** a photograph of raw, whole, unprocessed produce of the target class; the target object is clearly visible and identifiable; multiples of the same class are allowed; the image is not an illustration, drawing, cartoon, logo, packaging-only shot, screenshot, or processed/cooked/sliced dish; no second class is prominently visible. Images with ambiguous species/colour identity are rejected rather than guessed.
+- **Mixed-class images:** rejected. This includes market stalls, fruit bowls and mixed crates with several classes, even when the target class is present. An example removed after audit was an Open Images photo boxed as both `bell_pepper` and `tomato` ("Ratatouille ingredients").
+- **Ambiguous cases in training:** clementines, tangerines, mandarins, pomelos and grapefruits are rejected from `orange`; limes from `lemon`; chili/habanero/paprika peppers from `bell_pepper`; zucchini/courgette/squash from `cucumber`; shallots/scallions/garlic from `onion`; cooked, pickled, peeled or sliced produce is rejected for all classes. Unripe/green specimens (green tomatoes, green bananas) remain in their botanical class when clearly identifiable.
+- **Open Images crop validation:** a candidate is kept only if the annotation box is non-depiction, non-group, not truncated/occluded, has width/height at least 5% of the image (screening pool used ≥10% and area ≥3%), and the bounding box coordinates are valid (`0 ≤ xmin < xmax ≤ 1`, `0 ≤ ymin < ymax ≤ 1`). The crop is cut from the downloaded full-resolution image with a 4% box margin (clamped to image bounds), without upscaling; **minimum final crop size is 224×224 px**. Crops that are smaller, invalid, or fail the second visual check are rejected. Crop coordinates and size are recorded in the final manifest.
+- **Wikimedia Commons validation:** originals are downloaded and decoded at full resolution; actual pixel dimensions, format and readability are verified; every accepted image is checked again to confirm that the downloaded file matches the intended class. Candidate titles are also audited for class conflicts (e.g., "lime", "clementine", "chili", "zucchini", "shallot", "cooked", "salad").
+- **Second visual QC:** every downloaded image/crop is reviewed again after download; rejects are preserved with reasons in `data/manifests/step2_rejected_audit.csv`.
+- **Duplicates and grouping:** exact SHA-256 duplicates keep one canonical representative; near-duplicates (64-bit pHash Hamming distance ≤8) share a group ID and are never split across train/validation; pairs at distance 9–14 are reviewed manually and kept unless they are confirmed related, in which case they share a group ID. Images are grouped only when genuinely related (same original image, same box, near-duplicate cluster, same specimen/session); images are **not** grouped by author automatically.
+- **Test-set leakage:** every downloaded image/crop is compared with the frozen 200-image phone test set by SHA-256 and pHash; any exact or ≤8-bit match is removed from training and recorded with the matching test `image_id`. Test files are read-only and never modified.
+
+---
+
+## Training data — Step 2 status (download + full-resolution QC)
+
+- **Source manifests:** `data/manifests/step1_candidate_shortlist.csv` (1,111 screened candidates) → `data/manifests/step2_final_manifest.csv` (958 final accepted images with attribution, crop coordinates, hashes and group IDs) and `data/manifests/step2_rejected_audit.csv` (153 rejection records).
+- **Downloads:** 1,108 of 1,111 originals obtained (654/657 Open Images; 454/454 Commons); 3 Open Images candidates failed all size variants and were not replaced. Open Images originals were fetched at the best available Flickr size (`k` 2048 preferentially; logged per image). Commons originals were obtained at original width via `commons.wikimedia.org/w/thumb.php` after the upload host returned HTTP 429; every download is logged in `step2_download_log_*.csv`.
+- **Full-resolution QC:** 78 Open Images crops rejected for being <224×224 (no upscaling), 3 download failures, and 72 candidates rejected at the second visual QC (processed/multi-class/person/plant/wrong/art/low quality); 153 total rejections.
+- **Final accepted counts:** apple 102, banana 85, bell_pepper 97, carrot 84, cucumber 112, lemon 96, onion 95, orange 69, potato 121, tomato 97 — **total 958**.
+- **Below 100 after Step 2:** banana (85), bell_pepper (97), carrot (84), lemon (96), onion (95), orange (69), tomato (97). A further targeted top-up is required before splitting if the ≥100 target is to be met; no standards were lowered.
+- **Duplicates / groups:** 0 exact SHA-256 duplicates; 5 near-duplicate pairs at pHash ≤8 (clusters G001–G005) plus 2 manually confirmed series pairs at distance 9–14 (G006, G007) share group IDs; all other images keep singleton group IDs. 9–14-bit pairs were reviewed manually; unrelated pairs were kept ungrouped.
+- **Leakage:** 0 exact hash matches and 0 pHash matches ≤8 against the frozen test set (minimum distance 11; 16 candidate–test comparisons at 9–14 bits, 2 same-class comparisons visually inspected and clearly different). No test file was modified.
+- **Raw data:** originals and OI crops are stored in `data/raw/` (gitignored, 940 MB total: 271 MB Open Images, 574 MB Commons, 95 MB crops).
 
 ---
 

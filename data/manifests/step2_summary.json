@@ -1,0 +1,204 @@
+{
+ "total_shortlisted": 1111,
+ "download_ok": 1108,
+ "download_failed": 3,
+ "final_accepted": 958,
+ "total_rejected": 153,
+ "accepted_by_class": {
+  "apple": 102,
+  "banana": 85,
+  "bell_pepper": 97,
+  "carrot": 84,
+  "cucumber": 112,
+  "lemon": 96,
+  "onion": 95,
+  "orange": 69,
+  "potato": 121,
+  "tomato": 97
+ },
+ "accepted_by_class_source": {
+  "apple": {
+   "openimages": 102
+  },
+  "banana": {
+   "openimages": 85
+  },
+  "bell_pepper": {
+   "openimages": 56,
+   "wikimedia_commons": 41
+  },
+  "carrot": {
+   "openimages": 84
+  },
+  "cucumber": {
+   "openimages": 25,
+   "wikimedia_commons": 87
+  },
+  "lemon": {
+   "wikimedia_commons": 96
+  },
+  "onion": {
+   "wikimedia_commons": 95
+  },
+  "orange": {
+   "openimages": 69
+  },
+  "potato": {
+   "openimages": 14,
+   "wikimedia_commons": 107
+  },
+  "tomato": {
+   "openimages": 97
+  }
+ },
+ "rejected_by_reason": {
+  "CROP_TOO_SMALL": 78,
+  "VISUAL2_PROC": 22,
+  "VISUAL2_MULTI": 15,
+  "VISUAL2_OTHER": 10,
+  "VISUAL2_PERSON": 8,
+  "VISUAL2_PLANT": 8,
+  "VISUAL2_WRONG": 4,
+  "VISUAL2_ART": 4,
+  "DOWNLOAD_FAILED": 3,
+  "VISUAL2_LOWQ": 1
+ },
+ "rejected_by_class_reason": {
+  "apple": {
+   "CROP_TOO_SMALL": 12,
+   "VISUAL2_OTHER": 1,
+   "VISUAL2_PROC": 1
+  },
+  "banana": {
+   "CROP_TOO_SMALL": 14,
+   "VISUAL2_OTHER": 4,
+   "VISUAL2_PERSON": 2,
+   "VISUAL2_MULTI": 1
+  },
+  "bell_pepper": {
+   "CROP_TOO_SMALL": 7,
+   "VISUAL2_PROC": 5,
+   "VISUAL2_PLANT": 2,
+   "VISUAL2_PERSON": 2,
+   "VISUAL2_WRONG": 2,
+   "VISUAL2_MULTI": 1
+  },
+  "carrot": {
+   "CROP_TOO_SMALL": 12,
+   "VISUAL2_MULTI": 7,
+   "VISUAL2_PLANT": 4,
+   "VISUAL2_PROC": 1,
+   "VISUAL2_PERSON": 1
+  },
+  "cucumber": {
+   "VISUAL2_PROC": 7,
+   "CROP_TOO_SMALL": 5,
+   "VISUAL2_MULTI": 2,
+   "VISUAL2_PLANT": 1
+  },
+  "lemon": {
+   "VISUAL2_PROC": 2,
+   "VISUAL2_PERSON": 1,
+   "VISUAL2_LOWQ": 1
+  },
+  "onion": {
+   "VISUAL2_PROC": 3,
+   "VISUAL2_PLANT": 1,
+   "VISUAL2_ART": 1,
+   "VISUAL2_WRONG": 1
+  },
+  "orange": {
+   "CROP_TOO_SMALL": 16,
+   "DOWNLOAD_FAILED": 3,
+   "VISUAL2_OTHER": 3,
+   "VISUAL2_MULTI": 3,
+   "VISUAL2_ART": 2,
+   "VISUAL2_PROC": 2,
+   "VISUAL2_WRONG": 1,
+   "VISUAL2_PERSON": 1
+  },
+  "potato": {
+   "CROP_TOO_SMALL": 5,
+   "VISUAL2_OTHER": 2,
+   "VISUAL2_ART": 1,
+   "VISUAL2_PERSON": 1,
+   "VISUAL2_MULTI": 1,
+   "VISUAL2_PROC": 1
+  },
+  "tomato": {
+   "CROP_TOO_SMALL": 7
+  }
+ },
+ "exact_duplicates_removed": 0,
+ "second_visual_qc_rejected": 72,
+ "near_dup_clusters_le8": [
+  [
+   "commons_2ebaf58b8a26",
+   "commons_f8d3bd01504d"
+  ],
+  [
+   "commons_83513151cb8b",
+   "commons_f14682fc2582"
+  ],
+  [
+   "commons_d15c800f9d23",
+   "commons_fbe0a7964e36"
+  ],
+  [
+   "oi_10c2f1a1112c2b73",
+   "oi_464e313fda54745b"
+  ],
+  [
+   "oi_231212f50571bce2",
+   "oi_c6f88c9e3afc46c5"
+  ]
+ ],
+ "n_pairs_9_14": 60,
+ "pairs_9_14_manually_reviewed": "top 36 closest visually reviewed; none confirmed same image",
+ "leakage_pairs_le8": [],
+ "leakage_min": "('oi_c4beef7096e3b89f', 'carrot', 'view', 'cucumber_s2_flash', 'cucumber', 11)",
+ "leakage_pairs_9_14_comparisons": 16,
+ "leakage_pairs_9_14_same_class": 2,
+ "accepted_below_100": [
+  "banana",
+  "bell_pepper",
+  "carrot",
+  "lemon",
+  "onion",
+  "orange",
+  "tomato"
+ ],
+ "manual_groups_9_14": {
+  "G006": [
+   "oi_6df95fd977ae5381",
+   "oi_2df265ce586727d4"
+  ],
+  "G007": [
+   "commons_3a8280429bf6",
+   "commons_563d3db03fa2"
+  ]
+ },
+ "leakage_note": "0 exact hash matches; 0 pHash pairs <=8; min distance 11 (OI carrot crop vs test cucumber); 16 candidate-test comparisons at 9-14 bits, 2 same-class comparisons visually inspected (lemon vs test lemon, tomato vs test tomato) and clearly different images.",
+ "download_note": "Open Images: 654/657 OK (k variant 619, cached 35), 3 orange failed all variants. Commons: 454/454 OK (445 via thumb.php at original width after upload.wikimedia.org returned HTTP 429 for 449, 5 cached + 4 recovered/other; see download log).",
+ "download_log_openimages": {
+  "rows": 657,
+  "status": {
+   "OK": 654,
+   "FAILED": 3
+  },
+  "variant": {
+   "k": 619,
+   "cached": 35
+  }
+ },
+ "download_log_wikimedia_commons": {
+  "rows": 454,
+  "status": {
+   "OK": 454
+  },
+  "variant": {
+   "original_via_thumb_php": 449,
+   "cached": 5
+  }
+ }
+}
