@@ -72,6 +72,14 @@ The same mapping is used in every manifest, model output, prediction file, confu
 - `SHA256SUMS` verified for all 200 images and the manifest.
 - Label review: all 200 thumbnails inspected; labels consistent with the rules below; borderline cases documented below.
 
+### Test-set lock
+
+- **Freeze commit (test set only):** `8a4e26329ac746583fa85641ecec1643b6148b10`
+- **Git tag:** `test-set-lock`
+- **Locked on:** 2026-12-20
+- **Manifest SHA-256:** `3d2f842739f8618985dbc18958fb94cbf703aae20655eb1b10b65ab7a1ab6712`
+- **Rule:** do not add, remove, relabel or edit any file in `data/test_phone/` after this commit. Any later change invalidates reported test results. Verify with `shasum -a 256 -c SHA256SUMS` inside `data/test_phone/`.
+
 ---
 
 ## Labeling rules (with labeled examples)
