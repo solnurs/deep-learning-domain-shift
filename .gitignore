@@ -26,3 +26,9 @@ docs/stage6_validation_analysis.md
 
 # Internal Stage 8 audit reports (kept local)
 STAGE8_*.md
+
+# Secrets / local environment files (never commit)
+.env
+.env.*
+*.pem
+*.key
