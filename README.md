@@ -16,7 +16,7 @@ DSSC5113 Final Project — Option A (individual work).
 - **Calibration and selective prediction** completed on web validation only (Stage 7): seven frozen artifacts in `experiments/calibration/`; internal audit report 57/57 checks passed, `phone_test_used = false`.
 - **E2 exploratory CLIP evaluation** completed on the web validation split (229 images): zero-shot CLIP ViT-B/32, Accuracy 0.947598, Macro-F1 0.945563, exploratory NLL 0.203895; five artifacts in `experiments/clip/`. **Not evaluated on the phone test set**; no phone-domain conclusions.
 - **Final phone-test evaluation completed once** (Stage 13B, 2026-12-21) on the frozen 200-photo phone test set, through the guarded evaluation pipeline and after all model/temperature/threshold decisions were frozen. All 6 E0/E1 best checkpoints were evaluated (200 predictions each) with last-epoch and specimen-cluster sensitivity analyses; no model, temperature or threshold was tuned on phone data. Results: [`reports/final_phone_evaluation_report.md`](reports/final_phone_evaluation_report.md); analysis notebook: [`notebooks/07_Final_Domain_Shift_Analysis.ipynb`](notebooks/07_Final_Domain_Shift_Analysis.ipynb); summary: [Final phone-test evaluation results](#final-phone-test-evaluation-results-stage-13b-single-guarded-evaluation). Independent verification: 55/55 checks PASS.
-- **Raw training images and model checkpoints are not stored in GitHub** (see [Reproducibility and data availability](#reproducibility-and-data-availability)). A verified local checkpoint backup archive exists outside the repository (same physical disk); a GitHub Release is prepared but **not published**.
+- **Raw training images and model checkpoints are not stored in GitHub history** (see [Reproducibility and data availability](#reproducibility-and-data-availability)). The six approved best checkpoints are published in the GitHub Release [`final-model-weights`](https://github.com/solnurs/deep-learning-domain-shift/releases/tag/final-model-weights); a verified local backup archive also exists outside the repository (same physical disk).
 
 **Key results at a glance (seed-averaged mean ± SD across 3 seeds; phone n = 200, validation n = 229):**
 
@@ -37,7 +37,7 @@ DSSC5113 Final Project — Option A (individual work).
 - [`reports/validation_results_summary.md`](reports/validation_results_summary.md) — historical Stage 10 validation-only analysis.
 - [`reports/final_phone_evaluation_report.md`](reports/final_phone_evaluation_report.md) — final phone-test evaluation report (H1–H4, calibration, selective prediction, sensitivities, failure analysis, limitations).
 - [`reports/final_project_report.pdf`](reports/final_project_report.pdf) — final project report PDF (2 pages; research question, data, architectures, loss, system design, experiments, results with confidence intervals, error analysis, negative result, limitations, ending with the required AI Use Statement).
-- [`reports/failure_gallery.pdf`](reports/failure_gallery.pdf) and [`reports/failure_gallery_summary.md`](reports/failure_gallery_summary.md) — failure gallery: 15 distinct misclassified E1 ResNet-18 phone-test examples grouped by Lighting, Angle, Background, Look-alike class and Label-error review, with observations and hypotheses.
+- [`reports/failure_gallery.pdf`](reports/failure_gallery.pdf) — failure gallery: 15 distinct misclassified E1 ResNet-18 phone-test examples grouped by Lighting, Angle, Background, Look-alike class and Label-error review, with observed characteristics, hypotheses, label-error review and verification notes.
 - [`notebooks/06_Validation_Results_and_Analysis.ipynb`](notebooks/06_Validation_Results_and_Analysis.ipynb) and [`notebooks/07_Final_Domain_Shift_Analysis.ipynb`](notebooks/07_Final_Domain_Shift_Analysis.ipynb) — executed analysis notebooks reading saved artifacts only.
 - [`notebooks/08_Inference_Demo.ipynb`](notebooks/08_Inference_Demo.ipynb) and [`src/inference_demo.py`](src/inference_demo.py) — executed inference demo (one new input image, verified E1 checkpoint, frozen preprocessing, top predictions, frozen selective threshold).
 - [`presentation/final_project_presentation.pptx`](presentation/final_project_presentation.pptx) and [`presentation/final_project_presentation.pdf`](presentation/final_project_presentation.pdf) — 5-slide defense presentation (editable PPTX + PDF).
@@ -63,7 +63,7 @@ deep-learning-domain-shift/
 │   ├── dataset_provenance_errata.md               # web-dataset provenance errata
 │   ├── clip_exploratory_protocol.md               # E2 exploratory protocol v1.1 (frozen prompts/preprocessing/NLL)
 │   ├── preregistration_amendment_clip_2026-12-21.md  # dated amendment permitting exploratory E2
-│   └── DEVELOPMENT_LOG.md                         # chronological project log (append-only)
+│   └── DEVELOPMENT_LOG.md                         # concise chronological project history
 ├── notebooks/
 │   ├── 01_Phone_Test_Set_Validation.ipynb            # read-only validation of the frozen phone test set
 │   ├── 02_Preprocessing_and_Splitting.ipynb           # group-aware split, integrity checks, transforms
@@ -112,10 +112,7 @@ deep-learning-domain-shift/
 │   ├── final_phone_evaluation_report.md   # final phone-test evaluation report (Stage 13B)
 │   ├── final_project_report.pdf           # final 2-page project report PDF (with AI Use Statement)
 │   ├── failure_gallery.pdf                # failure gallery: 15 misclassified E1 phone-test examples
-│   ├── failure_gallery_summary.md         # failure gallery summary and verification notes
-│   ├── figures/                           # validation-stage figures (Stage 10)
-│   ├── stage13a_preflight_report.md       # preflight before phone evaluation
-│   └── stage13a1_checkpoint_backup_report.md  # checkpoint backup verification
+│   └── figures/                           # validation-stage figures (Stage 10)
 ├── presentation/
 │   ├── final_project_presentation.pptx    # 5-slide defense presentation (editable)
 │   └── final_project_presentation.pdf     # 5-slide defense presentation (PDF export)
@@ -462,6 +459,8 @@ Per-class metrics, timing details and the raw 10×10 confusion matrix are in `ex
 - `notebooks/07_Final_Domain_Shift_Analysis.ipynb` — Stage 13B final analysis (23 cells: 13 markdown + 10 code; executed top-to-bottom, 0 errors, 10 figures): reads **only** saved `predictions/*.csv` and `results/final_phone_evaluation/*`; reproduces phone metrics, H1–H4, calibration/selective results, sensitivities and failure analysis. No model inference, no phone image access, no result regeneration.
 - `notebooks/08_Inference_Demo.ipynb` — one-cell inference demo (9 cells: 5 markdown + 4 code; executed top-to-bottom, 0 errors): loads the verified frozen E1 ResNet-18 `resnet18_seed0` best checkpoint, applies the exact frozen evaluation preprocessing to one **new synthetic** smoke-test image (`demo/synthetic_demo_input.png`), displays the predicted class, confidence, top-5 probabilities and frozen selective-threshold decision. It refuses phone-test paths and performs no training/calibration/refit.
 
+Recommended reading and execution order: **01 → 02 → 03 → 04 → 05 → 06 → 07 → 08** (notebook 04 uses the historical `jupyter-ds` kernel, notebook 03 runs on a Google Colab GPU, and notebook 08 requires the downloaded E1 checkpoint; notebooks 06–07 read saved results only, and notebook 08 runs inference on the single synthetic demo input).
+
 The single phone-test evaluation itself was executed through the guarded CLI pipeline (`src/evaluation/run_evaluation.py`), not from a notebook; Notebook 07 analyses the saved outputs only.
 
 ---
@@ -477,8 +476,7 @@ Slides: **(1)** research question and experimental design; **(2)** models and me
 
 ## Failure Gallery
 
-- [`reports/failure_gallery.pdf`](reports/failure_gallery.pdf) — **15 distinct misclassified examples** from the primary E1 ResNet-18 phone-test evaluation (seed 0 predictions; all 15 are also misclassified by seeds 1 and 2), 3 examples per group: **Lighting**, **Angle**, **Background**, **Look-alike class**, and **Label error review**. Each entry reports image_id, true/predicted class, uncalibrated confidence, specimen ID, lighting, background, camera angle, category, observed visual characteristics and a clearly separated plausible interpretation (hypothesis). Source images are shown read-only and unchanged.
-- [`reports/failure_gallery_summary.md`](reports/failure_gallery_summary.md) — full table, detailed per-example notes, verification summary and label-error review outcome (**0 confirmed label errors**; three ambiguous misclassifications reviewed and ground truth retained under the frozen annotation rules).
+- [`reports/failure_gallery.pdf`](reports/failure_gallery.pdf) — **15 distinct misclassified examples** from the primary E1 ResNet-18 phone-test evaluation (seed 0 predictions; all 15 are also misclassified by seeds 1 and 2), 3 examples per group: **Lighting**, **Angle**, **Background**, **Look-alike class**, and **Label error review**. Each entry reports image_id, true/predicted class, uncalibrated confidence, specimen ID, lighting, background, camera angle, category, observed visual characteristics and a clearly separated plausible interpretation (hypothesis). Source images are shown read-only and unchanged. The PDF contains the complete gallery and verification note: **0 confirmed label errors**; three ambiguous misclassifications were reviewed and the ground truth was retained under the frozen annotation rules.
 
 ---
 
@@ -632,7 +630,7 @@ All commands below are run from the repository root unless stated otherwise. The
 
 - **Public in the repository:** source code, configs, pinned requirements, dataset manifests (web source licenses/URLs/hashes; no raw web images), frozen phone test set (`data/test_phone/`: 200 sanitized JPEGs + manifest + `SHA256SUMS`), validation predictions and frozen calibration/CLIP artifacts, saved phone-test predictions (`predictions/`), final evaluation outputs (`results/final_phone_evaluation/`), dry-run outputs, notebooks, reports (validation summary, final phone report, final project report PDF, failure gallery), presentation (PPTX/PDF), and the synthetic demo input. The frozen phone test set remains at tag `test-set-lock` and is unchanged.
 - **Public via GitHub Release `final-model-weights`:** the six approved E0/E1 best checkpoints with manifest, SHA256SUMS and loading instructions (not in Git history).
-- **Excluded / not public:** raw web training images (`data/raw/`, ≈ 1.1 GB, re-obtainable via manifests and hashes per the provenance errata), private HEIC originals, last-epoch checkpoints, archived obsolete runs (`experiments/runs_archive/`), local same-disk backup archive, internal handoff/audit documents (`docs/PROJECT_HANDOFF.md`, `docs/stage6_validation_analysis.md`, `STAGE8_*.md`; gitignored) and any credentials/tokens (none are stored in the repository). Pretrained CLIP weights are obtained from the Hugging Face Hub at the pinned revision and are not stored in the repository.
+- **Excluded / not public:** raw web training images (`data/raw/`, ≈ 1.1 GB, re-obtainable via manifests and hashes per the provenance errata), private HEIC originals, last-epoch checkpoints, archived obsolete runs (`experiments/runs_archive/`), the local same-disk backup archive, internal working/audit and handoff documents kept outside the repository, and any credentials/tokens (none are stored in the repository). Pretrained CLIP weights are obtained from the Hugging Face Hub at the pinned revision and are not stored in the repository.
 
 ---
 
